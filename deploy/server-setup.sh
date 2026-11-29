@@ -10,7 +10,17 @@ for f in skye.sql.gz wp-content.tar.gz old-url.txt; do
   [ -f "$IMPORT_DIR/$f" ] || { echo "Missing $IMPORT_DIR/$f (made by deploy/export-local.sh)."; exit 1; }
 done
 OLD_URL="$(tr -d '[:space:]' < "$IMPORT_DIR/old-url.txt")"
+
+# Other sites live on this server. This script only ever writes in DOCROOT and in one database, and it
+# refuses to touch either if something that it did not put there is already in them.
+MARK="$DOCROOT/.skye-web"
+if [ -d "$DOCROOT" ] && [ -n "$(ls -A "$DOCROOT" 2>/dev/null)" ] && [ ! -f "$MARK" ]; then
+  echo "STOP: $DOCROOT is not empty and was not created by this script. It may be another site."
+  echo "Choose an empty folder in deploy/server.env, or empty this one yourself if you are sure."
+  exit 1
+fi
 mkdir -p "$DOCROOT"
+[ -f "$MARK" ] || echo "created" > "$MARK"
 
 if [ ! -f "$DOCROOT/wp-load.php" ]; then
   echo "→ Downloading WordPress"
@@ -46,7 +56,14 @@ sync_code
 
 echo "→ Importing the database"
 "${WP[@]}" db check >/dev/null 2>&1 || { echo "Cannot connect to MySQL with the data in deploy/server.env."; exit 1; }
+tables="$("${WP[@]}" db query 'SHOW TABLES' --skip-column-names 2>/dev/null | grep -c . || true)"
+if [ "${tables:-0}" -gt 0 ] && ! grep -q imported "$MARK"; then
+  echo "STOP: the database $DB_NAME already has $tables tables and this script did not put them there."
+  echo "It may belong to another site. Use an empty database in deploy/server.env."
+  exit 1
+fi
 gunzip -c "$IMPORT_DIR/skye.sql.gz" | "${WP[@]}" db import -
+echo "imported" >> "$MARK"
 
 if [ "$OLD_URL" != "$SITE_URL" ]; then
   echo "→ Replacing $OLD_URL with $SITE_URL"
