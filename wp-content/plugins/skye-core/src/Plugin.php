@@ -26,12 +26,14 @@ final class Plugin {
 		Verification::register();  // verified_by / valid_until / change log
 		Api\Router::register();    // /wp-json/skye/v1
 		Urls::register();          // /es/lugares/, /it/luoghi/: bases in the language of the page
+		Bot\Knowledge::register(); // what the trip assistant can read, kept fresh
 		Frontend::register();      // [skye_place] blocks for the Bricks templates
 		JsonLd::register();        // schema.org in <head>
 
 		if ( defined( 'WP_CLI' ) && WP_CLI ) {
 			\WP_CLI::add_command( 'skye', Cli\Commands::class );
 			\WP_CLI::add_command( 'skye checkout', Cli\Checkout::class );
+			\WP_CLI::add_command( 'skye bot', Cli\Bot::class );
 		}
 	}
 }
