@@ -77,6 +77,26 @@ sudo chmod -R g+w /var/www/skye-dev/wp-content/uploads
 
 (Los nombres cambian en CentOS/Alma: `httpd`, `/etc/httpd/conf.d/`, usuario `apache`.)
 
+### Con Cloudflare
+
+El subdominio se crea en Cloudflare (DNS → añadir registro `A`, nombre del subdominio, IP del servidor).
+Créalo primero en **Solo DNS** (nube gris), pide el certificado con `certbot` y comprueba que la web
+carga por https. Si después activas el proxy (nube naranja), pon en SSL/TLS el modo **Completo (estricto)**:
+con *Flexible*, Cloudflare habla con el servidor por http y WordPress entra en un bucle de redirecciones.
+
+### Otras webs en el mismo servidor
+
+Los scripts solo escriben en tres sitios: la carpeta `DOCROOT`, la base de datos `DB_NAME` y el clon del
+repo. `server-setup.sh` se detiene si la carpeta no está vacía o la base de datos ya tiene tablas que no
+puso él. Lo que sí es compartido y hay que mirar a mano:
+
+- **PHP:** si el servidor tiene una versión anterior a la 8.2, no la actualices para todos: instala la 8.2
+  o superior junto a la que hay y asígnala solo a este sitio (PHP-FPM por sitio).
+- **Apache:** el sitio nuevo va en su propio archivo con su `ServerName`; usa `reload`, no `restart`.
+  `a2enmod rewrite headers` no cambia nada si ya estaban activos.
+- **certbot:** con `-d` y un solo dominio toca únicamente ese sitio.
+- **MySQL:** el usuario nuevo solo tiene permisos sobre su base de datos.
+
 ## 5. Comprobar
 
 - La portada, una ficha en cada idioma, la página de un tour con su calendario y el asistente.
