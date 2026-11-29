@@ -260,6 +260,8 @@ return [
 		'Areas of the island' => 'Zonas de la isla',
 		'Skye legal links (footer)' => 'Enlaces legales de Skye (pie)',
 		'© %s ShyPig' => '© %s ShyPig',
+		'Craft or workshop' => 'Artesanía o taller',
+		'Crafts and workshops' => 'Artesanía y talleres',
 		'Ask or plan your trip' => 'Pregunta o planifica tu viaje',
 		'Skye trip assistant' => 'Asistente de viaje de Skye',
 		'Close the assistant' => 'Cerrar el asistente',

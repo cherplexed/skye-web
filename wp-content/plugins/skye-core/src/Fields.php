@@ -208,7 +208,7 @@ final class Fields {
 	public static function experience(): array {
 		return [
 			'summary'         => [ 'type' => 'textarea', 'i18n' => true ],
-			'experience_type' => [ 'type' => 'enum', 'i18n' => false, 'choices' => [ 'tasting' => 'Tasting', 'cruise' => 'Cruise', 'wildlife' => 'Wildlife', 'kayak' => 'Kayak', 'fishing' => 'Fishing', 'mountain_guide' => 'Mountain guide', 'private_tour' => 'Private tour', 'adventure' => 'Adventure', 'cycling' => 'Cycling', 'wellness' => 'Wellness', 'sport' => 'Sport', 'ticket' => 'Ticket' ], 'default' => 'ticket' ],
+			'experience_type' => [ 'type' => 'enum', 'i18n' => false, 'choices' => [ 'tasting' => 'Tasting', 'cruise' => 'Cruise', 'wildlife' => 'Wildlife', 'kayak' => 'Kayak', 'fishing' => 'Fishing', 'mountain_guide' => 'Mountain guide', 'private_tour' => 'Private tour', 'adventure' => 'Adventure', 'cycling' => 'Cycling', 'wellness' => 'Wellness', 'sport' => 'Sport', 'craft' => 'Craft or workshop', 'ticket' => 'Ticket' ], 'default' => 'ticket' ],
 			'departure_place' => [ 'type' => 'relation', 'i18n' => false, 'to' => PostTypes::PLACE, 'max' => 1 ],
 			'duration_min'    => [ 'type' => 'number', 'i18n' => false ],
 			'price_from_gbp'  => [ 'type' => 'number', 'i18n' => false ],
