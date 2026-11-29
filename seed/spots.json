@@ -1,11 +1,15 @@
 {
- "_note": "Campsites that take motorhomes, paid overnight stops and service points on Skye (CONTRACTS.md §6). Researched on 27 Nov 2026. Campsites come from each site's own page; the overnight stops and service points come from motorhome guides published in 2026 and say so in their notes. No coordinates yet: the page links to a map search by name until someone records them on site. Left out for lack of a source of its own: Camus More (Kilmuir), South Skye Motorhome Park (Sleat), Blà Bheinn car park, Portnalong pier, Isle of Skye Candle Co. All unverified.",
+ "_note": "Campsites that take motorhomes, paid overnight stops and service points on Skye (CONTRACTS.md §6). Researched on 27 Nov 2026. Campsites come from each site's own page; the overnight stops and service points come from motorhome guides published in 2026 and say so in their notes. Coordinates added on 29 Nov 2026 for 11 of the 13: they are THIRD-PARTY data, taken from campsite and motorhome directories (Campercontact, Campsites.co.uk, park4night), each listed among the sources of its spot; only the Camping and Caravanning Club site publishes its own. None has been checked on the ground, and a directory pin can be the entrance, the reception or the middle of the field. Carbost Pier and the Elgol service point have no coordinates: no listing gave them, so the page still links to a map search by name. Left out for lack of a source of its own: Camus More (Kilmuir), South Skye Motorhome Park (Sleat), Blà Bheinn car park, Portnalong pier, Isle of Skye Candle Co. All unverified.",
  "spots": [
   {
    "slug": "camping-skye",
    "title": "Camping Skye",
    "spot_type": "campsite",
    "zone": "broadford",
+   "location": {
+    "lat": 57.2447,
+    "lng": -5.9183
+   },
    "services": [
     "electricity",
     "water",
@@ -25,6 +29,10 @@
     {
      "title": "UKCampsite.co.uk: Camping Skye, opening dates",
      "url": "https://www.ukcampsite.co.uk/sites/location.asp?revid=19332"
+    },
+    {
+     "title": "Campercontact: Camping Skye (coordinates)",
+     "url": "https://www.campercontact.com/en/md/97962"
     }
    ]
   },
@@ -33,6 +41,10 @@
    "title": "Sligachan Campsite",
    "spot_type": "campsite",
    "zone": "minginish-cuillin",
+   "location": {
+    "lat": 57.2915,
+    "lng": -6.177
+   },
    "services": [
     "electricity",
     "water",
@@ -49,6 +61,10 @@
     {
      "title": "Glen Sligachan: Sligachan Campsite, official page",
      "url": "https://www.glensligachan.com/sligachan-campsite"
+    },
+    {
+     "title": "Campercontact: Sligachan Campsite (coordinates)",
+     "url": "https://www.campercontact.com/en/md/29086"
     }
    ]
   },
@@ -57,6 +73,10 @@
    "title": "Glenbrittle Campsite",
    "spot_type": "campsite",
    "zone": "minginish-cuillin",
+   "location": {
+    "lat": 57.2022,
+    "lng": -6.2858
+   },
    "services": [
     "electricity",
     "dump",
@@ -70,6 +90,10 @@
     {
      "title": "Dunvegan Castle & Gardens: Glenbrittle Campsite & Café, official page",
      "url": "https://www.dunvegancastle.com/glenbrittle/campsite/"
+    },
+    {
+     "title": "Campercontact: Glenbrittle Campsite (coordinates)",
+     "url": "https://www.campercontact.com/en/md/27666"
     }
    ]
   },
@@ -78,6 +102,10 @@
    "title": "Kinloch Campsite",
    "spot_type": "campsite",
    "zone": "duirinish-waternish",
+   "location": {
+    "lat": 57.4317,
+    "lng": -6.5796
+   },
    "services": [
     "dump"
    ],
@@ -93,6 +121,10 @@
     {
      "title": "Dunvegan and District Community Council: Facilities for visitors",
      "url": "https://skye.scot/facilities/"
+    },
+    {
+     "title": "Campercontact: Kinloch Campsite (coordinates)",
+     "url": "https://www.campercontact.com/en/united-kingdom/scotland/-/26718/kinloch-campsite"
     }
    ]
   },
@@ -101,6 +133,10 @@
    "title": "Portree Campsite",
    "spot_type": "campsite",
    "zone": "portree",
+   "location": {
+    "lat": 57.4261,
+    "lng": -6.1869
+   },
    "services": [
     "electricity",
     "water",
@@ -120,6 +156,10 @@
     {
      "title": "UKCampsite.co.uk: Portree Campsite, opening dates",
      "url": "https://www.ukcampsite.co.uk/sites/location.asp?revid=2874"
+    },
+    {
+     "title": "Campercontact: Torvaig Campsite, now Portree Campsite (coordinates)",
+     "url": "https://www.campercontact.com/en/md/65441"
     }
    ]
   },
@@ -128,6 +168,10 @@
    "title": "Skye Camping and Caravanning Club Site",
    "spot_type": "campsite",
    "zone": "duirinish-waternish",
+   "location": {
+    "lat": 57.4868,
+    "lng": -6.4308
+   },
    "services": [
     "electricity",
     "dump",
@@ -150,6 +194,10 @@
    "title": "Staffin Caravan and Camping Site",
    "spot_type": "campsite",
    "zone": "trotternish",
+   "location": {
+    "lat": 57.6222,
+    "lng": -6.197
+   },
    "services": [
     "electricity",
     "dump",
@@ -167,6 +215,10 @@
     {
      "title": "Dunvegan and District Community Council: Facilities for visitors",
      "url": "https://skye.scot/facilities/"
+    },
+    {
+     "title": "Campercontact: Staffin Caravan & Camping Site (coordinates)",
+     "url": "https://www.campercontact.com/de/md/18569"
     }
    ]
   },
@@ -175,6 +227,10 @@
    "title": "Uig Bay Campsite",
    "spot_type": "campsite",
    "zone": "trotternish",
+   "location": {
+    "lat": 57.5862,
+    "lng": -6.3795
+   },
    "services": [
     "electricity",
     "water",
@@ -188,6 +244,10 @@
     {
      "title": "Uig Bay Campsite, official site",
      "url": "https://www.uig-camping-skye.co.uk/index.html"
+    },
+    {
+     "title": "Campsites.co.uk: Uig Bay Campsite (coordinates)",
+     "url": "https://campsites.co.uk/go/19544"
     }
    ]
   },
@@ -215,6 +275,10 @@
    "title": "Lisigarry Court car park, Portree",
    "spot_type": "aire",
    "zone": "portree",
+   "location": {
+    "lat": 57.4123,
+    "lng": -6.1959
+   },
    "services": [],
    "overnight_allowed": true,
    "no_booking": true,
@@ -227,6 +291,10 @@
     {
      "title": "Atlas Hire Drive: Isle of Skye motorhome guide",
      "url": "https://atlashiredrive.co.uk/trip-ideas/isle-of-skye-motorhome-guide/"
+    },
+    {
+     "title": "Campercontact: Portree seaside, Lisigarry Court (coordinates)",
+     "url": "https://www.campercontact.com/en/united-kingdom/scotland/portree/101616/portree-seaside"
     }
    ]
   },
@@ -235,6 +303,10 @@
    "title": "Portree waterfront disposal point",
    "spot_type": "dump_station",
    "zone": "portree",
+   "location": {
+    "lat": 57.4121,
+    "lng": -6.1966
+   },
    "services": [
     "dump"
    ],
@@ -250,6 +322,10 @@
     {
      "title": "Scotland Tourism: Where to stay on the Isle of Skye",
      "url": "https://www.scotlandtourism.org/where-to-stay-isle-of-skye/"
+    },
+    {
+     "title": "park4night: Portree, Lisigarry Court service point (coordinates)",
+     "url": "https://park4night.com/en/place/74524"
     }
    ]
   },
@@ -258,6 +334,10 @@
    "title": "Old Man of Storr car park disposal point",
    "spot_type": "dump_station",
    "zone": "trotternish",
+   "location": {
+    "lat": 57.4991,
+    "lng": -6.1578
+   },
    "services": [
     "dump"
    ],
@@ -268,6 +348,10 @@
     {
      "title": "Rolling Bothy: Skye motorhome aire and campsite guide",
      "url": "https://rollingbothy.com/blog/resources/isle-of-skye-motorhome-stopover-aire-guide"
+    },
+    {
+     "title": "Campercontact: Old Man of Storr service area (coordinates)",
+     "url": "https://www.campercontact.com/en/md/161864"
     }
    ]
   },

@@ -1,5 +1,5 @@
 {
- "_note": "Practical information about travelling to and around Skye (CONTRACTS.md §7b): what the planner bot needs to answer questions that belong to no single place. Researched on 28 Nov 2026; all unverified. Still to write for lack of a good source: money and tipping, internet and mobile operators, public toilets, ticks.",
+ "_note": "Practical information about travelling to and around Skye (CONTRACTS.md §7b): what the planner bot needs to answer questions that belong to no single place. Researched on 28 and 29 Nov 2026 from the sources listed in each guide; all unverified.",
  "guides": [
   {
    "slug": "getting-to-skye",
@@ -190,6 +190,206 @@
     {
      "title": "Portree Medical Centre: practice leaflet, January 2026",
      "url": "https://portreemedical.scot.nhs.uk/wp-content/uploads/2026/01/Practice-Leaflet-Jan-2026.pdf"
+    }
+   ]
+  },
+  {
+   "slug": "money-cards-and-tipping",
+   "title": "Money, cards and tipping",
+   "summary": "Pounds, cards almost everywhere, few cash machines once you leave Portree, and tipping that is polite but never required.",
+   "content": "<p>Scotland uses the pound sterling (£), like the rest of the United Kingdom. Debit and credit cards, including contactless, are widely accepted, so most visitors pay for almost everything by card. VisitScotland still advises carrying some cash for small shops, stalls and rural areas, and warns that islands and remote places have fewer cash machines.</p><p>On Skye, Bank of Scotland has a branch with a cash machine on Somerled Square in Portree. Do not count on finding one in the smaller villages: take out what you need in Portree, or before you cross to the island.</p><p>Some of the notes you are handed will look unfamiliar. Three Scottish banks print their own banknotes, worth exactly the same as Bank of England ones. They are harder to exchange outside the United Kingdom, so spend them or change them before you go home.</p><p>Tipping is not a strong custom. Around 10% in a restaurant is welcome and never compulsory, and in a taxi people usually round the fare up.</p>",
+   "sort_order": 5,
+   "faq": [
+    {
+     "question": "What currency is used on Skye?",
+     "answer": "The pound sterling (£), the same as in the rest of Scotland and the United Kingdom. One pound is 100 pence. Do not expect shops to take euros."
+    },
+    {
+     "question": "Can I pay by card everywhere?",
+     "answer": "Almost. Debit and credit cards, including contactless, are widely accepted in Scotland. Keep some cash for small shops, stalls and rural areas, as VisitScotland advises."
+    },
+    {
+     "question": "Where can I get cash on Skye?",
+     "answer": "In Portree: Bank of Scotland has a branch with a cash machine on Somerled Square. Cash machines are scarce elsewhere on the island, so do not leave it for the villages."
+    },
+    {
+     "question": "Are Scottish banknotes different?",
+     "answer": "They look different because three Scottish banks issue their own, but they are pounds and worth the same as Bank of England notes. Outside the United Kingdom they are harder to exchange, so use them up before you leave."
+    },
+    {
+     "question": "How much should I tip?",
+     "answer": "Tipping is polite but not expected. About 10% in a restaurant if you were happy with the service, and rounding up the fare in a taxi, is normal."
+    },
+    {
+     "question": "Do taxis take cards?",
+     "answer": "Most do, but ask the driver before you set off: machines fail and some drivers take only cash."
+    }
+   ],
+   "sources": [
+    {
+     "title": "VisitScotland: passports, visas and customs (money)",
+     "url": "https://www.visitscotland.com/planning/travel-information/passports-visas-customs"
+    },
+    {
+     "title": "University of Edinburgh: money, practical information for visitors",
+     "url": "https://www.ed.ac.uk/visit/city/basics/money"
+    },
+    {
+     "title": "Bank of Scotland: Portree branch",
+     "url": "https://branches.bankofscotland.co.uk/portree/somerled-square"
+    },
+    {
+     "title": "Nordic Visitor: money in Scotland",
+     "url": "https://www.nordicvisitor.com/scotland/travel-guide/money/"
+    }
+   ]
+  },
+  {
+   "slug": "phones-internet-and-power",
+   "title": "Phones, internet and power",
+   "summary": "Where your phone will and will not work on Skye, what to check with your operator before you travel, and which plug you need.",
+   "content": "<p>Mobile coverage on Skye is good in the villages and along the main roads and patchy or absent in many glens, on the coast and on the hill. As a measure of it, EE, one of the four British networks, said in December 2024 that it reached 98% of the population of Skye, Lochaber and Badenoch but only two thirds of the land. Download maps, tickets and booking confirmations before you leave your accommodation.</p><p>The United Kingdom has four mobile networks: EE, O2, Vodafone and Three. Every other brand runs on one of them. Ofcom, the regulator, has a free coverage checker that shows what each network offers at any postcode.</p><p>The European Union's roaming rules stopped applying in the United Kingdom at the end of 2020, so whether a Spanish or Italian contract includes the UK depends on your operator. Check before you travel, and set a spending limit if your plan does not cover it.</p><p>Sockets take the British three-pin plug (type G) at 230 volts. Visitors from the rest of Europe need an adapter, not a converter.</p>",
+   "sort_order": 6,
+   "faq": [
+    {
+     "question": "Will my phone work on Skye?",
+     "answer": "In Portree, Broadford and the other villages, and along the main roads, usually yes. In many glens, on remote coast and on the hills there is little or no signal, whatever your network."
+    },
+    {
+     "question": "Which mobile network is best on Skye?",
+     "answer": "It depends on where you are. The four networks are EE, O2, Vodafone and Three, and all other brands use one of them. Ofcom's coverage checker shows each one's signal at a given postcode, which is the reliable way to compare."
+    },
+    {
+     "question": "Is roaming in the UK included in my European contract?",
+     "answer": "Not automatically. EU roaming rules no longer apply in the United Kingdom, so each operator decides. Many include the UK, some charge a daily fee: check with yours before travelling."
+    },
+    {
+     "question": "What plug do I need?",
+     "answer": "The British type G plug, with three rectangular pins, at 230 volts. A simple adapter is enough for European devices."
+    },
+    {
+     "question": "How do I find my way without signal?",
+     "answer": "Download offline maps of the island before you set out, and carry a paper map on any walk away from the road. Do not rely on a phone to navigate on the hill."
+    },
+    {
+     "question": "Can I call the emergency services without coverage from my network?",
+     "answer": "Dial 999 or 112: an emergency call can use any network that reaches you. Where no network reaches at all, there is no call, which is why you tell someone your route before a walk."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Ofcom: mobile coverage checker",
+     "url": "https://checker.ofcom.org.uk/en-gb/mobile-coverage"
+    },
+    {
+     "title": "ISPreview: EE mobile coverage on Skye, December 2024",
+     "url": "https://www.ispreview.co.uk/index.php/2024/12/ee-uk-helicopters-in-new-4g-mast-to-boost-mobile-cover-on-skye.html"
+    },
+    {
+     "title": "Ofcom: EU roaming rules no longer apply in the UK",
+     "url": "https://ofcom.org.uk/news-centre/2021/travelling-abroad-check-for-roaming-charges"
+    },
+    {
+     "title": "Ofcom: using your mobile abroad",
+     "url": "https://www.ofcom.org.uk/phones-telecoms-and-internet/advice-for-consumers/costs-and-billing/using-your-mobile-abroad"
+    }
+   ]
+  },
+  {
+   "slug": "public-toilets",
+   "title": "Public toilets",
+   "summary": "Where the public toilets are on Skye, how the Comfort Scheme works and why it pays to stop when you see one.",
+   "content": "<p>Distances between toilets on Skye are long, and the most visited places have little or nothing nearby, so use one when you pass it. Highland Council lists public toilets on the island at Broadford, Dunvegan, Elgol, Glendale Hall, Kyleakin, Minginish Village Hall, Portree, Sconser ferry terminal, the Storr and Uig, with one more on Raasay.</p><p>Some of these are run by the council and others belong to its Comfort Scheme, in which a hall or a business opens its toilets to anyone, customer or not. The council's website has a map with every site and its opening times.</p><p>Opening times vary and some toilets are seasonal. The council says it aims to keep its own open around the clock, but that hours can change and a toilet can close for a time because of repairs or vandalism. Do not plan a day around one that you have not checked.</p><p>Elsewhere, cafés, visitor centres and ferry terminals have toilets for their customers. Away from any of them, the Scottish Outdoor Access Code asks you to go well away from water, paths and buildings, and to carry out paper.</p>",
+   "sort_order": 7,
+   "faq": [
+    {
+     "question": "Where are the public toilets on Skye?",
+     "answer": "Highland Council lists them at Broadford, Dunvegan, Elgol, Glendale Hall, Kyleakin, Minginish Village Hall, Portree, Sconser ferry terminal, the Storr and Uig, plus one on Raasay. Its website has a map with opening times."
+    },
+    {
+     "question": "Are there toilets at the Old Man of Storr?",
+     "answer": "Yes. The Storr is on Highland Council's list of public toilets, at the car park where the walk starts."
+    },
+    {
+     "question": "Are public toilets on Skye open all year?",
+     "answer": "Not all of them. Some are seasonal and hours vary from one to another. Check the council's map before relying on one, especially out of season or late in the day."
+    },
+    {
+     "question": "What is the Comfort Scheme?",
+     "answer": "A Highland Council scheme in which village halls and local businesses let anyone use their toilets, without having to buy anything. Several of the toilets listed on Skye are part of it."
+    },
+    {
+     "question": "Where are the toilets in Uig?",
+     "answer": "The council decided in 2025 to move public toilet provision in Uig to the port's new ferry terminal and to close the old block."
+    },
+    {
+     "question": "Is there a charge?",
+     "answer": "Some council toilets charge a small fee and others are free. It is sensible to carry a contactless card and a few coins."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Highland Council: public toilets in Skye and Lochalsh",
+     "url": "https://www.highland.gov.uk/directory/16/public-toilets/category/78"
+    },
+    {
+     "title": "Highland Council: public toilets, opening and Comfort Scheme",
+     "url": "https://www.highland.gov.uk/info/283/community_life_and_leisure/814/public_toilets_in_highland"
+    },
+    {
+     "title": "Highland Council: change to public toilet provision in Uig, June 2025",
+     "url": "https://www.highland.gov.uk/news/article/16724/change-to-public-toilet-provision-in-uig-isle-of-skye"
+    }
+   ]
+  },
+  {
+   "slug": "ticks",
+   "title": "Ticks",
+   "summary": "Ticks live in the grass and bracken of Skye. How to avoid them, how to take one off and when to see a doctor.",
+   "content": "<p>Ticks are tiny spider-like creatures that live in grass, bracken and heather and attach themselves to animals and people who brush past. They are part of walking anywhere in the Highlands and Islands. Most bites cause no harm, but some ticks carry the bacteria that cause Lyme disease, the most common illness passed on by ticks in Scotland. Health bodies put the risk as low and say that knowing what to do is what matters.</p><p>To avoid bites, keep to clear paths, stay out of dense vegetation, cover your skin (long trousers tucked into socks help) and use insect repellent. Check yourself, children and dogs when you get back, including behind the knees, the waist, the armpits and the hairline.</p><p>If you find one, take it off straight away: the sooner it comes off, the lower the chance of becoming ill. Use fine-tipped tweezers or a tick removal tool, grip it as close to the skin as you can and pull upwards slowly and firmly, without squeezing its body. Then clean the bite.</p><p>Lyme disease is treated with antibiotics and responds best when caught early. In the weeks after a bite, watch for a circular red rash that spreads, often like a bullseye, or for flu-like symptoms. If either appears, see a doctor and say that you were bitten by a tick.</p>",
+   "sort_order": 8,
+   "faq": [
+    {
+     "question": "Are there ticks on Skye?",
+     "answer": "Yes, as in the rest of the Highlands and Islands. They live in grass, bracken and heather, so you can pick one up on almost any walk off a surfaced path."
+    },
+    {
+     "question": "How do I avoid tick bites?",
+     "answer": "Keep to clear paths, avoid dense vegetation, cover your skin and use insect repellent. Check your skin when you get back, because a tick you find early does far less harm."
+    },
+    {
+     "question": "How do I remove a tick?",
+     "answer": "With fine-tipped tweezers or a tick removal tool: grip it as close to the skin as possible and pull upwards slowly and firmly, without squeezing it. Clean the bite afterwards."
+    },
+    {
+     "question": "Is a tick bite dangerous?",
+     "answer": "Usually not. Most bites cause no problem. A small share of ticks carry the bacteria behind Lyme disease, which is why you remove them quickly and watch the bite afterwards."
+    },
+    {
+     "question": "What are the signs of Lyme disease?",
+     "answer": "A circular red rash around the bite that grows, often shaped like a bullseye, or flu-like symptoms. See a doctor if you notice them and mention the tick: it is treated with antibiotics, best early."
+    },
+    {
+     "question": "Where can I buy a tick remover?",
+     "answer": "Pharmacies and outdoor shops sell them. Buy one before a walking holiday rather than after the first bite."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Public Health Scotland: ticks and Lyme disease awareness, May 2026",
+     "url": "https://publichealthscotland.scot/our-blog/2026/may/let-s-talk-ticks-lyme-disease-awareness/"
+    },
+    {
+     "title": "Highland Council: ticks and Lyme disease",
+     "url": "https://www.highland.gov.uk/ticks"
+    },
+    {
+     "title": "Forestry and Land Scotland: check for ticks",
+     "url": "https://forestryandland.gov.scot/visit/activities/walking/check-for-ticks"
+    },
+    {
+     "title": "NHS Western Isles: ticks and Lyme disease leaflet",
+     "url": "https://www.wihb.scot.nhs.uk/wp-content/uploads/2021/03/Ticks-and-Lyme-Disease.pdf"
     }
    ]
   }
