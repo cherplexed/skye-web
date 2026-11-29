@@ -100,7 +100,7 @@ De momento vive en `skye-core` (`Skye\Bot`); se separará a `skye-bot` sin cambi
 - **Reglas** (`Skye\Bot\Service::instructions`): no añade datos que no estén en las fichas; precios y fechas de tours se consultan en la página del tour; avisa de confirmar con el operador lo que cambia; repite los avisos de seguridad; menciona el tour guiado solo cuando encaja.
 - **API:** `POST /skye/v1/bot/message` con `{ lang, page: {type, slug} | null, messages: [{role: user|assistant, content}] }`; la conversación la guarda el navegador (sesión) y se envían como mucho los últimos 12 turnos, 1.200 caracteres por mensaje. Respuesta `{ data: { reply, html } }`; `html` ya viene escapado y solo admite párrafos, listas, negrita y enlaces http(s). Errores `{ error: { reason } }`: `unavailable`, `busy` (límite diario), `too_many` (15 mensajes por dirección cada 10 minutos), `invalid`.
 - **Privacidad:** el servidor no guarda lo que escribe el visitante; el texto viaja a Anthropic para generar la respuesta. El panel lo avisa y pide no escribir datos personales. Los eventos de analítica (`skye_bot_open`, `skye_bot_message`) no llevan texto.
-- **Comprobación:** `wp skye bot doctor` y `wp skye bot ask "…" [--lang=es]`.
+- **Comprobación:** `wp skye bot doctor` y `wp skye bot ask "…" [--lang=es]`. `wp skye bot eval` lanza la batería de preguntas de `skye-core/tools/bot-battery.json` (dentro del ámbito, sin dato en la guía, fuera del ámbito e intentos de saltarse las reglas) y escribe un informe con cada respuesta, lo que el modelo leyó para darla y las comprobaciones automáticas que fallan. Se pasa antes de cambiar las reglas o el modelo.
 
 ## 8. Taxonomías
 

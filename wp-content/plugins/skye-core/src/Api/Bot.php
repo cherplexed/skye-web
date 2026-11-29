@@ -67,7 +67,10 @@ final class Bot {
 			}
 			return self::error( $e->reason, $e->status );
 		}
-		$response = new WP_REST_Response( [ 'data' => [ 'reply' => $out['reply'], 'html' => BotReply::html( $out['reply'], $host ) ] ], 200 );
+		if ( $out['truncated'] ) {
+			error_log( 'skye bot: an answer ran out of room and was cut' ); // phpcs:ignore WordPress.PHP.DevelopmentFunctions.error_log_error_log
+		}
+		$response = new WP_REST_Response( [ 'data' => [ 'reply' => $out['reply'], 'html' => BotReply::html( $out['reply'], $host ), 'truncated' => $out['truncated'] ] ], 200 );
 		$response->header( 'Cache-Control', 'no-store' );
 		return $response;
 	}
