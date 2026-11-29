@@ -149,13 +149,13 @@ final class I18nTest extends TestCase {
 				}
 			}
 		}
-		foreach ( [ 'places', 'tours', 'routes', 'spots', 'guides' ] as $name ) {
+		foreach ( [ 'places', 'tours', 'routes', 'spots', 'experiences', 'guides' ] as $name ) {
 			$this->assertSame( array_column( self::json( "$name.json" )[ $name ], 'slug' ), array_keys( self::json( "es/$name.json" )[ $name ] ), "Spanish translates every item of $name, in order" );
 		}
 	}
 
 	private function check_translated_seed( string $lang ): void {
-		$types = [ 'places' => PostTypes::PLACE, 'tours' => PostTypes::TOUR, 'routes' => PostTypes::ROUTE, 'spots' => PostTypes::MOTORHOME, 'guides' => PostTypes::GUIDE ];
+		$types = [ 'places' => PostTypes::PLACE, 'tours' => PostTypes::TOUR, 'routes' => PostTypes::ROUTE, 'spots' => PostTypes::MOTORHOME, 'experiences' => PostTypes::EXPERIENCE, 'guides' => PostTypes::GUIDE ];
 		foreach ( $types as $name => $post_type ) {
 			if ( ! is_file( __DIR__ . "/../../seed/$lang/$name.json" ) ) {
 				continue; // A language can be translated in stages.

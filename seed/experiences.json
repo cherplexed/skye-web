@@ -1,0 +1,543 @@
+{
+ "_note": "Things to do on Skye with an operator (CONTRACTS.md §7): boat trips, wildlife, distilleries, kayaking, guides and others. Researched on 29 Nov 2026 from each operator's own page where it could be read and otherwise from its VisitScotland listing or a local guide, all named in the sources of each entry. A price is given only where one of those sources states it, as a 'from' price for 2026. Being listed is not a recommendation and no operator has been contacted. All unverified.",
+ "experiences": [
+  {
+   "slug": "bella-jane-loch-coruisk",
+   "title": "Boat to Loch Coruisk with Bella Jane",
+   "summary": "From Elgol across Loch Scavaig to the seal colony and Loch Coruisk, in the heart of the Cuillin, with time ashore.",
+   "content": "<p>The standard trip lasts three hours in all, with an hour and a half ashore at Loch Coruisk. There is a shorter trip of about an hour and a half that does not land, meant for families with small children or anyone who prefers not to walk, and a flexible return that leaves three to six and a half hours ashore, enough to walk round the loch.</p><p>The operator lists the standard trip from £26 per adult and £15 per child, the non-landing trip from £18, and the long day from £30; prices change with the season. Trips depend on the sea and the weather.</p>",
+   "experience_type": "cruise",
+   "zone": "broadford",
+   "provider": "Bella Jane Boat Trips",
+   "departure_place": [
+    "elgol"
+   ],
+   "duration_min": 180,
+   "price_from_gbp": 26,
+   "languages": [
+    "en"
+   ],
+   "season": "April to October, every day",
+   "suitable_for": [
+    "children"
+   ],
+   "booking_url": "https://www.bellajane.co.uk",
+   "sources": [
+    {
+     "title": "VisitScotland: Loch Coruisk standard return trip, Bella Jane",
+     "url": "https://www.visitscotland.com/info/tours/loch-coruisk-standard-return-trip-3hrs-df0988df"
+    },
+    {
+     "title": "VisitScotland: Mini return trip (non-landing), Bella Jane",
+     "url": "https://visitscotland.com/info/tours/mini-return-trip-non-landing-15hrs-b0b628ff"
+    },
+    {
+     "title": "VisitScotland: Midi or maxi day, Bella Jane",
+     "url": "https://visitscotland.com/info/tours/midi-or-maxi-day-flexi-return-trip-up-to-8-hrs-c2a06367"
+    }
+   ]
+  },
+  {
+   "slug": "misty-isle-boat-trips",
+   "title": "Boat to Loch Coruisk with Misty Isle",
+   "summary": "A family-run boat from Elgol into the Cuillin, with time ashore to reach the viewpoint over Loch Coruisk. The crew list Spanish among their languages.",
+   "content": "<p>The standard trip is a half day and its most popular one: a slow cruise past the seals to the landing, and time ashore. Seals are seen on every trip, and porpoises, eagles, dolphins or minke whales sometimes. All the boats have a toilet on board and hot drinks are served.</p><p>In the nesting season, from late April to late July, there are also trips out to Rum and Canna to see puffins. Private charters run all year.</p>",
+   "experience_type": "cruise",
+   "zone": "broadford",
+   "provider": "Misty Isle Boat Trips",
+   "departure_place": [
+    "elgol"
+   ],
+   "languages": [
+    "en",
+    "es"
+   ],
+   "season": "March to November, every day except Sunday",
+   "suitable_for": [
+    "children"
+   ],
+   "sources": [
+    {
+     "title": "VisitScotland: Misty Isle Boat Trips, standard trip",
+     "url": "https://visitscotland.com/info/tours/standard-trip-b2852037"
+    }
+   ]
+  },
+  {
+   "slug": "aquaxplore-small-isles",
+   "title": "Fast boat to Soay, Rum and Canna with AquaXplore",
+   "summary": "Fast wildlife trips from Elgol to the Small Isles: seals, dolphins and sea eagles, and puffins from May to July.",
+   "content": "<p>The shortest trip is an hour and a half round the island of Soay, the foot of the Cuillin and the seal colony, listed from £30 per adult and £22 per child. The Puffin Run to the Small Isles takes about four hours and is listed from £60 per adult. The operator says puffins are guaranteed between May and July.</p><p>It is run by the same company as the Bella Jane, from the same jetty. Booking ahead is advised and trips depend on the weather.</p>",
+   "experience_type": "wildlife",
+   "zone": "broadford",
+   "provider": "AquaXplore",
+   "departure_place": [
+    "elgol"
+   ],
+   "duration_min": 90,
+   "price_from_gbp": 30,
+   "languages": [
+    "en"
+   ],
+   "season": "April to October",
+   "booking_url": "https://www.aquaxplore.co.uk",
+   "sources": [
+    {
+     "title": "VisitScotland: Isle of Soay, Cuillin and seals, AquaXplore",
+     "url": "https://www.visitscotland.com/info/tours/isle-of-soay-cuillin-mountains-and-seals-15hr-trip-2-64fc7ba8"
+    },
+    {
+     "title": "VisitScotland: The Puffin Run, AquaXplore",
+     "url": "https://visitscotland.com/info/tours/the-puffin-run-small-isles-tour-c-4hr-trip-trip-4-9963fc93"
+    }
+   ]
+  },
+  {
+   "slug": "stardust-boat-trips",
+   "title": "Sea eagle boat trips from Portree with Stardust",
+   "summary": "Wildlife cruises from Portree harbour into the Sound of Raasay, known for close views of white-tailed sea eagles.",
+   "content": "<p>The Skye and Raasay cruise lasts two hours and takes in the sea caves, the seal colonies and the territories of the eagles. In summer a longer trip of three and a half to four hours goes north towards Kilt Rock and the island of Rona to look for whales. Seals, dolphins and porpoises are seen regularly.</p><p>Boats carry at most 12 passengers and have a toilet on board. Some of the vessels take wheelchairs, and dogs are welcome. No food or drink is served, so bring your own.</p>",
+   "experience_type": "wildlife",
+   "zone": "portree",
+   "provider": "Stardust Boat Trips",
+   "departure_place": [
+    "portree"
+   ],
+   "duration_min": 120,
+   "languages": [
+    "en"
+   ],
+   "suitable_for": [
+    "children",
+    "dogs",
+    "reduced_mobility"
+   ],
+   "sources": [
+    {
+     "title": "Love to Visit: Stardust Boat Trips, Skye and Raasay cruise",
+     "url": "https://www.lovetovisit.com/uk-attractions/stardust-boat-trips/skye-and-raasay-sea-eagle-wildlife-cruise"
+    },
+    {
+     "title": "Love to Visit: Stardust Boat Trips, Kilt Rock and Rona whale trail",
+     "url": "https://www.lovetovisit.com/uk-attractions/stardust-boat-trips/kilt-rockisle-of-rona-whale-trail"
+    },
+    {
+     "title": "Isle of Skye guide: boat trips",
+     "url": "https://www.isleofskye.com/activities/boat-trips"
+    }
+   ]
+  },
+  {
+   "slug": "dunvegan-castle-seal-trips",
+   "title": "Seal boats at Dunvegan Castle",
+   "summary": "A 25-minute trip in a small open boat from the jetty below the castle to the seal colony of Loch Dunvegan.",
+   "content": "<p>The boats run from Monday to Friday between 10am and 5pm, with the last departure at 4.30pm, when the sea and the weather allow. There is no booking: places are given in order of arrival.</p><p>The price is £14.50 per adult and £10.50 per child, and it is only valid together with a ticket for the castle or the gardens. Dogs are not allowed on the boats. The castle also runs longer loch cruises and fishing trips, booked by phone.</p>",
+   "experience_type": "wildlife",
+   "zone": "duirinish-waternish",
+   "provider": "Dunvegan Castle & Gardens",
+   "departure_place": [
+    "dunvegan-castle"
+   ],
+   "duration_min": 25,
+   "price_from_gbp": 14.5,
+   "languages": [
+    "en"
+   ],
+   "season": "During the castle's open season, Monday to Friday",
+   "suitable_for": [
+    "children"
+   ],
+   "booking_url": "https://www.dunvegancastle.com/seal-trip/",
+   "sources": [
+    {
+     "title": "Dunvegan Castle & Gardens: seal trips",
+     "url": "https://www.dunvegancastle.com/seal-trip/"
+    }
+   ]
+  },
+  {
+   "slug": "divers-eye-boat-trips",
+   "title": "Wildlife boat trips from Stein with Divers Eye",
+   "summary": "Small-group trips from the jetty at Stein round the north-west coast: seals and seabirds in Loch Bay, and whales, dolphins and puffins further out.",
+   "content": "<p>The two-hour trip stays in the sheltered waters of Loch Bay, so it depends less on the weather, and is listed from £30 per person. The half-day trip goes out to Waternish Point, where the operator says dolphin and whale encounters are frequent, from £55. There are also sunset trips, landings on the islands, fishing and private charters; the operator gives a range of £30 to £65 per person.</p><p>Groups are of up to 16 people. Trips last from an hour and a half to a full day.</p>",
+   "experience_type": "wildlife",
+   "zone": "duirinish-waternish",
+   "provider": "Divers Eye Boat Trips",
+   "departure_place": [
+    "stein"
+   ],
+   "duration_min": 120,
+   "price_from_gbp": 30,
+   "languages": [
+    "en"
+   ],
+   "season": "April to October; the Loch Bay trip from March to November",
+   "suitable_for": [
+    "children"
+   ],
+   "sources": [
+    {
+     "title": "VisitScotland: Divers Eye, Lochbay islands",
+     "url": "https://www.visitscotland.com/info/tours/watch-wildlife-seals-seabirds-heritage-lochbay-islands-927d8e59"
+    },
+    {
+     "title": "VisitScotland: Divers Eye, whales at Waternish Point",
+     "url": "https://www.visitscotland.com/info/tours/watch-wildlife-whales-waternish-pt-aecfd6c3"
+    }
+   ]
+  },
+  {
+   "slug": "skyexplorer-boat-trips",
+   "title": "Puffin and whale trips from Uig with SkyeXplorer",
+   "summary": "Daily boat trips from Uig harbour to the puffin and seal colonies of the north of Skye, and longer trips to look for whales.",
+   "content": "<p>The puffin trip lasts 90 minutes. The wildlife and whale trip lasts three and a half hours and runs from June to September. The operator promises puffins and seals, and whales and eagles with luck.</p>",
+   "experience_type": "wildlife",
+   "zone": "trotternish",
+   "provider": "SkyeXplorer Boat Trips",
+   "departure_place": [
+    "uig"
+   ],
+   "duration_min": 90,
+   "languages": [
+    "en"
+   ],
+   "season": "April to September",
+   "suitable_for": [
+    "children"
+   ],
+   "sources": [
+    {
+     "title": "VisitScotland: SkyeXplorer, puffin trip",
+     "url": "https://visitscotland.com/info/tours/puffin-trip-6bf16690"
+    },
+    {
+     "title": "Isle of Skye guide: Skye boat trips",
+     "url": "https://www.isleofskye.com/activities/boat-trips/skye-boat-trips"
+    }
+   ]
+  },
+  {
+   "slug": "go-to-st-kilda",
+   "title": "Day trip to St Kilda",
+   "summary": "A full day by fast boat from Stein to St Kilda, the abandoned archipelago 85 miles out in the Atlantic and a double UNESCO World Heritage Site.",
+   "content": "<p>The crossing takes about four hours each way, three and a half on a good day, across the Minch and through the Western Isles. St Kilda has the largest seabird colony of north-west Europe, with puffins, fulmars and one of the largest gannet colonies in the world.</p><p>The operator says it is the only one running day trips to St Kilda from Skye. It is a long day on open sea and it depends entirely on the weather: check sailings and availability with the operator.</p>",
+   "experience_type": "cruise",
+   "zone": "duirinish-waternish",
+   "provider": "Go to St Kilda",
+   "departure_place": [
+    "stein"
+   ],
+   "languages": [
+    "en"
+   ],
+   "season": "April to October",
+   "sources": [
+    {
+     "title": "VisitScotland: Day trip to St Kilda",
+     "url": "https://Www.visitscotland.com/info/tours/day-trip-to-st-kilda-f9877071"
+    },
+    {
+     "title": "Hidden Scotland: Go to St Kilda",
+     "url": "https://hiddenscotland.com/listings/go-to-st-kilda"
+    }
+   ]
+  },
+  {
+   "slug": "talisker-distillery-tour",
+   "title": "Talisker Distillery tour and tasting",
+   "summary": "The guided tour of the oldest working distillery on Skye, on the shore of Loch Harport at Carbost, ending with a tasting.",
+   "content": "<p>Talisker has made whisky here since 1830. The Distillery Tour and Tasting is the introductory visit; there are longer tastings for those who already know the whisky. Booking ahead is strongly recommended, above all in summer. Children under 8 cannot join the tours and groups are of 16 people at most.</p><p>The distillery is about 45 minutes by car from Portree. It closes its production for maintenance from 11 October to 1 November 2026, when the tour does not run, although the shop stays open seven days a week.</p>",
+   "experience_type": "tasting",
+   "zone": "minginish-cuillin",
+   "provider": "Talisker Distillery",
+   "departure_place": [
+    "talisker-distillery"
+   ],
+   "languages": [
+    "en"
+   ],
+   "season": "All year; no tour from 11 October to 1 November 2026",
+   "booking_url": "https://www.malts.com/en/experiences/talisker-distillery-tour-and-tasting",
+   "sources": [
+    {
+     "title": "Talisker Distillery: plan your visit",
+     "url": "https://www.malts.com/en-au/talisker/visit"
+    },
+    {
+     "title": "Talisker Distillery: tour and tasting",
+     "url": "https://www.malts.com/en/experiences/talisker-distillery-tour-and-tasting"
+    },
+    {
+     "title": "Hidden Scotland: Talisker Distillery",
+     "url": "https://hiddenscotland.com/listings/talisker-distillery"
+    }
+   ]
+  },
+  {
+   "slug": "torabhaig-distillery-tour",
+   "title": "Torabhaig Distillery tour",
+   "summary": "A small-group tour of Skye's second distillery, in a restored farmstead on the Sleat peninsula, with a café and shop.",
+   "content": "<p>Torabhaig has been distilling since January 2017. The regular tour lasts about 45 minutes, goes through the production area and ends with a guided tasting; there is also a whisky and chocolate pairing with a local chocolatier, and a longer warehouse tour. Tours are limited to eight people, so book ahead.</p><p>Children of 12 and under are not admitted on the tour. The visitor centre has accessible toilets and welcomes people who are not taking a tour. Prices differ from one source to another, so check them and the opening times on the distillery's booking page.</p>",
+   "experience_type": "tasting",
+   "zone": "sleat",
+   "provider": "Torabhaig Distillery",
+   "duration_min": 45,
+   "languages": [
+    "en"
+   ],
+   "suitable_for": [
+    "reduced_mobility"
+   ],
+   "booking_url": "https://torabhaig.com/book-a-tour/",
+   "sources": [
+    {
+     "title": "Torabhaig Distillery: book a tour",
+     "url": "https://torabhaig.com/book-a-tour/"
+    },
+    {
+     "title": "Torabhaig Distillery: accessibility statement",
+     "url": "https://torabhaig.com/pages/accessibility-statement"
+    },
+    {
+     "title": "CalMac: Torabhaig Distillery",
+     "url": "https://www.calmac.co.uk/en-gb/explore/activities/torabhaig-distillery-isle-of-skye/"
+    },
+    {
+     "title": "VisitScotland: Torabhaig Distillery",
+     "url": "https://www.visitscotland.com/info/see-do/torabhaig-distillery-p1782771"
+    }
+   ]
+  },
+  {
+   "slug": "isle-of-raasay-distillery-tour",
+   "title": "Isle of Raasay Distillery tour and tasting",
+   "summary": "A short ferry from Sconser and a walk up from the pier: a tour of Raasay's distillery with a tasting of its single malt and its gin.",
+   "content": "<p>The Tour and Tasting lasts 45 to 60 minutes and costs £22 per adult and £8 for children of 8 to 17. A tasting with whisky, gin and three chocolates costs £30 per adult. The distillery recommends booking online, and offers tours in French and German with prior notice.</p><p>The CalMac ferry from Sconser takes about 25 minutes and runs seven days a week. It cannot be booked: be at the terminal at least 10 minutes before the sailing. The distillery times its tours to the ferry. There is no fuel on Raasay.</p>",
+   "experience_type": "tasting",
+   "zone": "raasay",
+   "provider": "Isle of Raasay Distillery",
+   "departure_place": [
+    "raasay"
+   ],
+   "duration_min": 60,
+   "price_from_gbp": 22,
+   "languages": [
+    "en",
+    "fr",
+    "de"
+   ],
+   "booking_url": "https://raasaydistillery.com/book-whisky-tours/",
+   "sources": [
+    {
+     "title": "Isle of Raasay Distillery: book a tour",
+     "url": "https://raasaydistillery.com/book-whisky-tours/"
+    },
+    {
+     "title": "Isle of Raasay Distillery: how to get here",
+     "url": "https://raasaydistillery.com/how-to-get-here/"
+    },
+    {
+     "title": "VisitScotland: Isle of Raasay Distillery",
+     "url": "https://visitscotland.com/info/see-do/isle-of-raasay-distillery-p1490811"
+    }
+   ]
+  },
+  {
+   "slug": "south-skye-sea-kayak",
+   "title": "Guided sea kayaking in the south of Skye",
+   "summary": "Half-day and full-day sea kayak trips with a qualified leader, for beginners and for paddlers with experience.",
+   "content": "<p>The half day is a taster session to find out whether kayaking is for you. The full day teaches the skills needed for the trip and usually includes a picnic on a remote beach. Private trips for a couple, a family or a group can be arranged, with flexible times and places.</p><p>The operator lists the full day from £114.48 per adult, with discounts for groups of four or more. Two different prices are published for the half day (£65 and £73.63), so confirm it when you book.</p>",
+   "experience_type": "kayak",
+   "zone": "sleat",
+   "provider": "South Skye Sea Kayak",
+   "languages": [
+    "en"
+   ],
+   "season": "March to October",
+   "suitable_for": [
+    "children"
+   ],
+   "sources": [
+    {
+     "title": "VisitScotland: South Skye Sea Kayak, full day",
+     "url": "https://visitscotland.com/info/tours/full-day-sea-kayak-discover-skye-ecd6c342"
+    },
+    {
+     "title": "VisitScotland: South Skye Sea Kayak, half day",
+     "url": "https://www.visitscotland.com/info/tours/half-day-coastal-explore-dc2f7cc9"
+    },
+    {
+     "title": "CalMac: South Skye Sea Kayak",
+     "url": "https://www.calmac.co.uk/en-gb/explore/activities/south-skye-sea-kayak/"
+    }
+   ]
+  },
+  {
+   "slug": "skye-guides",
+   "title": "Mountain guides for the Cuillin",
+   "summary": "A private guide for the Black Cuillin: its twelve Munros, the Inaccessible Pinnacle and the traverse of the whole ridge.",
+   "content": "<p>The Cuillin are the hardest mountains in Britain to climb and most of their summits need scrambling, a rope and route-finding. Days last from six to ten hours. The Inaccessible Pinnacle, the one Munro that is a rock climb, is normally tried on the day with the best forecast of the week.</p><p>The rates for 2026 are per day for a guide working only for your party, not per person: £320 for one client, £350 for two and £405 for three. Technical equipment is included.</p>",
+   "experience_type": "mountain_guide",
+   "zone": "minginish-cuillin",
+   "provider": "Skye Guides",
+   "duration_min": 480,
+   "price_from_gbp": 320,
+   "languages": [
+    "en"
+   ],
+   "booking_url": "https://skyeguides.co.uk/summer-activities/",
+   "sources": [
+    {
+     "title": "Skye Guides: Munros and the Inaccessible Pinnacle, prices 2026",
+     "url": "https://skyeguides.co.uk/?p=259"
+    },
+    {
+     "title": "Skye Guides: climbing and Munros",
+     "url": "https://skyeguides.co.uk/summer-activities/"
+    }
+   ]
+  },
+  {
+   "slug": "skye-adventure",
+   "title": "Coasteering and gorge walking with Skye Adventure",
+   "summary": "Guided half days jumping and swimming along the coast or down a river gorge, and guided days on the hills and the Cuillin.",
+   "content": "<p>There is no base to turn up at. You book a session and, once it is confirmed, they send the time and the place, chosen on the day for the weather. Gorge walking usually meets at the Sligachan hotel. A half day lasts three to four hours including travel and changing, and coasteering asks for some swimming ability and moderate fitness.</p><p>A travel guide that lists the operator gives £70 for coasteering or gorge walking, and £320 a day for one person on the Cuillin. These figures do not come from the operator, so confirm them when you book.</p>",
+   "experience_type": "adventure",
+   "zone": "minginish-cuillin",
+   "provider": "Skye Adventure",
+   "departure_place": [
+    "sligachan"
+   ],
+   "duration_min": 210,
+   "languages": [
+    "en"
+   ],
+   "sources": [
+    {
+     "title": "Hidden Scotland: Skye Adventure",
+     "url": "https://hiddenscotland.com/listings/skye-adventure"
+    },
+    {
+     "title": "Isle of Skye guide: Skye Adventure",
+     "url": "https://www.isleofskye.com/activities/outdoor-activities/skye-adventure"
+    }
+   ]
+  },
+  {
+   "slug": "skye-ghillie",
+   "title": "Fly fishing and wild walks with Skye Ghillie",
+   "summary": "A local guide for fly fishing on Skye's rivers and hill lochs, with tuition for beginners, and for walks to look for eagles, otters and deer.",
+   "content": "<p>A ghillie is the traditional Highland guide for fishing and the hill. The service covers experienced anglers and tuition for novices, and guided walks off the beaten track all year round, with white-tailed and golden eagles, otters and red deer among the wildlife mentioned.</p>",
+   "experience_type": "fishing",
+   "zone": "minginish-cuillin",
+   "provider": "Skye Ghillie",
+   "languages": [
+    "en"
+   ],
+   "season": "All year",
+   "sources": [
+    {
+     "title": "VisitScotland: Skye Ghillie fly fishing and wild walks",
+     "url": "https://www.visitscotland.com/info/see-do/skye-ghillie-fly-fishing-wild-walks-p263851"
+    },
+    {
+     "title": "Isle of Skye guide: Skye Ghillie",
+     "url": "https://www.isleofskye.com/activities/outdoor-activities/skye-ghillie"
+    }
+   ]
+  },
+  {
+   "slug": "skyefari-wildlife-tours",
+   "title": "Wildlife watching tours by minibus with Skyefari",
+   "summary": "Private tours round Skye by minibus to look for wildlife: a full day, or a shorter outing from dusk into the dark.",
+   "content": "<p>The full-day tour is suggested for family groups. The Dusk to Dark outing lasts two to three hours and goes out when the nocturnal animals do. Both can be booked as a private charter, and they run all year.</p>",
+   "experience_type": "private_tour",
+   "zone": "portree",
+   "provider": "Skyefari",
+   "duration_min": 120,
+   "languages": [
+    "en"
+   ],
+   "season": "All year",
+   "suitable_for": [
+    "children"
+   ],
+   "sources": [
+    {
+     "title": "VisitScotland: Dusk to Dark Night Skyefari",
+     "url": "https://www.visitscotland.com/fr-fr/info/tours/dusk-to-dark-night-skyefari-53264684"
+    },
+    {
+     "title": "Isle of Skye guide: outdoor activities",
+     "url": "https://www.isleofskye.com/activities/outdoor-activities"
+    }
+   ]
+  },
+  {
+   "slug": "bikes-on-the-brae",
+   "title": "Bike and e-bike hire in Staffin",
+   "summary": "Electric and ordinary bikes for hire at Staffin harbour, with advice on local routes: a way to see Trotternish without a car.",
+   "content": "<p>Bikes can be hired for a day or for several days, and the shop also does repairs. VisitScotland also mentions Skye EBikes, in the north of the island, for exploring the Trotternish peninsula.</p>",
+   "experience_type": "cycling",
+   "zone": "trotternish",
+   "provider": "Bikes on the Brae",
+   "languages": [
+    "en"
+   ],
+   "sources": [
+    {
+     "title": "Isle of Skye guide: outdoor activities",
+     "url": "https://www.isleofskye.com/activities/outdoor-activities"
+    },
+    {
+     "title": "VisitScotland: things to do on the Isle of Skye",
+     "url": "https://www.visitscotland.com/places-to-go/islands/isle-skye/things-to-do?page=1"
+    }
+   ]
+  },
+  {
+   "slug": "staffin-sea-sauna",
+   "title": "Sea sauna at Staffin harbour",
+   "summary": "A wood-fired, Scandinavian-style sauna by the water at Staffin harbour, described as the first sea sauna on Skye.",
+   "content": "<p>It stands at Staffin harbour, a few minutes from the Quiraing and Kilt Rock, so it fits at the start or the end of a day on Trotternish. Check sessions and prices with the operator.</p>",
+   "experience_type": "wellness",
+   "zone": "trotternish",
+   "provider": "Staffin Sea Sauna",
+   "languages": [
+    "en"
+   ],
+   "sources": [
+    {
+     "title": "Isle of Skye guide: outdoor activities",
+     "url": "https://www.isleofskye.com/activities/outdoor-activities"
+    },
+    {
+     "title": "VisitScotland: things to do on the Isle of Skye",
+     "url": "https://www.visitscotland.com/places-to-go/islands/isle-skye/things-to-do"
+    }
+   ]
+  },
+  {
+   "slug": "isle-of-skye-golf-club",
+   "title": "Golf at Sconser",
+   "summary": "A seaside golf course at Sconser, close to the Raasay ferry, looking out to Raasay and inland to the Red Cuillin.",
+   "content": "<p>The club is a short distance from the Sconser ferry terminal, on the main road between Broadford and Portree. Check green fees and visitor times with the club.</p>",
+   "experience_type": "sport",
+   "zone": "minginish-cuillin",
+   "provider": "Isle of Skye Golf Club",
+   "languages": [
+    "en"
+   ],
+   "sources": [
+    {
+     "title": "Isle of Raasay Distillery: things to see and do",
+     "url": "https://raasaydistillery.com/things-to-do-places-to-see/"
+    },
+    {
+     "title": "VisitScotland: things to do on the Isle of Skye",
+     "url": "https://www.visitscotland.com/places-to-go/islands/isle-skye/things-to-do?page=6"
+    }
+   ]
+  }
+ ]
+}

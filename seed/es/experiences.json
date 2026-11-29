@@ -1,0 +1,111 @@
+{
+ "_note": "Traducción al español de seed/experiences.json: solo los textos.",
+ "experiences": {
+  "bella-jane-loch-coruisk": {
+   "title": "Barco al Loch Coruisk con Bella Jane",
+   "summary": "Desde Elgol, por el Loch Scavaig, hasta la colonia de focas y el Loch Coruisk, en pleno corazón de los Cuillin, con tiempo en tierra.",
+   "content": "<p>La salida estándar dura tres horas en total, con hora y media en tierra en el Loch Coruisk. Hay una más corta, de hora y media aproximadamente, que no desembarca, pensada para familias con niños pequeños o para quien prefiera no caminar, y un regreso flexible que deja entre tres y seis horas y media en tierra, suficiente para rodear el lago a pie.</p><p>El operador anuncia la salida estándar desde 26 £ por adulto y 15 £ por niño, la que no desembarca desde 18 £ y la jornada larga desde 30 £; los precios cambian según la temporada. Las salidas dependen del mar y del tiempo.</p>",
+   "season": "De abril a octubre, todos los días"
+  },
+  "misty-isle-boat-trips": {
+   "title": "Barco al Loch Coruisk con Misty Isle",
+   "summary": "Un barco familiar de Elgol a los Cuillin, con tiempo en tierra para subir al mirador del Loch Coruisk. Indican el español entre sus idiomas.",
+   "content": "<p>La salida estándar es de medio día y la más solicitada: una travesía tranquila junto a las focas hasta el desembarcadero y tiempo en tierra. Se ven focas en todas las salidas y, a veces, marsopas, águilas, delfines o rorcuales aliblancos. Todos los barcos tienen aseo a bordo y se sirven bebidas calientes.</p><p>En la época de cría, de finales de abril a finales de julio, hay también salidas a Rum y Canna para ver frailecillos. Los chárteres privados funcionan todo el año.</p>",
+   "season": "De marzo a noviembre, todos los días salvo el domingo"
+  },
+  "aquaxplore-small-isles": {
+   "title": "Lancha rápida a Soay, Rum y Canna con AquaXplore",
+   "summary": "Salidas rápidas de fauna desde Elgol a las Small Isles: focas, delfines y águilas marinas, y frailecillos de mayo a julio.",
+   "content": "<p>La salida más corta dura hora y media alrededor de la isla de Soay, el pie de los Cuillin y la colonia de focas, anunciada desde 30 £ por adulto y 22 £ por niño. La Puffin Run a las Small Isles dura unas cuatro horas y se anuncia desde 60 £ por adulto. El operador asegura que de mayo a julio los frailecillos están garantizados.</p><p>Lo gestiona la misma empresa que el Bella Jane, desde el mismo embarcadero. Se aconseja reservar y las salidas dependen del tiempo.</p>",
+   "season": "De abril a octubre"
+  },
+  "stardust-boat-trips": {
+   "title": "Salidas en barco para ver águilas marinas desde Portree con Stardust",
+   "summary": "Travesías de fauna desde el puerto de Portree por el estrecho de Raasay, conocidas por ver de cerca al pigargo europeo.",
+   "content": "<p>La travesía de Skye y Raasay dura dos horas y recorre las cuevas marinas, las colonias de focas y los territorios de las águilas. En verano hay una salida más larga, de tres horas y media a cuatro, que va hacia el norte, hacia Kilt Rock y la isla de Rona, en busca de ballenas. Se ven con frecuencia focas, delfines y marsopas.</p><p>Los barcos llevan como máximo 12 pasajeros y tienen aseo a bordo. Algunas embarcaciones admiten sillas de ruedas y se aceptan perros. No se sirve comida ni bebida: lleva la tuya.</p>"
+  },
+  "dunvegan-castle-seal-trips": {
+   "title": "Barcas a las focas en el castillo de Dunvegan",
+   "summary": "Una salida de 25 minutos en una pequeña barca abierta desde el embarcadero bajo el castillo hasta la colonia de focas del Loch Dunvegan.",
+   "content": "<p>Las barcas funcionan de lunes a viernes entre las 10:00 y las 17:00, con la última salida a las 16:30, cuando el mar y el tiempo lo permiten. No se reserva: las plazas se dan por orden de llegada.</p><p>El precio es de 14,50 £ por adulto y 10,50 £ por niño, y solo vale junto con una entrada al castillo o a los jardines. No se admiten perros en las barcas. El castillo organiza también travesías más largas por el lago y salidas de pesca, que se reservan por teléfono.</p>",
+   "season": "Durante la temporada de apertura del castillo, de lunes a viernes"
+  },
+  "divers-eye-boat-trips": {
+   "title": "Salidas de fauna en barco desde Stein con Divers Eye",
+   "summary": "Salidas en grupo reducido desde Stein por la costa noroeste: focas y aves marinas en Loch Bay, y ballenas, delfines y frailecillos mar adentro.",
+   "content": "<p>La salida de dos horas se queda en las aguas resguardadas de Loch Bay, por lo que depende menos del tiempo, y se anuncia desde 30 £ por persona. La de medio día llega hasta Waternish Point, donde según el operador los encuentros con delfines y ballenas son frecuentes, desde 55 £. Hay también salidas al atardecer, desembarcos en las islas, pesca y chárteres privados; el operador indica un abanico de 30 a 65 £ por persona.</p><p>Los grupos son de hasta 16 personas. Las salidas duran desde hora y media hasta un día entero.</p>",
+   "season": "De abril a octubre; la salida de Loch Bay, de marzo a noviembre"
+  },
+  "skyexplorer-boat-trips": {
+   "title": "Salidas para ver frailecillos y ballenas desde Uig con SkyeXplorer",
+   "summary": "Salidas diarias en barco desde el puerto de Uig a las colonias de frailecillos y focas del norte de Skye, y otras más largas en busca de ballenas.",
+   "content": "<p>La salida de los frailecillos dura 90 minutos. La de fauna y ballenas dura tres horas y media y funciona de junio a septiembre. El operador promete frailecillos y focas, y ballenas y águilas con suerte.</p>",
+   "season": "De abril a septiembre"
+  },
+  "go-to-st-kilda": {
+   "title": "Excursión de un día a St Kilda",
+   "summary": "Un día entero en barco rápido de Stein a St Kilda, el archipiélago abandonado a 85 millas en el Atlántico, doble Patrimonio de la Humanidad.",
+   "content": "<p>La travesía dura unas cuatro horas por trayecto, tres y media en un buen día, cruzando el Minch y pasando entre las Hébridas Exteriores. St Kilda tiene la mayor colonia de aves marinas del noroeste de Europa, con frailecillos, fulmares y una de las mayores colonias de alcatraces del mundo.</p><p>El operador afirma ser el único que hace excursiones de un día a St Kilda desde Skye. Es una jornada larga en mar abierto y depende por completo del tiempo: consulta salidas y disponibilidad con el operador.</p>",
+   "season": "De abril a octubre"
+  },
+  "talisker-distillery-tour": {
+   "title": "Visita y cata en la destilería Talisker",
+   "summary": "La visita guiada a la destilería en activo más antigua de Skye, a orillas del Loch Harport en Carbost, que termina con una cata.",
+   "content": "<p>Talisker elabora whisky aquí desde 1830. La Distillery Tour and Tasting es la visita de introducción; hay catas más largas para quien ya conoce el whisky. Se recomienda encarecidamente reservar, sobre todo en verano. Los menores de 8 años no pueden entrar en las visitas y los grupos son de 16 personas como máximo.</p><p>La destilería está a unos 45 minutos en coche de Portree. Detiene la producción por mantenimiento del 11 de octubre al 1 de noviembre de 2026, periodo en que no hay visita, aunque la tienda sigue abierta los siete días de la semana.</p>",
+   "season": "Todo el año; sin visita del 11 de octubre al 1 de noviembre de 2026"
+  },
+  "torabhaig-distillery-tour": {
+   "title": "Visita a la destilería Torabhaig",
+   "summary": "Una visita en grupo reducido a la segunda destilería de Skye, en una antigua granja restaurada de la península de Sleat, con cafetería y tienda.",
+   "content": "<p>Torabhaig destila desde enero de 2017. La visita normal dura unos 45 minutos, recorre la zona de producción y termina con una cata guiada; hay también un maridaje de whisky y chocolate con un chocolatero local y una visita más larga a la bodega. Las visitas están limitadas a ocho personas, así que conviene reservar.</p><p>No se admiten menores de 13 años en la visita. El centro de visitantes tiene aseos accesibles y recibe también a quien no hace la visita. Los precios varían de una fuente a otra: compruébalos, junto con el horario, en la página de reservas de la destilería.</p>"
+  },
+  "isle-of-raasay-distillery-tour": {
+   "title": "Visita y cata en la destilería de la isla de Raasay",
+   "summary": "Un ferry corto desde Sconser y un paseo desde el muelle: visita a la destilería de Raasay con cata de su single malt y de su ginebra.",
+   "content": "<p>La Tour and Tasting dura de 45 a 60 minutos y cuesta 22 £ por adulto y 8 £ para menores de 8 a 17 años. Una cata con whisky, ginebra y tres chocolates cuesta 30 £ por adulto. La destilería recomienda reservar en línea y ofrece visitas en francés y alemán avisando con antelación.</p><p>El ferry de CalMac desde Sconser tarda unos 25 minutos y funciona los siete días de la semana. No se puede reservar: hay que estar en la terminal al menos 10 minutos antes de la salida. La destilería ajusta el horario de sus visitas al del ferry. En Raasay no hay gasolinera.</p>"
+  },
+  "south-skye-sea-kayak": {
+   "title": "Kayak de mar guiado en el sur de Skye",
+   "summary": "Salidas de medio día y de día completo en kayak de mar con un guía titulado, para principiantes y para palistas con experiencia.",
+   "content": "<p>El medio día es una sesión de iniciación para saber si el kayak es lo tuyo. El día completo enseña las técnicas necesarias para la salida y suele incluir un pícnic en una playa apartada. Se pueden organizar salidas privadas para una pareja, una familia o un grupo, con horarios y lugares flexibles.</p><p>El operador anuncia el día completo desde 114,48 £ por adulto, con descuentos para grupos de cuatro o más. Para el medio día se publican dos precios distintos (65 y 73,63 £), así que confírmalo al reservar.</p>",
+   "season": "De marzo a octubre"
+  },
+  "skye-guides": {
+   "title": "Guías de montaña para los Cuillin",
+   "summary": "Un guía privado para los Black Cuillin: sus doce Munros, el Inaccessible Pinnacle y la travesía completa de la cresta.",
+   "content": "<p>Los Cuillin son las montañas más difíciles de subir de Gran Bretaña y la mayoría de sus cimas exige trepar, usar cuerda y saber encontrar el camino. Las jornadas duran de seis a diez horas. El Inaccessible Pinnacle, el único Munro que es una escalada en roca, se intenta normalmente el día con mejor previsión de la semana.</p><p>Las tarifas de 2026 son por día de un guía que trabaja solo para tu grupo, no por persona: 320 £ para un cliente, 350 £ para dos y 405 £ para tres. El material técnico está incluido.</p>"
+  },
+  "skye-adventure": {
+   "title": "Coasteering y barranquismo con Skye Adventure",
+   "summary": "Medias jornadas guiadas saltando y nadando por la costa o bajando por un barranco, y jornadas guiadas por las colinas y los Cuillin.",
+   "content": "<p>No hay una base a la que presentarse. Reservas una sesión y, una vez confirmada, te envían la hora y el lugar, que eligen ese día según el tiempo. El barranquismo suele quedar en el hotel de Sligachan. Una media jornada dura de tres a cuatro horas contando el desplazamiento y el cambio de ropa, y el coasteering exige saber nadar y una forma física moderada.</p><p>Una guía de viajes que recoge al operador da 70 £ para el coasteering o el barranquismo y 320 £ al día para una persona en los Cuillin. Estas cifras no proceden del operador: confírmalas al reservar.</p>"
+  },
+  "skye-ghillie": {
+   "title": "Pesca con mosca y caminatas con Skye Ghillie",
+   "summary": "Un guía local para pescar con mosca en ríos y lagos de Skye, con clases para principiantes, y para caminatas en busca de águilas, nutrias y ciervos.",
+   "content": "<p>Un ghillie es el guía tradicional de las Highlands para la pesca y el monte. El servicio atiende a pescadores con experiencia y da clases a principiantes, y ofrece caminatas guiadas fuera de las rutas habituales todo el año; entre la fauna que menciona están el pigargo, el águila real, la nutria y el ciervo.</p>",
+   "season": "Todo el año"
+  },
+  "skyefari-wildlife-tours": {
+   "title": "Excursiones en minibús para observar fauna con Skyefari",
+   "summary": "Excursiones privadas por Skye en minibús en busca de fauna: un día entero o una salida más corta desde el atardecer hasta la noche.",
+   "content": "<p>La excursión de día completo se recomienda para grupos familiares. La salida Dusk to Dark dura de dos a tres horas y sale cuando lo hacen los animales nocturnos. Ambas se pueden reservar en privado y funcionan todo el año.</p>",
+   "season": "Todo el año"
+  },
+  "bikes-on-the-brae": {
+   "title": "Alquiler de bicicletas y bicicletas eléctricas en Staffin",
+   "summary": "Bicicletas eléctricas y normales de alquiler en el puerto de Staffin, con consejos sobre rutas de la zona: una forma de ver Trotternish sin coche.",
+   "content": "<p>Las bicicletas se alquilan por un día o por varios, y el taller hace también reparaciones. VisitScotland menciona además Skye EBikes, en el norte de la isla, para recorrer la península de Trotternish.</p>"
+  },
+  "staffin-sea-sauna": {
+   "title": "Sauna junto al mar en el puerto de Staffin",
+   "summary": "Una sauna de leña de estilo escandinavo junto al agua en el puerto de Staffin, presentada como la primera sauna de mar de Skye.",
+   "content": "<p>Está en el puerto de Staffin, a pocos minutos del Quiraing y de Kilt Rock, así que encaja al principio o al final de un día por Trotternish. Consulta sesiones y precios con el operador.</p>"
+  },
+  "isle-of-skye-golf-club": {
+   "title": "Golf en Sconser",
+   "summary": "Un campo de golf junto al mar en Sconser, cerca del ferry de Raasay, con vistas a Raasay y, hacia el interior, a los Red Cuillin.",
+   "content": "<p>El club está a poca distancia de la terminal del ferry de Sconser, en la carretera principal entre Broadford y Portree. Consulta tarifas y horarios para visitantes con el club.</p>"
+  }
+ }
+}

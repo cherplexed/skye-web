@@ -18,6 +18,7 @@ final class Frontend {
 		add_shortcode( 'skye_places', [ self::class, 'places_shortcode' ] );
 		add_shortcode( 'skye_home', [ self::class, 'home_shortcode' ] );
 		add_shortcode( 'skye_motorhome', [ self::class, 'motorhome_shortcode' ] );
+		add_shortcode( 'skye_experiences', [ self::class, 'experiences_shortcode' ] );
 		add_shortcode( 'skye_guide', [ self::class, 'guide_shortcode' ] );
 		add_shortcode( 'skye_guides', [ self::class, 'guides_shortcode' ] );
 		add_shortcode( 'skye_header', [ self::class, 'header_shortcode' ] );
@@ -281,6 +282,23 @@ final class Frontend {
 		return Render\GuideBlocks::listing( [ 'guides' => $guides, 'links' => [ 'home' => home_url( '/' ) ] ] );
 	}
 
+	/** [skye_experiences]: every activity of the language being viewed, with its area and where it leaves from. */
+	public static function experiences_shortcode(): string {
+		[ 'market' => $market ] = self::context();
+		$items = [];
+		foreach ( get_posts( [ 'post_type' => PostTypes::EXPERIENCE, 'post_status' => 'publish', 'suppress_filters' => false, 'posts_per_page' => 300, 'orderby' => 'title', 'order' => 'ASC' ] ) as $post ) {
+			$item              = Api\Collection::item( $post, $market, true );
+			$terms             = get_the_terms( $post, Taxonomies::ZONE );
+			$item['zone_name'] = is_array( $terms ) && $terms ? Text::plain( $terms[0]->name ) : '';
+			$item['text']      = (string) apply_filters( 'the_content', $post->post_content ); // phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedHooknameFound -- core hook.
+			$from              = Meta::ids( $post->ID, 'departure_place' );
+			$place             = $from ? get_post( $from[0] ) : null;
+			$item['departure'] = $place && 'publish' === $place->post_status ? [ 'title' => Text::title( $place ), 'url' => (string) get_permalink( $place ) ] : null;
+			$items[]           = $item;
+		}
+		return Render\Experiences::page( [ 'experiences' => $items, 'links' => [ 'home' => home_url( '/' ) ] ], $market );
+	}
+
 	/** [skye_motorhome]: the car and motorhome page. */
 	public static function motorhome_shortcode(): string {
 		[ 'market' => $market ] = self::context();
@@ -489,7 +507,7 @@ final class Frontend {
 	/** Filtered views are for people, not for the index: only the directory and the zone pages are canonical. */
 	public static function robots( array $robots ): array {
 		// A spot has no page of its own yet: everything about it is on the car and motorhome page.
-		if ( is_singular( PostTypes::MOTORHOME ) || ( self::is_directory() && array_filter( self::requested_filters() ) ) ) {
+		if ( is_singular( [ PostTypes::MOTORHOME, PostTypes::EXPERIENCE ] ) || ( self::is_directory() && array_filter( self::requested_filters() ) ) ) {
 			$robots['noindex'] = true;
 			unset( $robots['index'] );
 			// Links stay followable unless the whole site already says otherwise (a private or test site).
@@ -504,6 +522,8 @@ final class Frontend {
 	public static function title_parts( array $parts ): array {
 		if ( is_post_type_archive( PostTypes::GUIDE ) ) {
 			$parts['title'] = __( 'Practical information for the Isle of Skye', 'skye-core' );
+		} elseif ( is_post_type_archive( PostTypes::EXPERIENCE ) ) {
+			$parts['title'] = __( 'Things to do on the Isle of Skye', 'skye-core' );
 		} elseif ( is_post_type_archive( PostTypes::MOTORHOME ) ) {
 			$parts['title'] = __( 'Skye by car or motorhome', 'skye-core' );
 		} elseif ( is_post_type_archive( PostTypes::PLACE ) ) {
@@ -533,12 +553,13 @@ final class Frontend {
 			return $links;
 		}
 		$defaults = [
-			PostTypes::TOUR      => __( 'Tours from Edinburgh', 'skye-core' ),
-			PostTypes::ROUTE     => __( 'Plan your route', 'skye-core' ),
-			PostTypes::PLACE     => __( 'What to see', 'skye-core' ),
-			PostTypes::LODGING   => __( 'Where to stay', 'skye-core' ),
-			PostTypes::MOTORHOME => __( 'Car and motorhome', 'skye-core' ),
-			PostTypes::GUIDE     => __( 'Practical information', 'skye-core' ),
+			PostTypes::TOUR       => __( 'Tours from Edinburgh', 'skye-core' ),
+			PostTypes::ROUTE      => __( 'Plan your route', 'skye-core' ),
+			PostTypes::PLACE      => __( 'What to see', 'skye-core' ),
+			PostTypes::EXPERIENCE => __( 'Things to do', 'skye-core' ),
+			PostTypes::LODGING    => __( 'Where to stay', 'skye-core' ),
+			PostTypes::MOTORHOME  => __( 'Car and motorhome', 'skye-core' ),
+			PostTypes::GUIDE      => __( 'Practical information', 'skye-core' ),
 		];
 		$current  = is_singular() ? (string) get_post_type() : ( is_tax( Taxonomies::ZONE ) ? PostTypes::PLACE : ( is_post_type_archive() ? (string) get_query_var( 'post_type' ) : '' ) );
 		foreach ( $defaults as $type => $label ) {
@@ -580,7 +601,7 @@ final class Frontend {
 				'home'      => home_url( '/' ),
 				'tagline'   => __( 'Visitor information for the Isle of Skye.', 'skye-core' ),
 				'columns'   => [
-					[ 'title' => __( 'Explore', 'skye-core' ), 'links' => array_merge( $link( PostTypes::PLACE, __( 'What to see', 'skye-core' ) ), $link( PostTypes::ROUTE, __( 'Routes', 'skye-core' ) ) ) ],
+					[ 'title' => __( 'Explore', 'skye-core' ), 'links' => array_merge( $link( PostTypes::PLACE, __( 'What to see', 'skye-core' ) ), $link( PostTypes::ROUTE, __( 'Routes', 'skye-core' ) ), $link( PostTypes::EXPERIENCE, __( 'Things to do', 'skye-core' ) ) ) ],
 					[ 'title' => __( 'Book', 'skye-core' ), 'links' => array_merge( $link( PostTypes::TOUR, __( 'Tours from Edinburgh', 'skye-core' ) ), $link( PostTypes::LODGING, __( 'Where to stay', 'skye-core' ) ), $link( PostTypes::MOTORHOME, __( 'Car and motorhome', 'skye-core' ) ) ) ],
 				],
 				'languages' => self::languages(),

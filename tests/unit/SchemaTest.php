@@ -72,6 +72,39 @@ final class SchemaTest extends TestCase {
 		self::assertCount( 13, $seed['spots'] );
 	}
 
+	public function test_seed_experiences_only_use_known_fields_and_always_name_their_sources(): void {
+		$seed   = json_decode( (string) file_get_contents( __DIR__ . '/../../seed/experiences.json' ), true, 512, JSON_THROW_ON_ERROR );
+		$places = array_column( json_decode( (string) file_get_contents( __DIR__ . '/../../seed/places.json' ), true, 512, JSON_THROW_ON_ERROR )['places'], 'slug' );
+		$fields = Fields::experience();
+		$zones  = Taxonomies::terms()[ Taxonomies::ZONE ];
+		$slugs  = [];
+		foreach ( $seed['experiences'] as $x ) {
+			$slugs[] = $x['slug'];
+			foreach ( array_keys( $x ) as $k ) {
+				self::assertTrue( isset( $fields[ $k ] ) || in_array( $k, [ 'slug', 'title', 'content', 'zone' ], true ), "Unknown field '$k' in {$x['slug']}" );
+			}
+			self::assertArrayHasKey( $x['zone'], $zones, "{$x['slug']}: zone" );
+			self::assertArrayHasKey( $x['experience_type'], $fields['experience_type']['choices'], "{$x['slug']}: experience_type" );
+			foreach ( $x['languages'] as $code ) {
+				self::assertArrayHasKey( $code, $fields['languages']['choices'], "{$x['slug']}: language $code" );
+			}
+			foreach ( $x['suitable_for'] ?? [] as $who ) {
+				self::assertArrayHasKey( $who, $fields['suitable_for']['choices'], "{$x['slug']}: suitable_for $who" );
+			}
+			foreach ( $x['departure_place'] ?? [] as $place ) {
+				self::assertContains( $place, $places, "{$x['slug']}: departure_place" );
+			}
+			self::assertTrue( '' !== trim( $x['provider'] ) && '' !== trim( $x['summary'] ) && '' !== trim( $x['content'] ), "{$x['slug']}: provider, summary and text" );
+			self::assertTrue( strlen( $x['summary'] ) <= 160, "{$x['slug']}: summary fits in 160 characters" );
+			self::assertNotEmpty( $x['sources'], "{$x['slug']}: sources" );
+			foreach ( $x['sources'] as $src ) {
+				self::assertSame( 1, preg_match( '#^https?://#i', $src['url'] ), "{$x['slug']}: source url" );
+			}
+			self::assertArrayNotHasKey( 'commission_pct', $x, 'nothing internal in a public seed' );
+		}
+		self::assertSame( $slugs, array_unique( $slugs ) );
+	}
+
 	public function test_seed_tours_answer_the_questions_asked_before_booking(): void {
 		$seed = json_decode( (string) file_get_contents( __DIR__ . '/../../seed/tours.json' ), true, 512, JSON_THROW_ON_ERROR );
 		foreach ( $seed['tours'] as $t ) {
