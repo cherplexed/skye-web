@@ -513,7 +513,7 @@
    },
    "parking_location": null,
    "directions": "In Carbost village on the B8009. Car park at the distillery.",
-   "duration_min": 45,
+   "duration_min": 60,
    "duration_typical": 75,
    "difficulty": "none",
    "distance_km": null,
@@ -572,12 +572,20 @@
     {
      "question": "How far is Talisker from Portree?",
      "answer": "About 45 minutes by car. From Inverness, allow around three hours."
+    },
+    {
+     "question": "How long does the Talisker tour last?",
+     "answer": "The Distillery Tour and Tasting lasts one hour, by the distillery's own description. Allow extra time for the shop and the bar, and about 45 minutes each way if you come from Portree."
     }
    ],
    "sources": [
     {
      "title": "Talisker Distillery, official site (malts.com)",
      "url": "https://www.malts.com/en/talisker/visit"
+    },
+    {
+     "title": "Talisker Distillery: tour and tasting (malts.com)",
+     "url": "https://www.malts.com/en/experiences/talisker-distillery-tour-and-tasting"
     }
    ]
   },
@@ -2580,7 +2588,8 @@
    ],
    "tips": [
     "If you are not taking the ferry, avoid the pier just before a sailing: it is busy with queuing cars.",
-    "Park in the village for the Fairy Glen if its own car park is full, and walk up."
+    "Park in the village for the Fairy Glen if its own car park is full, and walk up.",
+    "The Isle of Skye Brewing Company has its shop by the pier, with its bottled beers and souvenirs. Visitors report that there is no bar or tasting room, and its opening hours are not published in the sources consulted."
    ],
    "audioguide": {
     "enabled": false,
@@ -2605,6 +2614,10 @@
     {
      "title": "CalMac: Uig port",
      "url": "https://www.calmac.co.uk/ports/uig"
+    },
+    {
+     "title": "CAMRA: Isle of Skye Brewery, Uig",
+     "url": "https://camra.org.uk/pubs/isle-of-skye-brewery-uig-177160"
     }
    ]
   },

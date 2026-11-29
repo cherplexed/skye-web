@@ -1,5 +1,5 @@
 {
- "_note": "Things to do on Skye with an operator (CONTRACTS.md §7): boat trips, wildlife, distilleries, kayaking, guides and others. Researched on 29 Nov 2026 from each operator's own page where it could be read and otherwise from its VisitScotland listing or a local guide, all named in the sources of each entry. A price is given only where one of those sources states it, as a 'from' price for 2026. Being listed is not a recommendation and no operator has been contacted. All unverified.",
+ "_note": "Things to do on Skye with an operator (CONTRACTS.md §7): boat trips, wildlife, distilleries, kayaking, guides and others. Researched on 29 Nov 2026 from each operator's own page where it could be read and otherwise from its VisitScotland listing or a local guide, all named in the sources of each entry. A price is given only where one of those sources states it, as a 'from' price for 2026. Being listed is not a recommendation and no operator has been contacted. Five entries and the corrections to Misty Isle and Talisker were added later the same day from the sources named in each. All unverified.",
  "experiences": [
   {
    "slug": "bella-jane-loch-coruisk",
@@ -40,8 +40,8 @@
   {
    "slug": "misty-isle-boat-trips",
    "title": "Boat to Loch Coruisk with Misty Isle",
-   "summary": "A family-run boat from Elgol into the Cuillin, with time ashore to reach the viewpoint over Loch Coruisk. The crew list Spanish among their languages.",
-   "content": "<p>The standard trip is a half day and its most popular one: a slow cruise past the seals to the landing, and time ashore. Seals are seen on every trip, and porpoises, eagles, dolphins or minke whales sometimes. All the boats have a toilet on board and hot drinks are served.</p><p>In the nesting season, from late April to late July, there are also trips out to Rum and Canna to see puffins. Private charters run all year.</p>",
+   "summary": "A family-run boat from Elgol into the Cuillin, with time ashore to reach the viewpoint over Loch Coruisk.",
+   "content": "<p>The standard trip is a half day and its most popular one: a slow cruise past the seals to the landing, and time ashore. A shorter trip of about an hour and a half still lands for a short time. Seals are seen on every trip, and porpoises, eagles, dolphins or minke whales sometimes. All the boats have a toilet on board and hot drinks are served.</p><p>In the nesting season, from late April to late July, there are also trips out to Rum and Canna to see puffins. Private charters run all year.</p><p>VisitScotland's listing of the standard trip gives Spanish among its languages, but the operator's main listing there gives only English and Gaelic. If you need Spanish, ask when you book.</p>",
    "experience_type": "cruise",
    "zone": "broadford",
    "provider": "Misty Isle Boat Trips",
@@ -49,8 +49,7 @@
     "elgol"
    ],
    "languages": [
-    "en",
-    "es"
+    "en"
    ],
    "season": "March to November, every day except Sunday",
    "suitable_for": [
@@ -60,6 +59,14 @@
     {
      "title": "VisitScotland: Misty Isle Boat Trips, standard trip",
      "url": "https://visitscotland.com/info/tours/standard-trip-b2852037"
+    },
+    {
+     "title": "VisitScotland: Misty Isle Boat Trips, operator listing",
+     "url": "https://www.visitscotland.com/info/tours/misty-isle-boat-trips-3d7bab4f"
+    },
+    {
+     "title": "VisitScotland: Misty Isle Boat Trips, mini trip",
+     "url": "https://www.visitscotland.com/info/tours/mini-trip-cfced056"
     }
    ]
   },
@@ -246,7 +253,7 @@
    "slug": "talisker-distillery-tour",
    "title": "Talisker Distillery tour and tasting",
    "summary": "The guided tour of the oldest working distillery on Skye, on the shore of Loch Harport at Carbost, ending with a tasting.",
-   "content": "<p>Talisker has made whisky here since 1830. The Distillery Tour and Tasting is the introductory visit; there are longer tastings for those who already know the whisky. Booking ahead is strongly recommended, above all in summer. Children under 8 cannot join the tours and groups are of 16 people at most.</p><p>The distillery is about 45 minutes by car from Portree. It closes its production for maintenance from 11 October to 1 November 2026, when the tour does not run, although the shop stays open seven days a week.</p>",
+   "content": "<p>Talisker has made whisky here since 1830. The Distillery Tour and Tasting is the introductory visit and lasts one hour; there are longer tastings for those who already know the whisky. Booking ahead is strongly recommended, above all in summer. Children under 8 cannot join the tours and groups are of 16 people at most.</p><p>The distillery is about 45 minutes by car from Portree. It closes its production for maintenance from 11 October to 1 November 2026, when the tour does not run, although the shop stays open seven days a week.</p>",
    "experience_type": "tasting",
    "zone": "minginish-cuillin",
    "provider": "Talisker Distillery",
@@ -271,7 +278,8 @@
      "title": "Hidden Scotland: Talisker Distillery",
      "url": "https://hiddenscotland.com/listings/talisker-distillery"
     }
-   ]
+   ],
+   "duration_min": 60
   },
   {
    "slug": "torabhaig-distillery-tour",
@@ -536,6 +544,142 @@
     {
      "title": "VisitScotland: things to do on the Isle of Skye",
      "url": "https://www.visitscotland.com/places-to-go/islands/isle-skye/things-to-do?page=6"
+    }
+   ]
+  },
+  {
+   "slug": "seaflower-skye",
+   "title": "Seafood cruises to Rona and Raasay with Seaflower",
+   "summary": "A 40-foot catamaran from Portree pier to the islands of Rona and Raasay, with a lunch of local seafood served on board.",
+   "content": "<p>The boat takes twelve passengers and two crew, and has a heated cabin as well as an open deck. The half-day trip leaves at 11:00 and is back about 17:00: it goes to Rona and includes the lunch, with langoustines, smoked salmon, bread and salad. The full day leaves at 9:00, is back about 17:00 and lands on both Rona and Raasay, about two hours on each. There is also a two-hour evening cruise at 17:00.</p><p>Each trip needs a minimum number of bookings to run: five for the full day, four for the half day and six for the evening. Be at the pier fifteen minutes before sailing. A guide checked in September 2026 gives about £151 per adult and £100 per child for the Rona trip, with a £25 deposit and the rest paid on board; the operator's booking calendar has the current price.</p>",
+   "experience_type": "cruise",
+   "zone": "portree",
+   "provider": "Seaflower Skye",
+   "departure_place": [
+    "portree"
+   ],
+   "duration_min": 360,
+   "languages": [
+    "en"
+   ],
+   "sources": [
+    {
+     "title": "Hidden Scotland: Seaflower Skye",
+     "url": "https://hiddenscotland.com/listings/seaflower-skye"
+    },
+    {
+     "title": "VisitScotland: Seaflower Skye",
+     "url": "https://www.visitscotland.com/info/see-do/seaflower-skye-p1868111"
+    },
+    {
+     "title": "Isle of Skye guide: Seaflower Skye",
+     "url": "https://www.isleofskye.com/activities/boat-trips/skye-boat-trips/seaflower-skye"
+    }
+   ]
+  },
+  {
+   "slug": "seaprobe-atlantis",
+   "title": "Glass-bottom boat from Kyle of Lochalsh with Seaprobe Atlantis",
+   "summary": "A semi-submersible boat with an underwater viewing gallery, sailing under the Skye Bridge from Kyle of Lochalsh, on the mainland side.",
+   "content": "<p>Kyle of Lochalsh is at the mainland end of the Skye Bridge, so this fits on the way onto or off the island. The one-hour trip passes the seal island and a bird colony, goes under the bridge to look for otters and stops over a kelp forest, seen from below deck. The two-hour trip adds the wreck of HMS Port Napier, a ship of the Second World War, and more of Loch Alsh, where porpoises and sea eagles are sometimes seen.</p><p>Children are welcome. A wheelchair can go down the pontoon ramp to the side of the boat, and passengers who can manage a few steps with help can board, but the underwater gallery has no wheelchair access. Dogs may come on board, not into the gallery. A ticket seller lists the one-hour trip from £22 and the two-hour trip from £36; check the price and the timetable with the operator.</p>",
+   "experience_type": "wildlife",
+   "zone": "en-route",
+   "provider": "Seaprobe Atlantis",
+   "duration_min": 60,
+   "price_from_gbp": 22,
+   "languages": [
+    "en"
+   ],
+   "suitable_for": [
+    "children",
+    "dogs"
+   ],
+   "sources": [
+    {
+     "title": "Love to Visit: Seaprobe Atlantis",
+     "url": "https://www.lovetovisit.com/uk-attractions/seaprobe-atlantis"
+    },
+    {
+     "title": "Isle of Skye guide: Seaprobe Atlantis",
+     "url": "https://www.isleofskye.com/activities/boat-trips/skye-boat-trips/seaprobe-atlantis"
+    }
+   ]
+  },
+  {
+   "slug": "skye-marine",
+   "title": "Wildlife boat trips from Edinbane with Skye Marine",
+   "summary": "Small open boats from a working croft on Loch Greshornish, at Edinbane, to the Ascrib Islands and the waterfall of Eas Tardil.",
+   "content": "<p>The pontoon is at the operator's own croft, on the road from Portree to Dunvegan. Depending on the season the trips look for seals, puffins, dolphins, porpoises, minke whales, sea eagles and otters, in Loch Greshornish, Loch Snizort and Loch Diubaig. There are also fishing trips on Loch Snizort and private charters, which may land on an uninhabited island when conditions allow.</p><p>Sailings run through the day and early evening, seven days a week, and depend on the weather. The boats are open and have no toilet, so dress warm and waterproof. Booking ahead is strongly advised, by phone or e-mail. The listing gives no prices or durations: ask the operator. Visits to the croft, with sheep and Highland cattle, are run by a sister business, Island at the Edge.</p>",
+   "experience_type": "wildlife",
+   "zone": "duirinish-waternish",
+   "provider": "Skye Marine",
+   "languages": [
+    "en"
+   ],
+   "sources": [
+    {
+     "title": "VisitScotland: Skye Marine",
+     "url": "https://www.visitscotland.com/info/see-do/skye-marine-p2496181"
+    }
+   ]
+  },
+  {
+   "slug": "skye-weavers",
+   "title": "Skye Weavers: tweed woven by pedal power",
+   "summary": "A small weaving shed at Glendale where the loom is driven by bicycle pedals. Visitors can watch the weavers at work and buy from the shop.",
+   "content": "<p>Roger and Andrea Holden weave scarves, throws and tweed in a shed beside their croft house at 18 Fasach, on the upper road of Glendale, and sew them on site. It is a few kilometres from Neist Point and combines well with it.</p><p>Opening days differ between sources: a local Glendale page gives weekdays from 10:00 to 17:00 all year, and a visitor in 2023 reported Tuesday to Saturday. It is a small family business, so check its website before making the journey.</p>",
+   "experience_type": "craft",
+   "zone": "duirinish-waternish",
+   "provider": "Skye Weavers",
+   "booking_url": "https://www.skyeweavers.co.uk/",
+   "languages": [
+    "en"
+   ],
+   "suitable_for": [
+    "children"
+   ],
+   "sources": [
+    {
+     "title": "Isle of Skye guide: Skye Weavers",
+     "url": "https://www.isleofskye.com/attractions/arts-crafts/skye-weavers"
+    },
+    {
+     "title": "Glendale, Isle of Skye: crafts",
+     "url": "https://www.glendaleskye.com/crafts.php"
+    },
+    {
+     "title": "VisitScotland: Skye Weavers",
+     "url": "https://www.visitscotland.com/info/see-do/skye-weavers-p2055281"
+    }
+   ]
+  },
+  {
+   "slug": "isle-of-skye-distillers-gin-school",
+   "title": "Gin school in Portree with Isle of Skye Distillers",
+   "summary": "A three-hour class at the shop of the makers of Misty Isle Gin, in Portree: each pair runs a small still and leaves with a gin of its own.",
+   "content": "<p>The brothers Thomas and Alistair Wilson founded the distillery in 2016 and make Misty Isle Gin in Portree, partly with juniper gathered on the island. The distillery itself is not open for tours; the gin school and the shop are what can be visited. The class has six small stills, each for up to two people, so it takes twelve at most: after an introduction you choose the botanicals, run the still, and bottle and label the result.</p><p>When the school opened in 2018 the class cost £85 per still. That price is old: check the current one, the dates and the address with the distillery before you plan around it.</p>",
+   "experience_type": "craft",
+   "zone": "portree",
+   "provider": "Isle of Skye Distillers",
+   "departure_place": [
+    "portree"
+   ],
+   "duration_min": 180,
+   "languages": [
+    "en"
+   ],
+   "sources": [
+    {
+     "title": "The Scotsman Food and Drink: Isle of Skye Distillers launch gin school",
+     "url": "https://foodanddrink.scotsman.com/drink/isle-of-skye-distillers-launch-exciting-new-gin-school/"
+    },
+    {
+     "title": "SLTN: Educational spirit on Skye",
+     "url": "https://sltn.co.uk/2018/09/13/educational-spirit-on-skye/"
+    },
+    {
+     "title": "The Gin Guide: interview with Isle of Skye Distillers",
+     "url": "https://www.theginguide.com/gin-blog/ios-distillers-interview"
     }
    ]
   }
