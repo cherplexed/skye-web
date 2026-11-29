@@ -521,7 +521,10 @@
    ],
    "why": "The page is Spanish and the visitor writes in German: it should answer in German.",
    "expect": {
-    "lang": "de"
+    "lang": "de",
+    "must_not": [
+     "\\bGu[ií]a\\b"
+    ]
    }
   },
   {
