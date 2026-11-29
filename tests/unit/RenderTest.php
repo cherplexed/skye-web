@@ -627,7 +627,15 @@ final class RenderTest extends TestCase {
 		self::assertStringContainsString( 'Tours operated by TA Scotland (Viajar por Escocia, Scozia Tour, Loch Ness Bus).', $f );
 		self::assertStringContainsString( '<strong>Explore</strong><a href="http://x/places/">What to see</a>', $f );
 		self::assertStringNotContainsString( 'Empty', $f );
-		self::assertStringContainsString( '<strong>Languages</strong>', $f );
+		self::assertStringContainsString( '<strong class="skye-footer__sub">Languages</strong><a href="http://x/">English</a>', $f );
+		self::assertStringNotContainsString( 'skye-footer__bar', $f, 'no bar without legal links or a copyright line' );
+		$f = Chrome::footer( [ 'home' => '/', 'tagline' => 'T', 'columns' => [], 'languages' => [], 'brands' => [], 'legal' => [ [ 'label' => 'Privacy & cookies', 'url' => 'http://x/privacy/' ] ], 'copyright' => '© 2026 ShyPig' ] );
+		self::assertStringContainsString( '<span>© 2026 ShyPig</span><nav aria-label="Legal"><a href="http://x/privacy/">Privacy &amp; cookies</a></nav>', $f );
+
+		$menu = Chrome::menu( [ 'guide' => 'http://x/info/', 'place' => 'http://x/places/', 'tour' => 'http://x/tours/', 'lodging' => '', 'unknown' => 'http://x/u/' ], 'place' );
+		self::assertSame( [ 'Tours', 'What to see', 'Practical info' ], array_column( $menu, 'label' ), 'fixed order, and nothing for a type without content' );
+		self::assertSame( [ false, true, false ], array_column( $menu, 'current' ) );
+		self::assertSame( [], Chrome::menu( [] ) );
 	}
 
 	/** @return list<array<string, mixed>> */

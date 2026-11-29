@@ -26,7 +26,7 @@ final class Frontend {
 		add_action( 'wp_footer', [ self::class, 'assistant' ] );
 		add_filter( 'wp_robots', [ self::class, 'robots' ] );
 		add_filter( 'document_title_parts', [ self::class, 'title_parts' ] );
-		add_action( 'after_setup_theme', static fn() => register_nav_menus( [ 'skye_primary' => __( 'Skye primary navigation', 'skye-core' ) ] ) );
+		add_action( 'after_setup_theme', static fn() => register_nav_menus( [ 'skye_primary' => __( 'Skye primary navigation', 'skye-core' ), 'skye_legal' => __( 'Skye legal links (footer)', 'skye-core' ) ] ) );
 	}
 
 	/** @return array{lang:string, market:string} Language from WPML when present; market from the language (§9). */
@@ -559,7 +559,7 @@ final class Frontend {
 		return $parts;
 	}
 
-	/** Main navigation: the "Skye primary" menu when one is assigned, else the archives that exist. */
+	/** Main navigation: the "Skye primary" menu when one is assigned, else the types that have content, in a fixed order. */
 	private static function nav_links(): array {
 		$links     = [];
 		$locations = get_nav_menu_locations();
@@ -573,21 +573,52 @@ final class Frontend {
 		if ( $links ) {
 			return $links;
 		}
-		$defaults = [
-			PostTypes::TOUR       => __( 'Tours from Edinburgh', 'skye-core' ),
-			PostTypes::ROUTE      => __( 'Plan your route', 'skye-core' ),
-			PostTypes::PLACE      => __( 'What to see', 'skye-core' ),
-			PostTypes::EXPERIENCE => __( 'Things to do', 'skye-core' ),
-			PostTypes::LODGING    => __( 'Where to stay', 'skye-core' ),
-			PostTypes::MOTORHOME  => __( 'Car and motorhome', 'skye-core' ),
-			PostTypes::GUIDE      => __( 'Practical information', 'skye-core' ),
-		];
-		$current  = is_singular() ? (string) get_post_type() : ( is_tax( Taxonomies::ZONE ) ? PostTypes::PLACE : ( is_post_type_archive() ? (string) get_query_var( 'post_type' ) : '' ) );
-		foreach ( $defaults as $type => $label ) {
+		$current = is_singular() ? (string) get_post_type() : ( is_tax( Taxonomies::ZONE ) ? PostTypes::PLACE : ( is_post_type_archive() ? (string) get_query_var( 'post_type' ) : '' ) );
+		return Render\Chrome::menu( self::archives(), $current );
+	}
+
+	/** @return array<string, string> Archive url of each content type that has something published. */
+	private static function archives(): array {
+		$urls = [];
+		foreach ( [ PostTypes::TOUR, PostTypes::PLACE, PostTypes::ROUTE, PostTypes::EXPERIENCE, PostTypes::LODGING, PostTypes::MOTORHOME, PostTypes::GUIDE ] as $type ) {
 			$url = self::archive( $type );
-			if ( $url ) {
-				$links[] = [ 'label' => $label, 'url' => $url, 'current' => $type === $current ];
+			if ( $url && (int) ( wp_count_posts( $type )->publish ?? 0 ) > 0 ) {
+				$urls[ $type ] = $url;
 			}
+		}
+		return $urls;
+	}
+
+	/** @return list<array{label:string, url:string}> The items of a menu location, top level only. */
+	private static function menu_location( string $location ): array {
+		$locations = get_nav_menu_locations();
+		$links     = [];
+		foreach ( ! empty( $locations[ $location ] ) ? ( wp_get_nav_menu_items( (int) $locations[ $location ] ) ?: [] ) : [] as $item ) {
+			if ( 0 === (int) $item->menu_item_parent ) {
+				$links[] = [ 'label' => (string) $item->title, 'url' => (string) $item->url ];
+			}
+		}
+		return $links;
+	}
+
+	/** @return list<array{label:string, url:string}> The areas of the island that have places. */
+	private static function zone_links(): array {
+		$links = [];
+		$terms = get_terms( [ 'taxonomy' => Taxonomies::ZONE, 'hide_empty' => true, 'orderby' => 'name' ] );
+		foreach ( is_array( $terms ) ? $terms : [] as $term ) {
+			$url = get_term_link( $term );
+			if ( is_string( $url ) ) {
+				$links[] = [ 'label' => Text::plain( $term->name ), 'url' => $url ];
+			}
+		}
+		return $links;
+	}
+
+	/** @return list<array{label:string, url:string}> Every practical guide, by title. */
+	private static function guide_links(): array {
+		$links = [];
+		foreach ( get_posts( [ 'post_type' => PostTypes::GUIDE, 'post_status' => 'publish', 'suppress_filters' => false, 'posts_per_page' => 12, 'orderby' => 'menu_order title', 'order' => 'ASC' ] ) as $post ) {
+			$links[] = [ 'label' => Text::title( $post ), 'url' => (string) get_permalink( $post ) ];
 		}
 		return $links;
 	}
@@ -616,17 +647,31 @@ final class Frontend {
 	}
 
 	public static function footer_shortcode(): string {
-		$link = static fn( string $type, string $label ): array => ( $url = self::archive( $type ) ) ? [ [ 'label' => $label, 'url' => $url ] ] : [];
+		$urls = self::archives();
+		$pick = static function ( array $labels ) use ( $urls ): array {
+			$links = [];
+			foreach ( $labels as $type => $label ) {
+				if ( isset( $urls[ $type ] ) ) {
+					$links[] = [ 'label' => $label, 'url' => $urls[ $type ] ];
+				}
+			}
+			return $links;
+		};
 		return Render\Chrome::footer(
 			[
 				'home'      => home_url( '/' ),
 				'tagline'   => __( 'Visitor information for the Isle of Skye.', 'skye-core' ),
 				'columns'   => [
-					[ 'title' => __( 'Explore', 'skye-core' ), 'links' => array_merge( $link( PostTypes::PLACE, __( 'What to see', 'skye-core' ) ), $link( PostTypes::ROUTE, __( 'Routes', 'skye-core' ) ), $link( PostTypes::EXPERIENCE, __( 'Things to do', 'skye-core' ) ) ) ],
-					[ 'title' => __( 'Book', 'skye-core' ), 'links' => array_merge( $link( PostTypes::TOUR, __( 'Tours from Edinburgh', 'skye-core' ) ), $link( PostTypes::LODGING, __( 'Where to stay', 'skye-core' ) ), $link( PostTypes::MOTORHOME, __( 'Car and motorhome', 'skye-core' ) ) ) ],
+					[ 'title' => __( 'Explore', 'skye-core' ), 'links' => $pick( [ PostTypes::PLACE => __( 'What to see', 'skye-core' ), PostTypes::ROUTE => __( 'Routes', 'skye-core' ), PostTypes::EXPERIENCE => __( 'Things to do', 'skye-core' ) ] ) ],
+					[ 'title' => __( 'Areas of the island', 'skye-core' ), 'links' => self::zone_links() ],
+					[ 'title' => __( 'Practical information', 'skye-core' ), 'links' => self::guide_links() ],
+					[ 'title' => __( 'Book', 'skye-core' ), 'links' => $pick( [ PostTypes::TOUR => __( 'Tours from Edinburgh', 'skye-core' ), PostTypes::LODGING => __( 'Where to stay', 'skye-core' ), PostTypes::MOTORHOME => __( 'Car and motorhome', 'skye-core' ) ] ) ],
 				],
 				'languages' => self::languages(),
 				'brands'    => array_column( Brands::all(), 'title' ),
+				'legal'     => self::menu_location( 'skye_legal' ),
+				/* translators: %s: the year. */
+				'copyright' => sprintf( __( '© %s ShyPig', 'skye-core' ), gmdate( 'Y' ) ),
 			]
 		);
 	}

@@ -15,6 +15,34 @@ final class Chrome {
 	}
 
 	/**
+	 * The main menu, in the order a visitor decides: the product first, then what there is to see, how to
+	 * string it together, what to do, where to sleep, and the practical side. A type with nothing
+	 * published has no url and is left out, so the menu never leads to an empty page.
+	 *
+	 * @param array<string, string> $urls    Archive url of each content type that has something published.
+	 * @param string                $current Content type of the page being viewed, if any.
+	 * @return list<array{label:string, url:string, current:bool}>
+	 */
+	public static function menu( array $urls, string $current = '' ): array {
+		$labels = [
+			'tour'           => Html::t( 'Tours' ),
+			'place'          => Html::t( 'What to see' ),
+			'route'          => Html::t( 'Routes' ),
+			'experience'     => Html::t( 'Things to do' ),
+			'lodging'        => Html::t( 'Where to stay' ),
+			'motorhome_spot' => Html::t( 'Motorhome' ),
+			'guide'          => Html::t( 'Practical info' ),
+		];
+		$links  = [];
+		foreach ( $labels as $type => $label ) {
+			if ( ! empty( $urls[ $type ] ) ) {
+				$links[] = [ 'label' => $label, 'url' => $urls[ $type ], 'current' => $type === $current ];
+			}
+		}
+		return $links;
+	}
+
+	/**
 	 * @param array{home:string, links:list<array{label:string,url:string,current?:bool}>, languages:list<array{code:string,label:string,url:string,active?:bool}>, cta:?array{label:string,url:string}} $d
 	 */
 	public static function header( array $d ): string {
@@ -46,12 +74,19 @@ final class Chrome {
 	}
 
 	/**
-	 * @param array{home:string, tagline:string, columns:list<array{title:string, links:list<array{label:string,url:string}>}>, languages:list<array{label:string,url:string}>, brands:list<string>} $d
+	 * @param array{home:string, tagline:string, columns:list<array{title:string, links:list<array{label:string,url:string}>}>, languages:list<array{label:string,url:string}>, brands:list<string>, legal?:list<array{label:string,url:string}>, copyright?:string} $d
 	 */
 	public static function footer( array $d ): string {
 		$about = '<span class="skye-footer__logo">skyeguide</span><span>' . Html::e( $d['tagline'] ) . '</span>';
 		if ( $d['brands'] ) {
 			$about .= '<span>' . Html::e( sprintf( Html::t( 'Tours operated by TA Scotland (%s).' ), implode( ', ', $d['brands'] ) ) ) . '</span>';
+		}
+		// The languages sit under the description, so the link columns fit on one row on a desktop.
+		if ( $d['languages'] ) {
+			$about .= '<strong class="skye-footer__sub">' . Html::e( Html::t( 'Languages' ) ) . '</strong>';
+			foreach ( $d['languages'] as $l ) {
+				$about .= sprintf( '<a href="%s">%s</a>', Html::e( $l['url'] ), Html::e( $l['label'] ) );
+			}
 		}
 		$cols = '<div class="skye-footer__col">' . $about . '</div>';
 		foreach ( $d['columns'] as $col ) {
@@ -64,14 +99,15 @@ final class Chrome {
 			}
 			$cols .= '<div class="skye-footer__col"><strong>' . Html::e( $col['title'] ) . '</strong>' . $links . '</div>';
 		}
-		if ( $d['languages'] ) {
-			$links = '';
-			foreach ( $d['languages'] as $l ) {
-				$links .= sprintf( '<a href="%s">%s</a>', Html::e( $l['url'] ), Html::e( $l['label'] ) );
-			}
-			$cols .= '<div class="skye-footer__col"><strong>' . Html::e( Html::t( 'Languages' ) ) . '</strong>' . $links . '</div>';
+		$bar = '';
+		foreach ( $d['legal'] ?? [] as $link ) {
+			$bar .= sprintf( '<a href="%s">%s</a>', Html::e( $link['url'] ), Html::e( $link['label'] ) );
 		}
-		return '<div class="skye-footer"><div class="skye-wrap skye-footer__inner">' . $cols . '</div></div>';
+		$copy = (string) ( $d['copyright'] ?? '' );
+		if ( '' !== $bar || '' !== $copy ) {
+			$bar = '<div class="skye-footer__bar"><div class="skye-wrap skye-footer__bar-inner">' . ( '' !== $copy ? '<span>' . Html::e( $copy ) . '</span>' : '' ) . ( '' !== $bar ? '<nav aria-label="' . Html::e( Html::t( 'Legal' ) ) . '">' . $bar . '</nav>' : '' ) . '</div></div>';
+		}
+		return '<div class="skye-footer"><div class="skye-wrap skye-footer__inner">' . $cols . '</div>' . $bar . '</div>';
 	}
 
 	/** @return array<string, string> Every text of the assistant's panel. */

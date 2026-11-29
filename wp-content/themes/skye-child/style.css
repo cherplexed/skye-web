@@ -1,7 +1,7 @@
 /*
 Theme Name: Skye Child
 Template: bricks
-Version: 0.19.0
+Version: 0.20.0
 Description: Child theme of Bricks Builder for skye-web. Holds only base tokens and helpers; all layout is Bricks templates fed by skye-core fields.
 Text Domain: skye-child
 */
@@ -45,7 +45,7 @@ a:hover { color: var(--skye-accent-dark); }
 .skye-header__inner { align-items: center; display: flex; flex-wrap: wrap; gap: 8px 16px; justify-content: space-between; min-height: 72px; }
 .skye-logo, .skye-logo:hover { color: var(--skye-ink); font-family: Sora, Inter, sans-serif; font-size: 22px; font-weight: 700; text-decoration: none; }
 .skye-logo span { color: var(--skye-accent); }
-.skye-nav { align-items: center; display: flex; flex-wrap: wrap; gap: 4px 20px; }
+.skye-nav { align-items: center; display: flex; flex-wrap: wrap; gap: 4px 18px; }
 .skye-nav a { border-bottom: 2px solid transparent; color: var(--skye-ink); font-size: 15px; font-weight: 500; padding: 10px 4px; text-decoration: none; white-space: nowrap; }
 .skye-nav a:hover, .skye-nav a[aria-current="page"] { border-bottom-color: var(--skye-accent); color: var(--skye-accent); }
 .skye-header__actions { align-items: center; display: flex; gap: 12px; }
@@ -65,12 +65,19 @@ a:hover { color: var(--skye-accent-dark); }
   .skye-header__actions .skye-chip { min-height: 40px; padding: 0 12px; }
 }
 .skye-footer { background: var(--skye-ink); color: #C9D6D2; font-size: 14px; line-height: 1.8; width: 100%; }
-.skye-footer__inner { display: grid; gap: 32px; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); padding-bottom: 36px; padding-top: 40px; }
+.skye-footer__inner { display: grid; gap: 32px; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); padding-bottom: 36px; padding-top: 40px; }
 .skye-footer__col { display: flex; flex-direction: column; }
 .skye-footer__col strong { color: #fff; }
 .skye-footer__col a, .skye-footer__col a:visited { color: #C9D6D2; text-decoration: none; }
 .skye-footer__col a:hover { color: #fff; text-decoration: underline; }
 .skye-footer__logo { color: #fff; font-family: Sora, Inter, sans-serif; font-size: 20px; font-weight: 700; margin-bottom: 6px; }
+.skye-footer__col strong { margin-bottom: 4px; }
+.skye-footer__col .skye-footer__sub { margin-top: 16px; }
+.skye-footer__bar { border-top: 1px solid rgba(255, 255, 255, .14); font-size: 13px; }
+.skye-footer__bar-inner { align-items: center; display: flex; flex-wrap: wrap; gap: 6px 24px; justify-content: space-between; padding-bottom: 16px; padding-top: 16px; }
+.skye-footer__bar nav { display: flex; flex-wrap: wrap; gap: 4px 20px; }
+.skye-footer__bar a, .skye-footer__bar a:visited { color: #C9D6D2; text-decoration: none; }
+.skye-footer__bar a:hover { color: #fff; text-decoration: underline; }
 
 /* ---- Place page (blocks rendered by skye-core, placed by the Bricks template "Skye: Place") ---- */
 .skye-place { padding: 0; }
