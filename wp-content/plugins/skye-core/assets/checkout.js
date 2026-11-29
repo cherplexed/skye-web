@@ -9,6 +9,34 @@
 	var T = cfg.strings;
 	var state = { cal: null, date: null, people: {}, contact: {}, answers: {}, agree: false, hold: null, busy: false, error: '', fieldError: {}, month: null, done: null, quote: null, quoting: 0, resuming: false, notice: '' };
 	var KEY = 'skye_co_hold';
+	var section = root.closest( '.skye-booking' ) || root;
+	var phone = window.matchMedia( '(max-width: 767px)' );
+	var sheet = { open: false, pushed: false, opener: null, source: '', head: null, bar: null };
+	var sent = {};
+
+	// The steps of the booking as GA4 ecommerce events. Nothing personal goes in them. With gtag on the page they
+	// go through it; otherwise they wait in dataLayer, which is also where Tag Manager reads them.
+	function track( name, params, once ) {
+		if ( once ) {
+			if ( sent[ name ] ) {
+				return;
+			}
+			sent[ name ] = true;
+		}
+		try {
+			if ( typeof window.gtag === 'function' ) {
+				window.gtag( 'event', name, params || {} );
+			} else {
+				window.dataLayer = window.dataLayer || [];
+				window.dataLayer.push( Object.assign( { event: name }, params || {} ) );
+			}
+		} catch ( e ) {
+			void e;
+		}
+	}
+	function sale( value, currency, more ) {
+		return Object.assign( { currency: currency, value: value, items: [ { item_id: 'tour-' + cfg.tour, item_name: cfg.title, item_category: 'tour', price: value, quantity: 1 } ] }, more || {} );
+	}
 
 	function t( key, a ) {
 		var s = T[ key ] || key;
@@ -128,6 +156,7 @@
 		Object.keys( state.people ).forEach( function ( k ) { if ( ! ( k in d.prices ) ) { delete state.people[ k ]; } } );
 		state.error = '';
 		state.notice = '';
+		track( 'begin_checkout', sale( fromPrice( d ), state.cal.currency ), true );
 		requote();
 		render();
 		var on = root.querySelector( '.skye-co__day.is-on' );
@@ -282,7 +311,8 @@
 		api( '/reserve', { date: state.date.date, start_time_id: state.date.start_time_id, rate_id: state.cal.rate_id, passengers: state.people, contact: state.contact, answers: answers } ).then( function ( hold ) {
 			state.hold = hold;
 			state.busy = false;
-			remember( { reference: hold.reference, confirmation_code: hold.confirmation_code, email: state.contact.email, tour: cfg.tour, at: Date.now() } );
+			remember( { reference: hold.reference, confirmation_code: hold.confirmation_code, email: state.contact.email, amount: hold.amount, currency: hold.currency, tour: cfg.tour, at: Date.now() } );
+			track( 'add_payment_info', sale( hold.amount, hold.currency ) );
 			render();
 			mountCard();
 		} ).catch( fail );
@@ -434,6 +464,11 @@
 			state.busy = false;
 			state.resuming = false;
 			state.done = r;
+			if ( r.status === 'confirmed' ) {
+				track( 'purchase', sale( state.hold.amount, state.hold.currency, { transaction_id: r.confirmation_code || state.hold.confirmation_code } ), true );
+			} else {
+				track( 'skye_booking_' + r.status );
+			}
 			remember( null );
 			dropWallets();
 			render();
@@ -524,7 +559,11 @@
 		var view = state.done ? 'done' : ( state.resuming ? 'wait' : ( state.hold ? 'pay' : 'form' ) );
 		if ( view !== shownView ) {
 			if ( shownView !== null ) {
-				( root.closest( '.skye-booking' ) || root ).scrollIntoView( { behavior: 'smooth', block: 'start' } );
+				if ( sheet.open ) {
+					section.scrollTo( { top: 0, behavior: 'smooth' } );
+				} else {
+					section.scrollIntoView( { behavior: 'smooth', block: 'start' } );
+				}
 			}
 			shownView = view;
 		}
@@ -535,22 +574,129 @@
 			state.cal = cal;
 			if ( cal.dates.length ) {
 				state.month = ym( cal.dates[ 0 ].date );
+				var low = Math.min.apply( null, cal.dates.map( fromPrice ) );
+				if ( sheet.bar ) {
+					sheet.bar.firstChild.textContent = t( 'from_pp', shortMoney( low ) );
+				}
+				track( 'view_item', sale( low, cal.currency ), true );
 			}
 			render();
 		} ).catch( function () { state.error = t( 'err_unavailable' ); render(); } );
+	}
+
+	// On a phone the booking is one tap away at all times and, once open, it is the only thing on the screen.
+	// It has its own address (#booking), so the back button closes it and a link can open it.
+	function wanted() {
+		return phone.matches && window.location.hash === '#' + section.id;
+	}
+	function sync() {
+		var on = wanted();
+		if ( on === sheet.open ) {
+			return;
+		}
+		sheet.open = on;
+		section.classList.toggle( 'is-open', on );
+		document.documentElement.classList.toggle( 'skye-sheet-open', on );
+		if ( on ) {
+			section.setAttribute( 'role', 'dialog' );
+			section.setAttribute( 'aria-modal', 'true' );
+			section.setAttribute( 'aria-label', cfg.title );
+			section.scrollTop = 0;
+			sheet.head.lastChild.focus( { preventScroll: true } );
+			track( 'skye_booking_open', { source: sheet.source || 'link' } );
+		} else {
+			[ 'role', 'aria-modal', 'aria-label' ].forEach( function ( a ) { section.removeAttribute( a ); } );
+			if ( sheet.opener && document.contains( sheet.opener ) ) {
+				sheet.opener.focus( { preventScroll: true } );
+			}
+			sheet.opener = null;
+			sheet.source = '';
+			track( 'skye_booking_close', { step: shownView || 'form' } );
+		}
+	}
+	function openSheet( source, opener ) {
+		if ( ! phone.matches ) {
+			return section.scrollIntoView( { behavior: 'smooth', block: 'start' } );
+		}
+		sheet.source = source;
+		sheet.opener = opener || null;
+		if ( window.location.hash !== '#' + section.id ) {
+			window.history.pushState( null, '', '#' + section.id );
+			sheet.pushed = true;
+		}
+		sync();
+	}
+	function closeSheet() {
+		if ( sheet.pushed ) {
+			sheet.pushed = false;
+			return window.history.back();
+		}
+		window.history.replaceState( null, '', window.location.pathname + window.location.search );
+		sync();
+	}
+	function help() {
+		var parts = [];
+		if ( cfg.info && cfg.info.length ) {
+			parts.push( el( 'details', { class: 'skye-faq__item' }, [ el( 'summary', { text: t( 'included_title' ) } ) ].concat( cfg.info.map( function ( g ) {
+				return el( 'div', { class: 'skye-faq__answer' }, [ el( 'strong', { text: g.title } ), el( 'ul', {}, g.items.map( function ( i ) { return el( 'li', { text: i } ); } ) ) ] );
+			} ) ) ) );
+		}
+		( cfg.faq || [] ).forEach( function ( f ) {
+			parts.push( el( 'details', { class: 'skye-faq__item' }, [ el( 'summary', { text: f.question } ), el( 'div', { class: 'skye-faq__answer' }, f.answer.split( /\n{2,}/ ).map( function ( p ) { return el( 'p', { text: p } ); } ) ) ] ) );
+		} );
+		return parts.length ? el( 'div', { class: 'skye-booking__help' }, [ el( 'h3', { text: t( 'help_title' ) } ) ].concat( parts ) ) : null;
+	}
+	function setupSheet() {
+		if ( ! section.id ) {
+			return;
+		}
+		section.classList.add( 'skye-booking--sheet' );
+		sheet.head = el( 'div', { class: 'skye-sheet__head' }, [ el( 'strong', { text: cfg.title } ), el( 'button', { type: 'button', class: 'skye-sheet__close', 'aria-label': t( 'close' ), onclick: closeSheet, text: '×' } ) ] );
+		section.insertBefore( sheet.head, section.firstChild );
+		var inline = el( 'button', { type: 'button', class: 'skye-btn skye-btn--primary skye-sheet__open', text: t( 'see_dates' ), onclick: function () { openSheet( 'block', inline ); } } );
+		root.parentNode.insertBefore( inline, root );
+		var extra = help();
+		if ( extra ) {
+			section.appendChild( extra );
+		}
+		var go = el( 'button', { type: 'button', class: 'skye-btn skye-btn--primary', text: t( 'see_dates' ), onclick: function () { openSheet( 'bar', go ); } } );
+		sheet.bar = el( 'div', { class: 'skye-bookbar' }, [ el( 'span', { class: 'skye-bookbar__price' } ), go ] );
+		document.body.appendChild( sheet.bar );
+		document.documentElement.classList.add( 'skye-has-bookbar' );
+		if ( 'IntersectionObserver' in window ) {
+			new window.IntersectionObserver( function ( seen ) { sheet.bar.classList.toggle( 'is-away', seen[ 0 ].isIntersecting ); } ).observe( inline );
+		}
+		// The buttons of the page that point at the booking open it where the reader is, instead of jumping down the page.
+		document.addEventListener( 'click', function ( e ) {
+			var a = e.target.closest ? e.target.closest( 'a[href]' ) : null;
+			if ( a && phone.matches && a.hash === '#' + section.id && a.pathname === window.location.pathname && a.host === window.location.host ) {
+				e.preventDefault();
+				openSheet( 'link', a );
+			}
+		} );
+		document.addEventListener( 'keydown', function ( e ) { if ( e.key === 'Escape' && sheet.open ) { closeSheet(); } } );
+		window.addEventListener( 'hashchange', sync );
+		window.addEventListener( 'popstate', sync );
+		if ( phone.addEventListener ) {
+			phone.addEventListener( 'change', sync );
+		}
+		sync();
 	}
 
 	// Back from paying with Revolut Pay on a phone: the page is new, the hold is the one remembered.
 	var came = new URLSearchParams( window.location.search ).get( 'skye_pay' );
 	var kept = came ? remembered() : null;
 	if ( came ) {
-		window.history.replaceState( null, '', window.location.pathname + '#' + ( ( root.closest( '.skye-booking' ) || root ).id || '' ) );
+		window.history.replaceState( null, '', window.location.pathname + '#' + ( section.id || '' ) );
 	}
+	setupSheet();
 	if ( kept && came === 'ok' ) {
 		state.hold = kept;
 		state.resuming = true;
 		render();
-		( root.closest( '.skye-booking' ) || root ).scrollIntoView( { block: 'start' } );
+		if ( ! sheet.open ) {
+			section.scrollIntoView( { block: 'start' } );
+		}
 		finish( 0 );
 		return;
 	}
