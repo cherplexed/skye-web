@@ -73,4 +73,37 @@ final class Chrome {
 		}
 		return '<div class="skye-footer"><div class="skye-wrap skye-footer__inner">' . $cols . '</div></div>';
 	}
+
+	/** @return array<string, string> Every text of the assistant's panel. */
+	public static function assistant_strings(): array {
+		return [
+			'open'            => Html::t( 'Ask or plan your trip' ),
+			'title'           => Html::t( 'Skye trip assistant' ),
+			'close'           => Html::t( 'Close the assistant' ),
+			'hello'           => Html::t( 'Hello. Ask me anything about visiting Skye, or tell me how many days you have and whether you will have a car, and I will draft a plan.' ),
+			'placeholder'     => Html::t( 'Write your question…' ),
+			'send'            => Html::t( 'Send' ),
+			'thinking'        => Html::t( 'Looking it up in the guide…' ),
+			'restart'         => Html::t( 'Start again' ),
+			'notice'          => Html::t( 'Answers are written by an AI from the pages of this guide and can be wrong. Confirm times, prices and conditions before you rely on them. Do not write personal data.' ),
+			'chip_plan'       => Html::t( 'Plan 2 days without a car' ),
+			'chip_see'        => Html::t( 'What should I not miss?' ),
+			'chip_tour'       => Html::t( 'What does the 3-day tour include?' ),
+			'err_unavailable' => Html::t( 'The assistant is not available right now. Please try again in a few minutes.' ),
+			'err_busy'        => Html::t( 'The assistant has reached its limit for today. Please try again tomorrow.' ),
+			'err_too_many'    => Html::t( 'That is a lot of questions in a short time. Please wait a few minutes.' ),
+			'err_invalid'     => Html::t( 'I could not read that message. Please write it again.' ),
+		];
+	}
+
+	/**
+	 * The assistant's shell: a button that the script turns into a conversation. Without JavaScript
+	 * nothing is shown, and nothing is lost: it only reads pages the visitor can read.
+	 *
+	 * @param array{api:string, lang:string, page:?array<string,string>, strings:array<string,string>} $config
+	 */
+	public static function assistant( array $config ): string {
+		$json = (string) json_encode( $config, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_HEX_TAG | JSON_HEX_AMP );
+		return sprintf( '<div class="skye-bot" data-skye-bot="%s" hidden></div>', Html::e( $json ) );
+	}
 }

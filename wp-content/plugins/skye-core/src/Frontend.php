@@ -23,6 +23,7 @@ final class Frontend {
 		add_shortcode( 'skye_guides', [ self::class, 'guides_shortcode' ] );
 		add_shortcode( 'skye_header', [ self::class, 'header_shortcode' ] );
 		add_shortcode( 'skye_footer', [ self::class, 'footer_shortcode' ] );
+		add_action( 'wp_footer', [ self::class, 'assistant' ] );
 		add_filter( 'wp_robots', [ self::class, 'robots' ] );
 		add_filter( 'document_title_parts', [ self::class, 'title_parts' ] );
 		add_action( 'after_setup_theme', static fn() => register_nav_menus( [ 'skye_primary' => __( 'Skye primary navigation', 'skye-core' ) ] ) );
@@ -140,6 +141,26 @@ final class Frontend {
 		$key = $post->ID . '|' . $market;
 		$items[ $key ] ??= self::tour_item( $post, $market, true );
 		return $items[ $key ];
+	}
+
+	/**
+	 * The trip assistant: a button on every page that opens a conversation. Printed only when a key
+	 * is configured. It is an addition: everything it says comes from pages a visitor can read without it.
+	 */
+	public static function assistant(): void {
+		if ( is_admin() || ! Api\Bot::enabled() ) {
+			return;
+		}
+		[ 'lang' => $lang ] = self::context();
+		$post               = is_singular( Bot\Service::TYPES ) ? get_queried_object() : null;
+		$config             = [
+			'api'     => untrailingslashit( rest_url( 'skye/v1/bot' ) ),
+			'lang'    => $lang,
+			'page'    => $post instanceof \WP_Post ? [ 'type' => $post->post_type, 'slug' => Lang::slug( $post ) ] : null,
+			'strings' => Render\Chrome::assistant_strings(),
+		];
+		echo Render\Chrome::assistant( $config ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped by the renderer.
+		wp_enqueue_script( 'skye-bot', plugins_url( 'assets/bot.js', SKYE_CORE_DIR . '/skye-core.php' ), [], SKYE_CORE_VERSION . '-' . (string) @filemtime( SKYE_CORE_DIR . '/assets/bot.js' ), true ); // phpcs:ignore WordPress.PHP.NoSilencedErrors.Discouraged
 	}
 
 	/** The checkout script, loaded only on a page that shows the booking block. */
