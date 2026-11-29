@@ -1,7 +1,7 @@
 /*
 Theme Name: Skye Child
 Template: bricks
-Version: 0.17.0
+Version: 0.18.0
 Description: Child theme of Bricks Builder for skye-web. Holds only base tokens and helpers; all layout is Bricks templates fed by skye-core fields.
 Text Domain: skye-child
 */
@@ -507,3 +507,12 @@ button.skye-co__day.is-on.is-few::after { background: #FFD08A; }
   html.skye-has-bookbar body { padding-bottom: calc(68px + env(safe-area-inset-bottom)); }
 }
 @media (prefers-reduced-motion: reduce) { .skye-bookbar { transition: none; } }
+
+/* ---- Things to do: the activities page reuses the motorhome cards ---- */
+.skye-xp__index ul { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; margin: 0 0 8px; padding: 0; }
+.skye-xp__index a { background: #fff; border: 1px solid var(--skye-line); border-radius: 999px; color: var(--skye-ink); display: inline-flex; font-size: 14px; font-weight: 600; min-height: 40px; align-items: center; padding: 0 16px; text-decoration: none; }
+.skye-xp__index a:hover { border-color: var(--skye-accent); color: var(--skye-accent); }
+.skye-xp__summary { font-weight: 500; margin: 0; }
+.skye-xp .skye-spot__notes p { margin: 0 0 8px; }
+.skye-xp .skye-spot__notes p:last-child { margin-bottom: 0; }
+

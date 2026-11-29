@@ -6,6 +6,7 @@ namespace Skye\Tests;
 use PHPUnit\Framework\TestCase;
 use Skye\JsonLd;
 use Skye\Render\Chrome;
+use Skye\Render\Experiences;
 use Skye\Render\Motorhome;
 use Skye\Render\GuideBlocks;
 use Skye\Render\Home;
@@ -170,7 +171,7 @@ final class RenderTest extends TestCase {
 
 	public function test_bricks_templates_are_consistent_trees_using_known_shortcodes(): void {
 		$files = glob( SKYE_CORE_DIR . '/templates/bricks/*.json' );
-		self::assertCount( 12, $files );
+		self::assertCount( 13, $files );
 		$slugs = [];
 		foreach ( $files as $file ) {
 			$t       = json_decode( (string) file_get_contents( $file ), true, 512, JSON_THROW_ON_ERROR );
@@ -189,14 +190,14 @@ final class RenderTest extends TestCase {
 					self::assertSame( $el['id'], $by[ $child ]['parent'], $child );
 				}
 				if ( 'shortcode' === $el['name'] ) {
-					self::assertSame( 1, preg_match( '/^\[skye_(header|footer|tours|routes|places|home|motorhome|guides?|(place|tour|route) part="([a-z]+)")\]$/', $el['settings']['shortcode'], $m ), $el['settings']['shortcode'] );
+					self::assertSame( 1, preg_match( '/^\[skye_(header|footer|tours|routes|places|home|motorhome|experiences|guides?|(place|tour|route) part="([a-z]+)")\]$/', $el['settings']['shortcode'], $m ), $el['settings']['shortcode'] );
 					if ( isset( $m[3] ) ) {
 						self::assertContains( $m[3], [ 'place' => PlaceBlocks::PARTS, 'tour' => TourBlocks::PARTS, 'route' => RouteBlocks::PARTS ][ $m[2] ] );
 					}
 				}
 			}
 		}
-		self::assertSame( [ 'skye-archive-guides', 'skye-archive-motorhome', 'skye-archive-places', 'skye-archive-routes', 'skye-archive-tours', 'skye-footer', 'skye-header', 'skye-home', 'skye-single-guide', 'skye-single-place', 'skye-single-route', 'skye-single-tour' ], $slugs );
+		self::assertSame( [ 'skye-archive-experiences', 'skye-archive-guides', 'skye-archive-motorhome', 'skye-archive-places', 'skye-archive-routes', 'skye-archive-tours', 'skye-footer', 'skye-header', 'skye-home', 'skye-single-guide', 'skye-single-place', 'skye-single-route', 'skye-single-tour' ], $slugs );
 	}
 
 	public function test_car_and_motorhome_page_groups_spots_and_always_links_to_a_map(): void {
@@ -239,6 +240,31 @@ final class RenderTest extends TestCase {
 		self::assertSame( [ 'ParkingFacility', 'Place', 'Campground' ], array_map( static fn( $i ) => $i['item']['@type'], $ld['itemListElement'] ) );
 		self::assertSame( 'https://booking.example/sligachan', $ld['itemListElement'][2]['item']['url'] );
 		self::assertNull( JsonLd::spot_list( 'x', [] ) );
+	}
+
+	public function test_things_to_do_page_groups_activities_and_says_where_each_fact_comes_from(): void {
+		$boat = [
+			'slug' => 'seal-boats', 'title' => 'Seal boats', 'summary' => 'A short trip to the seals.', 'experience_type' => 'wildlife', 'provider' => 'Castle <Boats>',
+			'zone_name' => 'Duirinish & Waternish', 'departure' => [ 'title' => 'Dunvegan Castle', 'url' => 'https://skye.test/places/dunvegan-castle/' ],
+			'duration_min' => 25, 'price_from_gbp' => 14.5, 'season' => 'April to October', 'languages' => [ 'en', 'es' ], 'suitable_for' => [ 'children' ],
+			'text' => '<p>No booking.</p>', 'booking_url' => 'https://example.org/seals', 'sources' => [ [ 'title' => 'Castle', 'url' => 'https://example.org/seals' ], [ 'title' => 'Bad', 'url' => 'javascript:alert(1)' ] ],
+		];
+		$dram = [ 'slug' => 'dram', 'title' => 'Distillery tour', 'experience_type' => 'tasting', 'duration_min' => 90, 'verification' => [ 'status' => 'verified' ] ];
+		$html = Experiences::page( [ 'experiences' => [ $dram, $boat ], 'links' => [ 'home' => 'https://skye.test/' ] ], 'en-GB' );
+		self::assertTrue( strpos( $html, 'id="wildlife"' ) < strpos( $html, 'id="tasting"' ), 'groups keep their order whatever the order of the items' );
+		self::assertStringContainsString( '<li><a href="#wildlife">Wildlife watching</a></li>', $html );
+		self::assertStringContainsString( '<dt>Operator</dt><dd>Castle &lt;Boats&gt;</dd>', $html );
+		self::assertStringContainsString( '<dt>Leaves from</dt><dd><a href="https://skye.test/places/dunvegan-castle/">Dunvegan Castle</a></dd>', $html );
+		self::assertStringContainsString( '<dt>Duration</dt><dd>25 min</dd>', $html );
+		self::assertStringContainsString( '<dt>Duration</dt><dd>1 h 30 min</dd>', $html );
+		self::assertStringContainsString( '<dt>Price</dt><dd>From £14.50</dd>', $html );
+		self::assertStringContainsString( '<dt>Languages</dt><dd>English, Spanish</dd>', $html );
+		self::assertStringContainsString( 'Sources: <a href="https://example.org/seals" rel="noopener nofollow">Castle</a></p>', $html );
+		self::assertStringNotContainsString( 'javascript:', $html );
+		self::assertSame( 1, substr_count( $html, 'Not yet checked by our team.' ), 'only the unverified one says so' );
+		self::assertStringNotContainsString( 'id="boat"', $html, 'a group with nothing in it is not printed' );
+		self::assertStringContainsString( 'There are no activities listed yet.', Experiences::page( [ 'experiences' => [] ], 'en-GB' ) );
+		self::assertSame( '2 h', Experiences::duration( 120 ) );
 	}
 
 	public function test_guide_page_and_listing(): void {
