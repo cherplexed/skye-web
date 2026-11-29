@@ -514,6 +514,18 @@
     {
      "question": "Che cosa sono le rovine sulla riva, sotto le cascate di Lealt?",
      "answer": "Appartengono a un vecchio stabilimento dove si lavorava la diatomite, un minerale simile al gesso che veniva estratto da un lago dell'interno e portato sulla costa per essere essiccato e imbarcato."
+    },
+    {
+     "question": "Si può scendere alla cascata inferiore di Lealt?",
+     "answer": "Sì, ma è tutt'altra cosa rispetto alla piattaforma: un sentiero ripido scende dal parcheggio fino alla riva, dove cade il salto inferiore. Calcola più tempo e porta scarpe adatte."
+    },
+    {
+     "question": "Chi ha costruito la piattaforma panoramica di Lealt?",
+     "answer": "Lo Staffin Community Trust, nell'ambito dello Skye Ecomuseum, un insieme di siti di Trotternish curati dalla comunità locale. Il parcheggio è stato realizzato insieme."
+    },
+    {
+     "question": "Come arrivava la diatomite dal lago alla riva?",
+     "answer": "Con la Lealt Valley Diatomite Railway, una tranvia a scartamento ridotto aperta nel 1889 che seguiva il fiume dal Loch Cuithir fino allo stabilimento sulla riva."
     }
    ],
    "opening_hours": [
@@ -665,7 +677,7 @@
    "summary": "La capitale delle Highlands, sul fiume Ness: un centro raccolto con il lungofiume, il Victorian Market e tanti posti dove pranzare.",
    "content": "<p>Inverness è l'unica città delle Highlands e la tappa naturale tra Skye e il sud. È cresciuta dove il fiume Ness arriva al mare, a pochi chilometri dall'estremità nord di Loch Ness, e da moltissimo tempo è il punto d'incontro delle strade delle Highlands.</p><p>Il centro è così piccolo che si visita a piedi in un'ora. Il castello è su una collina sopra il fiume; l'edificio attuale è del 1847, ma qui ci sono state fortezze fin dal Medioevo. Ai suoi piedi, alcune passerelle attraversano il Ness fino alla cattedrale di Sant'Andrea, costruita in pietra rossa nell'Ottocento. La Old High Church, sulla riva est, ha una torre medievale che è la costruzione più antica della città.</p><p>Se hai più tempo, risali il fiume fino alle Ness Islands, una serie di isolotti alberati collegati da passerelle vittoriane, parco pubblico dagli anni Quaranta dell'Ottocento.</p><p>Due luoghi appena fuori città spiegano buona parte della storia delle Highlands. Culloden, dove nel 1746 fu annientato l'ultimo esercito giacobita, è a breve distanza in auto verso est; e Fort George, l'enorme forte d'artiglieria costruito dopo per tenere sottomesse le Highlands, si trova sulla costa poco oltre ed è ancora una base dell'esercito.</p>",
    "directions": "Dove si incontrano la A9, la A82 e la A96. Diversi parcheggi a pagamento in centro.",
-   "best_time": "",
+   "best_time": "Di giorno, con negozi e caffè aperti; la passeggiata lungo il fiume si fa con qualsiasi tempo.",
    "tips": [
     "Qui ci sono gli ultimi grandi supermercati e negozi di articoli da montagna prima della costa ovest.",
     "La passeggiata lungo il fiume fino alle Ness Islands richiede circa un'ora tra andata e ritorno."
@@ -705,7 +717,7 @@
    "summary": "Una cittadina di villeggiatura vittoriana tra le colline del Perthshire, accanto alla A9: una via di negozi e caffè e una diga con la scala dei salmoni.",
    "content": "<p>Pitlochry si trova più o meno a metà strada tra Edimburgo e Inverness, a due passi dalla A9, ed è per questo che quasi ogni viaggio tra le due città si ferma qui. Nacque come un gruppo di case accanto al paese più antico di Moulin e crebbe quando lungo la valle fu aperta una strada militare verso nord, che portò viaggiatori, locande e negozi. Il soggiorno della regina Vittoria nel vicino castello di Blair, nel 1842, fece il resto, e la cittadina conserva l'aria di una località di villeggiatura vittoriana.</p><p>Tutto è su Atholl Road, la via principale, o lì vicino: edifici in pietra di quell'epoca, caffè, pub e negozi di articoli da montagna e souvenir. Scendendo un poco a piedi si arriva al fiume Tummel e alla scala dei salmoni, una successione di vasche a gradini che permette ai pesci di superare la diga risalendo la corrente.</p><p>Sopra la diga il fiume si allarga e forma Loch Faskally, con un sentiero lungo la riva alberata. Con più tempo di quello di una sosta in pullman, le mete abituali sono Queen's View, un belvedere famoso a pochi chilometri, le due distillerie della zona, Blair Athol ed Edradour, e il monte Ben Vrackie, alle spalle della cittadina.</p>",
    "directions": "Indicato dalla A9, circa 45 km a nord di Perth. Parcheggi a pagamento dietro la via principale.",
-   "best_time": "",
+   "best_time": "Di giorno, con i negozi e i caffè della via principale aperti.",
    "tips": [
     "I salmoni risalgono la scala soprattutto dalla primavera all'autunno; non c'è garanzia di vederne.",
     "L'autunno è la stagione migliore: i boschi intorno al lago cambiano colore."
@@ -856,7 +868,7 @@
    "summary": "Il centro principale delle Highlands occidentali, su Loch Linnhe e ai piedi del Ben Nevis. La sosta abituale per il pranzo sulla via per Skye.",
    "content": "<p>Fort William è il centro principale delle Highlands occidentali e si allunga sulla riva di Loch Linnhe, un lungo braccio di mare. È una cittadina di lavoro più che una cittadina graziosa, ma è piccola, pianeggiante e facile da girare a piedi, e ha quello che serve in un lungo viaggio: una via principale pedonale con posti dove mangiare, supermercati e distributori.</p><p>Il Ben Nevis si alza proprio alle sue spalle. Con i suoi 1.345 m è la montagna più alta della Gran Bretagna, e la sua cima è ciò che resta della cupola crollata di un antico vulcano. La prima salita documentata fu compiuta nel 1771 da un botanico di Edimburgo; oggi ci salgono più di 100.000 persone l'anno. Dalla cittadina la cima non si vede: è nascosta dai pendii bassi della montagna stessa.</p><p>Se hai un'ora, il West Highland Museum, in Cameron Square, accanto alla via principale, è gratuito e merita anche solo per la sua collezione giacobita. A circa 3 km a nord del centro ci sono le rovine del castello di Inverlochy, costruito alla fine del Duecento dai Comyn, rivali di Robert the Bruce; si visitano liberamente e senza pagare.</p><p>Da Fort William parte inoltre il treno a vapore Jacobite per Mallaig, che lungo il percorso attraversa il viadotto di Glenfinnan.</p>",
    "directions": "Sulla A82. Parcheggi a pagamento alle due estremità della via principale.",
-   "best_time": "",
+   "best_time": "Una giornata limpida se vuoi vedere il Ben Nevis: la cima è spesso tra le nuvole.",
    "tips": [
     "Qui ci sono gli ultimi grandi supermercati prima di Skye.",
     "La cittadina è raccolta: la stazione degli autobus, la via principale e il museo sono a pochi minuti a piedi.",
@@ -905,7 +917,7 @@
    "summary": "Un belvedere lungo la strada, in alto sopra Loch Garry, noto perché da qui il lago ha la forma della carta della Scozia.",
    "content": "<p>La strada per Skye sale ripida dal Great Glen, e quasi in cima c'è una piazzola da cui si vede Loch Garry in tutta la sua lunghezza. Da questa angolazione la forma del lago e delle sue rive boscose ricorda il profilo della Scozia.</p>",
    "directions": "Una piazzola segnalata sulla A87, pochi chilometri dopo il bivio dalla A82 a Invergarry.",
-   "best_time": "",
+   "best_time": "Una giornata limpida: con nebbia o nuvole basse il profilo del lago non si distingue.",
    "tips": [
     "Sosta breve: la vista è dalla piazzola stessa."
    ],
@@ -913,6 +925,14 @@
     {
      "question": "Perché si dice che Loch Garry somigli alla Scozia?",
      "answer": "Visto da questa piazzola, guardando verso ovest lungo il lago, le sue rive e i suoi promontori boscosi disegnano un profilo molto simile a quello della carta della Scozia. È un effetto dell'angolazione: da qualsiasi altro punto il lago è come tutti gli altri."
+    },
+    {
+     "question": "Dov'è esattamente il belvedere del Loch Garry?",
+     "answer": "Sulla A87, la strada da Invergarry verso Skye, circa sette miglia (11 km) dopo Invergarry, dove la strada è già salita allontanandosi dalla riva."
+    },
+    {
+     "question": "È facile fermarsi al belvedere?",
+     "answer": "In direzione nord, verso Skye, sì: la piazzola è segnalata in anticipo. Tornando verso sud non c'è un belvedere ufficiale su quel lato e fare inversione sulla A87 non è sicuro: meglio fermarsi all'andata."
     }
    ],
    "opening_hours": [
@@ -928,7 +948,7 @@
    "summary": "Un bronzo di tre commando che guardano verso il Ben Nevis, su un'altura sopra Spean Bridge, in ricordo dei soldati che si addestrarono su questi monti.",
    "content": "<p>Il monumento fu inaugurato nel 1952 in memoria dei commando della Seconda guerra mondiale, che si addestrarono nella vicina Achnacarry. Sorge in terreno aperto, con una delle viste più ampie del Lochaber: in una giornata limpida, il Ben Nevis e l'Aonach Mòr verso sud.</p><p>Accanto c'è un piccolo giardino della memoria.</p>",
    "directions": "Accanto alla A82, circa 2 km a nord-ovest di Spean Bridge, all'incrocio con la B8004. Parcheggio gratuito.",
-   "best_time": "",
+   "best_time": "Una giornata limpida, per la vista sul Ben Nevis e sull'Aonach Mòr.",
    "tips": [
     "È un luogo di memoria: le famiglie lasciano ancora omaggi nel giardino."
    ],
@@ -940,6 +960,14 @@
     {
      "question": "Quali montagne si vedono dal Monumento ai Commando?",
      "answer": "In una giornata limpida, il Ben Nevis, la montagna più alta della Gran Bretagna, e il suo vicino Aonach Mòr, verso sud. È una delle migliori viste sul massiccio del Nevis dalla strada."
+    },
+    {
+     "question": "Chi ha realizzato il Commando Memorial e quando?",
+     "answer": "Lo scultore Scott Sutherland, che vinse il concorso bandito nel 1949. Il bronzo, alto 17 piedi (5,2 m), fu inaugurato dalla regina madre Elisabetta nel 1952."
+    },
+    {
+     "question": "Perché il monumento si trova a Spean Bridge?",
+     "answer": "Perché le reclute passavano di qui. Dal 1942 arrivavano in treno a Spean Bridge e marciavano per circa sette miglia (11 km) fino al centro di addestramento del castello di Achnacarry, passando per il punto dove oggi sorge il monumento."
     }
    ],
    "opening_hours": [
@@ -955,7 +983,7 @@
    "summary": "Una cresta di cinque cime aguzze che si alza dalla testa di Loch Duich: la grande veduta di montagna del tragitto tra Skye e Loch Ness.",
    "content": "<p>Le Cinque Sorelle si allineano sul lato nord di Glen Shiel, tre delle quali sopra i 914 m. La strada principale corre ai loro piedi, e si vedono al meglio voltandosi indietro dalla riva di Loch Duich.</p><p>La traversata dell'intera cresta è una giornata di montagna lunga e seria, per escursionisti esperti.</p>",
    "directions": "Sulla A87, attraverso Glen Shiel, tra Shiel Bridge e Cluanie. Piazzole lungo la strada e accanto a Loch Duich.",
-   "best_time": "",
+   "best_time": "Una giornata limpida: le cime sono spesso tra le nuvole.",
    "tips": [
     "Le cime sono spesso tra le nuvole; la vista è migliore con il sereno, dopo il passaggio di una perturbazione."
    ],
@@ -967,6 +995,14 @@
     {
      "question": "Si possono percorrere a piedi le Cinque Sorelle di Kintail?",
      "answer": "La traversata della cresta è una delle classiche giornate di montagna della Scozia, ma è lunga e dura: da otto a dieci ore su terreno alto e difficile, con partenza e arrivo in punti diversi della strada. È per escursionisti esperti e con bel tempo."
+    },
+    {
+     "question": "Chi si occupa delle Five Sisters of Kintail?",
+     "answer": "Il National Trust for Scotland, un ente benefico per la conservazione: le montagne fanno parte della sua tenuta di Kintail."
+    },
+    {
+     "question": "Quante delle Five Sisters sono Munro?",
+     "answer": "Tre. Un Munro è una montagna scozzese oltre i 3.000 piedi (914 m), e la traversata completa della cresta, circa 15 km, ne tocca tre."
     }
    ],
    "opening_hours": [
@@ -982,7 +1018,7 @@
    "summary": "Una piccola cittadina del Perthshire sul fiume Tay, con una cattedrale in parte in rovina sulla riva e vie di case settecentesche restaurate.",
    "content": "<p>Dunkeld è una cittadina molto piccola di case imbiancate sulla riva del Tay, il fiume più lungo della Scozia, a due passi dalla A9. Sembra un angolo tranquillo, ma un tempo fu il cuore religioso del paese: nel IX secolo Kenneth MacAlpin, primo re degli scozzesi, fece costruire qui una chiesa di pietra per custodire le reliquie di san Columba e fece di Dunkeld il centro del suo regno.</p><p>La cattedrale sorge su un prato in riva al fiume. Metà è una rovina senza tetto e l'altra metà è ancora la chiesa parrocchiale. Fu danneggiata due volte: prima con la Riforma, e di nuovo nel 1689, quando giacobiti e truppe governative combatterono per le strade nella battaglia di Dunkeld e quasi tutta la cittadina bruciò. Sui suoi muri si vedono ancora i segni delle palle di moschetto.</p><p>Le case intorno alla piazza furono ricostruite dopo quella battaglia e sono state restaurate con cura, e il ponte sul Tay è del 1809. Sull'altra sponda c'è Birnam, il cui bosco è quello che avanza contro il re nel Macbeth di Shakespeare.</p>",
    "directions": "Indicato dalla A9, circa 24 km a nord di Perth. Parcheggio a pagamento in riva al fiume.",
-   "best_time": "",
+   "best_time": "Di giorno, con il tempo di scendere a piedi fino alla cattedrale e al fiume.",
    "tips": [
     "Cerca i segni delle palle di moschetto sui muri della cattedrale.",
     "L'Hermitage, una passeggiata nel bosco fino a una cascata, è a un paio di chilometri, dall'altra parte della A9. Calcola un'ora.",
@@ -1027,7 +1063,7 @@
    "summary": "L'antica porta tra Lowlands e Highlands, con il castello su una roccia sopra la pianura e il Monumento a Wallace sulla collina di fronte.",
    "content": "<p>Per secoli Stirling fu la chiave della Scozia. Sorgeva al passaggio più basso del fiume Forth, l'unico punto in cui un esercito poteva attraversare senza barche, e chi teneva il castello controllava la strada per il nord: da qui il suo vecchio soprannome, la porta delle Highlands. Per questo due delle battaglie decisive della storia scozzese furono combattute in vista delle sue mura: Stirling Bridge nel 1297, vinta da William Wallace, e Bannockburn nel 1314, vinta da Robert the Bruce.</p><p>Il castello poggia sul collo di un vulcano spento, con pareti a picco su tre lati e un unico accesso che sale attraverso la città vecchia. I resti più antichi sono del XII secolo, ma buona parte di ciò che si vede oggi fu costruita dai re Stuart, quando era palazzo reale quanto fortezza: la grande sala, con il suo intonaco giallo pallido, e il palazzo rinascimentale di Giacomo V. Maria Stuarda vi trascorse l'infanzia. Sulla spianata esterna ci sono le statue di Bruce e di Wallace.</p><p>Subito sotto il castello c'è la chiesa di Holy Rude, un edificio gotico del Quattrocento dove nel 1567 fu incoronato Giacomo VI, ancora in fasce, con John Knox a tenere il sermone. Dall'altra parte del fiume, sulla sua collina, si alza il Monumento a Wallace, una torre vittoriana di 70 m, terminata nel 1869 e pagata con una sottoscrizione pubblica. Si può salire per i suoi 246 gradini per vedere il campo di battaglia.</p><p>Castello e monumento si vedono bene dall'autostrada, ed è così che li incontra per la prima volta la maggior parte di chi va verso le Highlands.</p>",
    "directions": "Accanto alla M9, circa 60 km a nord-ovest di Edimburgo. Il castello è in cima alla città vecchia; il suo parcheggio è chiuso a quasi tutte le auto, quindi usa il parcheggio scambiatore di Castleview.",
-   "best_time": "",
+   "best_time": "Al mattino presto per il castello, e una giornata limpida per la vista dalle mura.",
    "tips": [
     "Prenota online: costa meno che in biglietteria.",
     "Per vedere bene il castello servono almeno due ore.",
@@ -1088,7 +1124,7 @@
    "summary": "Una cittadina al margine delle Highlands, sulla strada che sale da Stirling, e porta del Parco nazionale di Loch Lomond e dei Trossachs.",
    "content": "<p>Callander si trova dove finisce la pianura e cominciano le montagne. La sua lunga via principale ha caffè, panetterie e negozi, e questo ne fa la prima sosta comoda sulla strada verso nord da Edimburgo o da Glasgow.</p><p>È uno dei centri principali del Parco nazionale di Loch Lomond e dei Trossachs, istituito nel 2002, che copre 1.865 km² di montagne, foreste e più di venti grandi laghi. I Trossachs, la parte del parco intorno a Callander, sono la terra di Rob Roy MacGregor, il fuorilegge che il romanzo di Walter Scott trasformò in un Robin Hood scozzese.</p><p>Per molti visitatori Callander è anche la prima occasione per vedere le mucche delle Highlands, la razza dal pelo lungo e dalle grandi corna, che si trovano spesso nei prati all'uscita del paese.</p>",
    "directions": "Sulla A84, circa 25 km a nord-ovest di Stirling. Parcheggi a pagamento accanto alla via principale.",
-   "best_time": "",
+   "best_time": "Di giorno, con negozi e caffè aperti.",
    "tips": [
     "Le panetterie della via principale sono le preferite dalla gente del posto per una sosta veloce.",
     "Tieni pronta la macchina fotografica uscendo dal paese, per le mucche delle Highlands."
@@ -1128,12 +1164,24 @@
    "summary": "Un lago stretto tra ripidi pendii boscosi, proprio accanto alla strada a nord di Callander: il primo vero paesaggio delle Highlands del viaggio.",
    "content": "<p>La strada segue la riva est di Loch Lubnaig per diversi chilometri, con il Ben Ledi che si alza sull'altra sponda. I parcheggi in riva al lago permettono di passare qualche minuto vicino all'acqua.</p>",
    "directions": "Accanto alla A84, pochi chilometri a nord di Callander. Parcheggi segnalati sulla riva.",
-   "best_time": "",
+   "best_time": "Una mattina senza vento, quando le colline si riflettono nell'acqua. I parcheggi hanno una sbarra e chiudono la sera.",
    "tips": [],
    "faq": [
     {
      "question": "Ci si può fermare a Loch Lubnaig?",
      "answer": "Sì. Ci sono parcheggi segnalati proprio sulla riva, accanto alla strada principale, pochi chilometri a nord di Callander, con spazio per scendere a piedi fino all'acqua."
+    },
+    {
+     "question": "Dov'è il Loch Lubnaig?",
+     "answer": "Lungo la A84, tra Callander e Strathyre, nel Parco Nazionale di Loch Lomond e dei Trossachs. Il primo parcheggio è pochi chilometri a nord di Callander; il secondo, quello con il chiosco, a circa 5 miglia (8 km) dal paese."
+    },
+    {
+     "question": "Ci sono bagni o un bar al Loch Lubnaig?",
+     "answer": "Al parcheggio nord, sì: The Cabin è un chiosco con cibo e bevande da asporto, e accanto ci sono i bagni. Il parcheggio sud ha solo posti auto e un'area picnic. Entrambi sono a pagamento."
+    },
+    {
+     "question": "Si può campeggiare al Loch Lubnaig?",
+     "answer": "In stagione, non liberamente. Il lago rientra in una zona di gestione del campeggio del parco nazionale: da marzo a settembre si può campeggiare solo nei campeggi e nelle aree con permesso prenotato in anticipo."
     }
    ],
    "opening_hours": [
@@ -1149,7 +1197,7 @@
    "summary": "Un paese intorno a un'ampia baia a ovest di Trotternish: porto del traghetto per le Ebridi Esterne e i servizi più vicini al Fairy Glen.",
    "content": "<p>Uig è una manciata di case sparse intorno a una baia profonda e riparata, con un lungo molo da cui parte il traghetto per Tarbert, su Harris, e Lochmaddy, su North Uist. Per la maggior parte dei visitatori è un luogo di passaggio sul giro di Trotternish, ma è anche l'ultimo paese con negozio, distributore e un posto dove mangiare prima dell'estremo nord della penisola.</p><p>La vista è dall'alto. La strada da Portree scende alla baia con un'ampia curva, e quella che prosegue verso nord risale con un tornante, con una piazzola da cui si vedono il molo e le case.</p><p>Da qui partono due brevi uscite: il Fairy Glen, a un paio di chilometri nell'interno, e le cascate del fiume Rha, un doppio salto nel bosco a pochi minuti a piedi dalla strada, all'estremità nord del paese.</p>",
    "directions": "Sulla A87, 25 km a nord-ovest di Portree, dove la strada finisce al molo del traghetto.",
-   "best_time": "",
+   "best_time": "In coincidenza con la partenza di un traghetto se vuoi vedere il porto in attività; altrimenti a qualsiasi ora.",
    "tips": [
     "Se non prendi il traghetto, evita il molo poco prima di una partenza: è pieno di auto in coda.",
     "Se il parcheggio del Fairy Glen è pieno, parcheggia in paese e sali a piedi."
@@ -1218,7 +1266,7 @@
    "summary": "Un gruppo di case dal tetto di paglia a Kilmuir che mostra come vivevano gli isolani un secolo fa, a due passi dalla tomba di Flora MacDonald.",
    "content": "<p>Su un pendio vicino all'estremità nord di Trotternish c'è un piccolo villaggio di case dal tetto di paglia, conservate com'erano alla fine dell'Ottocento. Il museo aprì nel 1965, opera di un contadino del posto, Jonathan MacDonald, che volle salvare un modo di vivere che stava scomparendo sotto i suoi occhi.</p><p>Ogni edificio mostra un aspetto di quella vita: la casa con il fuoco di torba al centro del pavimento, la fucina, la casa del tessitore, il fienile con i suoi attrezzi. È un posto piccolo e onesto, e spiega meglio di qualsiasi testo perché tanta gente lasciò l'isola.</p><p>A pochi minuti lungo la strada c'è il cimitero di Kilmuir, dove riposa Flora MacDonald sotto un'alta croce celtica. Fu la giovane che, nel 1746, aiutò Carlo Edoardo Stuart a fuggire a Skye travestito da sua cameriera.</p>",
    "directions": "Sulla A855, a Kilmuir, circa 11 km a nord di Uig. Parcheggio al museo.",
-   "best_time": "",
+   "best_time": "Una giornata asciutta durante la stagione di apertura: le case sono distanziate, in terreno aperto.",
    "tips": [
     "Il museo è aperto solo in stagione, e non tutti i giorni della settimana: controlla prima di fare il viaggio verso nord.",
     "Il cimitero è sempre aperto ed è gratuito.",
@@ -1495,7 +1543,7 @@
    "summary": "Il secondo paese di Skye, disteso lungo un'ampia baia a 13 km dal ponte: supermercato, carburante e il bivio per Elgol e il sud.",
    "content": "<p>Broadford è il primo centro di una certa dimensione dopo il ponte di Skye e il paese principale del sud dell'isola. Si allunga per un bel tratto accanto alla sua baia, con le colline rosse di Beinn na Caillich alle spalle e la vista sulle isolette dell'Inner Sound.</p><p>È pratico più che grazioso: il supermercato più grande da questa parte di Portree, carburante, un ospedale, caffè, negozi di artigianato e una buona scelta di posti dove dormire. Per questo è l'alternativa abituale a Portree come base, soprattutto per il sud e per chi arriva tardi dal ponte.</p><p>Da qui partono due delle più belle strade secondarie di Skye: quella per Elgol, lungo Loch Slapin e sotto il Blà Bheinn, e, poco più a est, la strada alta che scavalca i monti fino a Kylerhea.</p>",
    "directions": "Sulla A87, 13 km a ovest del ponte di Skye e 42 km a sud di Portree. Parcheggi in centro, accanto alla baia.",
-   "best_time": "",
+   "best_time": "A qualsiasi ora: è la sosta pratica per spesa e carburante all'inizio o alla fine della giornata.",
    "tips": [
     "Fai il pieno qui prima delle strade per Elgol o per Kylerhea: su nessuna delle due c'è carburante.",
     "In estate prenota la cena. Ci sono più letti che tavoli al ristorante."
@@ -1674,7 +1722,7 @@
    "summary": "Le rovine coperte d'edera di un'antica chiesa parrocchiale e il suo cimitero, accanto alla strada da Broadford a Elgol, sotto i Red Cuillin.",
    "content": "<p>A pochi chilometri da Broadford, sulla strada per Elgol, una chiesa senza tetto sta dentro un cimitero cintato da un muro, accanto a un laghetto di canne, con le cime tondeggianti dei Red Cuillin alle spalle. È Cill Chriosd, la chiesa di Cristo, per secoli la parrocchiale del distretto di Strath.</p><p>I muri rimasti sono del Cinquecento circa, su un sito usato per il culto da molto prima, e la chiesa restò in uso fino agli anni Quaranta dell'Ottocento, quando ne fu costruita una nuova a Broadford. Il cimitero è più antico dell'edificio e conserva alcune lastre medievali scolpite.</p><p>È una sosta di un quarto d'ora, e una buona prima pausa sulla via per Elgol.</p>",
    "directions": "Accanto alla B8083, circa 4 km a sud-ovest di Broadford. Piazzola davanti al cancello del cimitero.",
-   "best_time": "",
+   "best_time": "A qualsiasi ora: una breve sosta lungo la strada, verso Torrin ed Elgol.",
    "tips": [
     "La rovina è fragile. Non salire sui muri.",
     "Loch Cill Chriosd, subito dopo, è un buon posto per gli uccelli acquatici in primavera."
@@ -1687,6 +1735,14 @@
     {
      "question": "Quanto è antica la chiesa di Cill Chriosd?",
      "answer": "Si ritiene che la rovina sia del Cinquecento e che abbia sostituito una chiesa più antica nello stesso punto. Fu abbandonata negli anni Quaranta dell'Ottocento."
+    },
+    {
+     "question": "Quale parrocchia serviva Cill Chriosd?",
+     "answer": "Strath, la parrocchia intorno a Broadford. Tra i suoi fedeli c'erano quelli di Boreraig e Suisnish, due villaggi della costa a sud in seguito sgomberati dei loro abitanti."
+    },
+    {
+     "question": "Che cosa si estraeva nella valle di Cill Chriosd?",
+     "answer": "Marmo. Già nel 1703 sono documentate cave a Strath Suardal, e nel 1907 fu costruita una ferrovia per portare la pietra al vecchio molo di Broadford. L'attività chiuse allo scoppio della guerra nel 1914."
     }
    ],
    "opening_hours": [

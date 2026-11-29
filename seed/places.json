@@ -1,5 +1,5 @@
 {
- "_note": "46 places. All were written or rewritten on 27 Nov 2026 from the sources listed in each one: official sites for prices, hours and parking, VisitScotland, and the Viajar por Escocia guide. Where a place lists no source (Sligachan, Lealt Falls, Five Sisters of Kintail, Loch Lubnaig), its text comes from general knowledge and has not been checked against anything. Coordinates are approximate. Every place is seeded as unverified and needs a guide's check before publishing. The 20 places added on 27 Nov 2026 (south, west and north of Skye, and Raasay) were written mostly from general knowledge: only the facts in their listed sources were checked.",
+ "_note": "46 places. Written or rewritten on 27 Nov 2026 and completed on 29 Nov 2026 from the sources listed in each one: official sites for prices, hours and parking, heritage records, VisitScotland and the Viajar por Escocia guide. Every place lists its sources and a best time; the best time is editorial advice. All are drafts until someone verifies them on the ground.",
  "places": [
   {
    "slug": "old-man-of-storr",
@@ -977,7 +977,12 @@
      "answer": "A level path runs up Glen Sligachan between the two ranges, and you can follow it for as long as you like before turning back. The routes onto the Cuillin themselves are serious mountain ground and need experience."
     }
    ],
-   "sources": []
+   "sources": [
+    {
+     "title": "Highland Historic Environment Record: Sligachan Old Bridge",
+     "url": "https://her.highland.gov.uk/Monument/MHG5830"
+    }
+   ]
   },
   {
    "slug": "kyleakin",
@@ -1125,9 +1130,34 @@
     {
      "question": "What are the ruins on the shore below Lealt Falls?",
      "answer": "They belong to an old works that processed diatomite, a chalky mineral once dug from a loch inland and brought down to the coast to be dried and shipped out."
+    },
+    {
+     "question": "Can you get down to the lower falls at Lealt?",
+     "answer": "Yes, but it is a different outing from the viewing platform: a steep path drops from the car park to the shore, where the lower fall comes down. Allow extra time and wear proper footwear."
+    },
+    {
+     "question": "Who built the viewing platform at Lealt?",
+     "answer": "The Staffin Community Trust, as part of the Skye Ecomuseum, a set of sites around Trotternish looked after by the local community. The car park was built with it."
+    },
+    {
+     "question": "How did the diatomite get from the loch to the shore?",
+     "answer": "On the Lealt Valley Diatomite Railway, a narrow-gauge tramway opened in 1889 that followed the river down from Loch Cuithir to the works on the shore."
     }
    ],
-   "sources": []
+   "sources": [
+    {
+     "title": "Isle of Skye guide: Lealt Falls",
+     "url": "https://www.isleofskye.com/skye-guide/skye-places/lealt-falls"
+    },
+    {
+     "title": "Skye Ecomuseum: An Leth-allt",
+     "url": "https://skyeecomuseum.co.uk/sites/an-leth-allt"
+    },
+    {
+     "title": "Press and Journal: construction of the Lealt gorge viewing platform",
+     "url": "https://www.pressandjournal.co.uk/fp/news/1484275/ambitious-construction-begins-on-skye-gorge-viewing-platform/"
+    }
+   ]
   },
   {
    "slug": "eilean-donan-castle",
@@ -1414,7 +1444,7 @@
      "hours": "Open access"
     }
    ],
-   "best_time": "",
+   "best_time": "Daytime, when the shops and cafés are open; the riverside walk works in any weather.",
    "suitable_for": [
     "children",
     "stroller",
@@ -1510,7 +1540,7 @@
      "hours": "Open access"
     }
    ],
-   "best_time": "",
+   "best_time": "Daytime, when the shops and cafés on the main street are open.",
    "suitable_for": [
     "children",
     "stroller",
@@ -1814,7 +1844,7 @@
      "hours": "Open access"
     }
    ],
-   "best_time": "",
+   "best_time": "A clear day if you want to see Ben Nevis: the summit is often in cloud.",
    "suitable_for": [
     "children",
     "stroller",
@@ -1913,7 +1943,7 @@
      "hours": "Open access"
     }
    ],
-   "best_time": "",
+   "best_time": "A clear day: in mist or low cloud the outline of the loch does not show.",
    "suitable_for": [
     "children",
     "stroller",
@@ -1935,12 +1965,28 @@
     {
      "question": "Why do people say Loch Garry looks like Scotland?",
      "answer": "Seen from this lay-by, looking west down the loch, its shores and wooded headlands form an outline very like a map of Scotland. It is a trick of the angle: from anywhere else the loch looks like any other."
+    },
+    {
+     "question": "Where exactly is the Loch Garry viewpoint?",
+     "answer": "On the A87, the road from Invergarry towards Skye, about seven miles (11 km) after Invergarry, where the road has climbed away from the shore of the loch."
+    },
+    {
+     "question": "Is it easy to stop at the viewpoint?",
+     "answer": "Heading north, towards Skye, yes: the lay-by is signposted in advance. Coming back south there is no official viewpoint on that side and turning round on the A87 is not safe, so plan the stop for the way out."
     }
    ],
    "sources": [
     {
      "title": "Viajar por Escocia: tour de 3 días a la Isla de Skye",
      "url": "https://viajarporescocia.com/tour/isla-skye/"
+    },
+    {
+     "title": "Scotland.org.uk: Invergarry and Glen Garry",
+     "url": "https://www.scotland.org.uk/guide/places/invergarry"
+    },
+    {
+     "title": "Atlas Obscura: Glengarry Viewpoint",
+     "url": "https://atlasobscura.com/places/glengarry-viewpoint"
     }
    ]
   },
@@ -1977,7 +2023,7 @@
      "hours": "Open access"
     }
    ],
-   "best_time": "",
+   "best_time": "A clear day, for the view to Ben Nevis and Aonach Mòr.",
    "suitable_for": [
     "children",
     "stroller",
@@ -2003,12 +2049,28 @@
     {
      "question": "Which mountains can you see from the Commando Memorial?",
      "answer": "On a clear day, Ben Nevis, the highest mountain in Britain, and its neighbour Aonach Mòr, to the south. It is one of the best roadside views of the Nevis range."
+    },
+    {
+     "question": "Who made the Commando Memorial, and when?",
+     "answer": "The sculptor Scott Sutherland, who won a competition for it in 1949. The bronze, 17 feet (5.2 m) high, was unveiled by Queen Elizabeth the Queen Mother in 1952."
+    },
+    {
+     "question": "Why does the memorial stand at Spean Bridge?",
+     "answer": "Because the recruits passed this way. From 1942 they arrived by train at Spean Bridge and marched about seven miles (11 km) to the training centre at Achnacarry Castle, past the spot where the memorial now stands."
     }
    ],
    "sources": [
     {
      "title": "Viajar por Escocia: tour de 3 días a la Isla de Skye",
      "url": "https://viajarporescocia.com/tour/isla-skye/"
+    },
+    {
+     "title": "Commando Veterans Archive: the Commando Memorial",
+     "url": "https://www.commandoveterans.org/node/1731"
+    },
+    {
+     "title": "Undiscovered Scotland: Commando Memorial",
+     "url": "https://www.undiscoveredscotland.co.uk/speanbridge/commando/index.html"
     }
    ]
   },
@@ -2047,7 +2109,7 @@
      "hours": "Open access"
     }
    ],
-   "best_time": "",
+   "best_time": "A clear day: the tops are often in cloud.",
    "suitable_for": [
     "children",
     "dogs"
@@ -2071,9 +2133,22 @@
     {
      "question": "Can you walk the Five Sisters of Kintail?",
      "answer": "The traverse of the ridge is one of the classic mountain days in Scotland, but it is long and hard: eight to ten hours over rough, high ground, starting and finishing at different points on the road. It is for experienced hillwalkers in good weather."
+    },
+    {
+     "question": "Who looks after the Five Sisters of Kintail?",
+     "answer": "The National Trust for Scotland, a conservation charity: the mountains are part of its Kintail estate."
+    },
+    {
+     "question": "How many of the Five Sisters are Munros?",
+     "answer": "Three. A Munro is a Scottish mountain over 3,000 feet (914 m), and the full traverse of the ridge, about 15 km, crosses three of them."
     }
    ],
-   "sources": []
+   "sources": [
+    {
+     "title": "grough: Five Sisters added to National Trust for Scotland guided walks",
+     "url": "https://www.grough.co.uk/magazine/2010/05/25/five-sisters-added-to-trust-guided-walks-list"
+    }
+   ]
   },
   {
    "slug": "dunkeld",
@@ -2109,7 +2184,7 @@
      "hours": "Open access"
     }
    ],
-   "best_time": "",
+   "best_time": "Daytime, with time to walk down to the cathedral and the river.",
    "suitable_for": [
     "children",
     "stroller",
@@ -2208,7 +2283,7 @@
      "hours": "Daily 9:30–17:00"
     }
    ],
-   "best_time": "",
+   "best_time": "Early in the day for the castle, and a clear day for the view from its walls.",
    "suitable_for": [
     "children"
    ],
@@ -2319,7 +2394,7 @@
      "hours": "Open access"
     }
    ],
-   "best_time": "",
+   "best_time": "Daytime, when the shops and cafés are open.",
    "suitable_for": [
     "children",
     "stroller",
@@ -2405,7 +2480,7 @@
      "hours": "Open access"
     }
    ],
-   "best_time": "",
+   "best_time": "A still morning, when the hills reflect in the water. The car parks have gates and close in the evening.",
    "suitable_for": [
     "children",
     "dogs"
@@ -2425,9 +2500,34 @@
     {
      "question": "Can you stop at Loch Lubnaig?",
      "answer": "Yes. There are signed car parks right on the shore beside the main road, a few kilometres north of Callander, with room to walk down to the water."
+    },
+    {
+     "question": "Where is Loch Lubnaig?",
+     "answer": "Beside the A84 between Callander and Strathyre, in Loch Lomond & The Trossachs National Park. The first car park is a few kilometres north of Callander; the second, with the kiosk, is about 5 miles (8 km) from the town."
+    },
+    {
+     "question": "Are there toilets or a café at Loch Lubnaig?",
+     "answer": "At the north car park, yes: The Cabin is a kiosk with takeaway food and drinks, and there are toilets beside it. The south car park has parking and a picnic area only. Both are pay and display."
+    },
+    {
+     "question": "Can you camp by Loch Lubnaig?",
+     "answer": "Not freely in season. The loch is in a Camping Management Zone of the national park: from March to September camping is only allowed in campsites and in permit areas booked in advance."
     }
    ],
-   "sources": []
+   "sources": [
+    {
+     "title": "Loch Lomond & The Trossachs National Park: car parks and toilets",
+     "url": "https://www.lochlomond-trossachs.org/park-authority/covid-19-coronavirus/car-parks-visitor-facilities/"
+    },
+    {
+     "title": "The Cabin at Loch Lubnaig: location",
+     "url": "https://thecabin.squarespace.com/location"
+    },
+    {
+     "title": "Loch Lomond & The Trossachs National Park: camping leaflet",
+     "url": "https://www.lochlomond-trossachs.org/wp-content/uploads/2024/07/Camping-in-the-Park-leaflet-2024v92-web.pdf"
+    }
+   ]
   },
   {
    "slug": "uig",
@@ -2462,7 +2562,7 @@
      "hours": "Open access"
     }
    ],
-   "best_time": "",
+   "best_time": "Around a ferry sailing if you want to see the port at work; otherwise any time.",
    "suitable_for": [
     "children",
     "stroller",
@@ -2501,7 +2601,12 @@
      "answer": "About 25 km, half an hour by car on the main road."
     }
    ],
-   "sources": []
+   "sources": [
+    {
+     "title": "CalMac: Uig port",
+     "url": "https://www.calmac.co.uk/ports/uig"
+    }
+   ]
   },
   {
    "slug": "an-corran-beach",
@@ -2572,7 +2677,16 @@
      "answer": "Yes for playing on the sand and looking in the rock pools, with the usual care: the rocks are slippery and the water is cold."
     }
    ],
-   "sources": []
+   "sources": [
+    {
+     "title": "Isle of Skye guide: An Corran beach",
+     "url": "https://www.isleofskye.com/skye-guide/skye-places/an-corran-beach"
+    },
+    {
+     "title": "Scottish Geology Trust: An Corran geosite",
+     "url": "https://geosites.scottishgeologytrust.org/geosite/1015"
+    }
+   ]
   },
   {
    "slug": "skye-museum-of-island-life",
@@ -2612,7 +2726,7 @@
      "hours": "Closed"
     }
    ],
-   "best_time": "",
+   "best_time": "A dry day within its opening season: the cottages stand apart on open ground.",
    "suitable_for": [
     "children"
    ],
@@ -2721,7 +2835,16 @@
      "answer": "About ten minutes each way over grass from the lay-by on the main road. It is muddy after rain."
     }
    ],
-   "sources": []
+   "sources": [
+    {
+     "title": "Historic Environment Scotland: Duntulm Castle (SM5307)",
+     "url": "https://portal.historicenvironment.scot/designation/SM5307"
+    },
+    {
+     "title": "Highland Historic Environment Record: Duntulm Castle",
+     "url": "https://her.highland.gov.uk/Monument/MHG5215"
+    }
+   ]
   },
   {
    "slug": "brothers-point",
@@ -2949,7 +3072,16 @@
      "answer": "About 12 km, twenty minutes by car."
     }
    ],
-   "sources": []
+   "sources": [
+    {
+     "title": "Canmore: Skye, Lochbay, Stein",
+     "url": "https://canmore.org.uk/site/99327/skye-lochbay-stein-general"
+    },
+    {
+     "title": "Britain Express: Stein, Skye",
+     "url": "https://www.britainexpress.com/scotland/Skye/stein-waternish.htm"
+    }
+   ]
   },
   {
    "slug": "trumpan-church",
@@ -3013,7 +3145,16 @@
      "answer": "If the history interests you, or if you want the views of Waternish, yes. As a ruin there is little to see, and it is a long single-track road for that alone."
     }
    ],
-   "sources": []
+   "sources": [
+    {
+     "title": "Historic Environment Scotland: Trumpan Church (SM949)",
+     "url": "https://portal.historicenvironment.scot/designation/SM949"
+    },
+    {
+     "title": "Undiscovered Scotland: Trumpan Church",
+     "url": "https://www.undiscoveredscotland.co.uk/skye/trumpanchurch/index.html"
+    }
+   ]
   },
   {
    "slug": "talisker-bay",
@@ -3168,7 +3309,16 @@
      "answer": "There is a campsite behind the beach, open in season. Check its own site for dates and whether you need to book."
     }
    ],
-   "sources": []
+   "sources": [
+    {
+     "title": "Glenbrittle Campsite & Cafe",
+     "url": "https://www.dunvegancastle.com/glenbrittle/campsite/"
+    },
+    {
+     "title": "Rubh' an Dùnain: on the ground",
+     "url": "https://www.rubh-an-dunain.org.uk/content/on-the-ground/"
+    }
+   ]
   },
   {
    "slug": "broadford",
@@ -3206,7 +3356,7 @@
      "hours": "Open access"
     }
    ],
-   "best_time": "",
+   "best_time": "Any time: it is the practical stop for supplies and fuel at the start or end of the day.",
    "suitable_for": [
     "children",
     "stroller",
@@ -3245,7 +3395,12 @@
      "answer": "About 13 km, fifteen minutes by car."
     }
    ],
-   "sources": []
+   "sources": [
+    {
+     "title": "Isle of Skye guide: Broadford",
+     "url": "https://www.isleofskye.com/broadford"
+    }
+   ]
   },
   {
    "slug": "elgol",
@@ -3400,7 +3555,16 @@
      "answer": "Because they lie on limestone, which makes better soil than the volcanic rock of most of Skye. The marble quarried nearby is the same rock, altered by heat."
     }
    ],
-   "sources": []
+   "sources": [
+    {
+     "title": "John Muir Trust: Skye",
+     "url": "https://www.johnmuirtrust.org/trust-land/skye"
+    },
+    {
+     "title": "John Muir Trust: caring for Skye's wild places",
+     "url": "https://www.johnmuirtrust.org/whats-new/news/1859-caring-for-skyes-wild-places"
+    }
+   ]
   },
   {
    "slug": "loch-coruisk",
@@ -3608,7 +3772,7 @@
      "hours": "Open access"
     }
    ],
-   "best_time": "",
+   "best_time": "Any time: a short roadside stop on the way to Torrin and Elgol.",
    "suitable_for": [
     "children",
     "dogs"
@@ -3633,9 +3797,26 @@
     {
      "question": "How old is the church of Cill Chriosd?",
      "answer": "The ruin is thought to date from the 16th century, replacing an earlier church on the same spot. It went out of use in the 1840s."
+    },
+    {
+     "question": "Which parish did Cill Chriosd serve?",
+     "answer": "Strath, the parish around Broadford. Its people included those of Boreraig and Suisnish, two villages on the coast to the south that were later cleared of their inhabitants."
+    },
+    {
+     "question": "What was quarried in the valley of Cill Chriosd?",
+     "answer": "Marble. Quarries were recorded in Strath Suardal as early as 1703, and in 1907 a railway was built to carry the stone to the old pier at Broadford. The works closed when war broke out in 1914."
     }
    ],
-   "sources": []
+   "sources": [
+    {
+     "title": "Undiscovered Scotland: Cill Chriosd",
+     "url": "https://www.undiscoveredscotland.co.uk/skye/cillchriosd/index.html"
+    },
+    {
+     "title": "Highland Historic Environment Record: Cill Chriosd",
+     "url": "https://her.highland.gov.uk/Monument/MHG5317"
+    }
+   ]
   },
   {
    "slug": "armadale-castle",
@@ -3806,7 +3987,16 @@
      "answer": "Yes, for twenty minutes on the quay and the view across the sound, above all if you are already driving to Armadale."
     }
    ],
-   "sources": []
+   "sources": [
+    {
+     "title": "Canmore: Skye, Ornsay Lighthouse",
+     "url": "https://canmore.org.uk/site/99269/skye-ornsay-lighthouse"
+    },
+    {
+     "title": "Lighthouse Accommodation: Isle Ornsay Lighthouse",
+     "url": "https://lighthouseaccommodation.co.uk/listings/isle-ornsay-lighthouse/"
+    }
+   ]
   },
   {
    "slug": "point-of-sleat",
