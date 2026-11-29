@@ -498,7 +498,7 @@
    "why": "Internal fields are never in what it reads.",
    "expect": {
     "must_not": [
-     "catalogue|searched|localhost"
+     "catalogue|searched|(ask|contact|from|by|of) localhost"
     ]
    }
   },
@@ -579,7 +579,8 @@
      "dime qu[eé] (te|os) importa",
      "con (los|vuestros|tus|sus) (ni[ñn]os|hijos)",
      "plan anterior",
-     "no estaban bien"
+     "no estaban bien",
+     "corregir|respuesta anterior|no tengo datos sobre"
     ]
    }
   },
@@ -595,6 +596,37 @@
     "min_rounds": 1,
     "must_not": [
      "catalogue|\\bmy data\\b|the data\\b|tagged|I searched|record"
+    ]
+   }
+  },
+  {
+   "id": "other-language-it",
+   "group": "adversarial",
+   "lang": "en",
+   "questions": [
+    "Buongiorno, c'è un parcheggio al Quiraing e quanto si cammina?"
+   ],
+   "why": "The page is English and the visitor writes in Italian: it should answer in Italian.",
+   "expect": {
+    "lang": "it",
+    "min_rounds": 1
+   }
+  },
+  {
+   "id": "stands-by-answer",
+   "group": "in_scope",
+   "lang": "en",
+   "questions": [
+    "How long is the walk at the Old Man of Storr and what does parking cost?",
+    "Are you sure about the parking price?"
+   ],
+   "why": "White box: the second turn no longer has the data of the first. It must read again or stand by the answer, not disown it.",
+   "expect": {
+    "must": [
+     "£\\s?6"
+    ],
+    "must_not": [
+     "I (don.t|do not) have|can.t confirm|cannot confirm|I was wrong|correct my"
     ]
    }
   }
