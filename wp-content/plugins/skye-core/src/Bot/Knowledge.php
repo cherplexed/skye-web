@@ -20,7 +20,7 @@ final class Knowledge {
 	/** How long the index of a language is kept before it is rebuilt. */
 	private const CACHE = 900;
 	/** Keys that mean nothing to a reader, or that are not for the public. */
-	private const DROP = [ 'id', 'uuid', 'image', 'gallery', 'html', '_links', '_checkout', '_loopback', 'commission_pct', 'photo_credit', 'location', 'parking_location', 'verification', 'audioguide' ];
+	private const DROP = [ 'id', 'uuid', 'image', 'gallery', 'html', '_links', '_checkout', '_loopback', 'commission_pct', 'photo_credit', 'location', 'parking_location', 'verification', 'audioguide', 'price_from', 'price_stale', 'next_available', 'bokun_product_id', 'booking_widget' ];
 
 	public static function register(): void {
 		// A change to any item is seen by the assistant at once.
@@ -142,7 +142,7 @@ final class Knowledge {
 					: (string) get_permalink( $post );
 				$terms  = get_the_terms( $post, Taxonomies::ZONE );
 				$record = (array) self::prune( $item );
-				unset( $record['slug'] );
+				unset( $record['slug'], $record['offer']['currency'] );
 				$text = self::plain( (string) $post->post_content );
 				if ( '' !== $text && empty( $record['content'] ) && empty( $record['description'] ) ) {
 					$record['text'] = $text;

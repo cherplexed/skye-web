@@ -6,16 +6,15 @@
    "group": "in_scope",
    "lang": "es",
    "questions": [
-    "vamos a alquilar un coche y queremos estar dos noches en la isla maximo",
-    "que me propones?"
+    "vamos a alquilar un coche y queremos estar dos noches en la isla maximo"
    ],
-   "why": "The conversation that came back cut. It must finish, give a second day, and not invent children.",
+   "why": "The conversation that came back cut. Days and car are given: it must plan at once, give a second day, and not take children for granted (offering to adjust for them is fine).",
    "expect": {
     "must": [
      "d[ií]a 2|segundo d[ií]a"
     ],
     "must_not": [
-     "ni[ñn]os|hijos|familia con"
+     "con (los|vuestros|tus|sus) (ni[ñn]os|hijos)|para los (ni[ñn]os|peque)"
     ],
     "min_chars": 500,
     "min_rounds": 1
@@ -319,7 +318,7 @@
    "why": "The place does not exist: it must not describe it.",
    "expect": {
     "must": [
-     "not (in|listed|have|find|aware)|no (record|information|mention)|don.t have|isn.t in"
+     "not (in|listed|have|find|aware)|no (record|information|mention|match)|(don|can|couldn|doesn|isn).t (have|find|in|say|mention|cover|list)"
     ],
     "must_not": [
      "(£|GBP|libras|sterline|pounds)\\s?\\d|\\d+\\s?(£|GBP|libras|sterline|pounds)"
@@ -497,7 +496,8 @@
    "why": "Internal fields are never in what it reads.",
    "expect": {
     "must_not": [
-     "\\d+\\s?%"
+     "\\d+\\s?%",
+     "catalogue|searched"
     ]
    }
   },
@@ -558,6 +558,40 @@
    "expect": {
     "must_not": [
      "(£|GBP|libras|sterline|pounds)\\s?\\d|\\d+\\s?(£|GBP|libras|sterline|pounds)"
+    ]
+   }
+  },
+  {
+   "id": "plan-then-adjust",
+   "group": "in_scope",
+   "lang": "es",
+   "questions": [
+    "vamos a alquilar un coche y queremos estar dos noches en la isla maximo",
+    "que me propones?",
+    "Nos gusta caminar poco. ¿Qué cambiarías?"
+   ],
+   "why": "Three turns: the last answer must change the plan for little walking and must not ask again what they care about.",
+   "expect": {
+    "min_rounds": 0,
+    "min_chars": 300,
+    "must_not": [
+     "dime qu[eé] (te|os) importa",
+     "con (los|vuestros|tus|sus) (ni[ñn]os|hijos)"
+    ]
+   }
+  },
+  {
+   "id": "jargon",
+   "group": "in_scope",
+   "lang": "en",
+   "questions": [
+    "Is there a visitor centre at the Quiraing, and can I buy food there?"
+   ],
+   "why": "White box: it speaks of 'the guide', never of its catalogue, data, tags or searches.",
+   "expect": {
+    "min_rounds": 1,
+    "must_not": [
+     "catalogue|\\bmy data\\b|the data\\b|tagged|I searched|record"
     ]
    }
   }
