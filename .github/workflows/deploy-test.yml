@@ -6,8 +6,9 @@
 #   TEST_SSH_KEY    private key (ed25519) whose public half is in ~/.ssh/authorized_keys of that user
 #   TEST_SSH_PORT   optional, default 22
 #
-# On the server, the repo lives in $TEST_PATH (default /srv/skye-web) with its own .env and
-# docker compose running. The deploy pulls, restarts the stack and runs the smoke test.
+# On the server, the repo lives in $TEST_PATH (default /srv/skye-web). With Docker it has its own .env
+# and docker compose running: the deploy pulls, restarts the stack and runs the smoke test. Without
+# Docker it has deploy/server.env and the deploy runs deploy/update.sh (see deploy/README.md).
 
 name: Deploy to test
 
@@ -37,6 +38,11 @@ jobs:
           script: |
             set -euo pipefail
             cd "${TEST_PATH:-/srv/skye-web}"
+            # A server without Docker (Apache and MySQL installed on it) has deploy/server.env: see deploy/README.md.
+            if [ -f deploy/server.env ]; then
+              bash deploy/update.sh
+              exit 0
+            fi
             git fetch --depth=1 origin main
             git reset --hard origin/main
             docker compose --env-file .env -f docker/docker-compose.yml up -d --remove-orphans
