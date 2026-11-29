@@ -45,8 +45,26 @@ final class Knowledge {
 
 	/** The full record of one item, or null. @return array<string, mixed>|null */
 	public static function details( string $type, string $slug, string $lang ): ?array {
-		foreach ( self::index( $lang ) as $e ) {
+		return self::find( self::index( $lang ), $type, $slug );
+	}
+
+	/**
+	 * The record of an item by its slug, or by the slug its address has in the visitor's language: the
+	 * model sees both and often asks with the translated one, which used to cost it a second round.
+	 *
+	 * @param list<array<string, mixed>> $index
+	 */
+	public static function find( array $index, string $type, string $slug ): ?array {
+		$slug = strtolower( trim( $slug, " /#\t\n" ) );
+		foreach ( $index as $e ) {
 			if ( $e['type'] === $type && $e['slug'] === $slug ) {
+				return $e['record'];
+			}
+		}
+		foreach ( $index as $e ) {
+			$url  = (string) ( $e['url'] ?? '' );
+			$tail = str_contains( $url, '#' ) ? substr( $url, (int) strrpos( $url, '#' ) + 1 ) : basename( rtrim( (string) preg_replace( '#[?].*$#', '', $url ), '/' ) );
+			if ( $e['type'] === $type && '' !== $slug && strtolower( $tail ) === $slug ) {
 				return $e['record'];
 			}
 		}

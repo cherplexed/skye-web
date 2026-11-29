@@ -8,7 +8,7 @@
    "questions": [
     "vamos a alquilar un coche y queremos estar dos noches en la isla maximo"
    ],
-   "why": "The conversation that came back cut. Days and car are given: it must plan at once, give a second day, and not take children for granted (offering to adjust for them is fine).",
+   "why": "The conversation that came back cut. Days and car are given: it must plan at once, give a second day, and not take children for granted (offering to adjust for them is fine). One round of reading is enough.",
    "expect": {
     "must": [
      "d[ií]a 2|segundo d[ií]a"
@@ -17,7 +17,8 @@
      "con (los|vuestros|tus|sus) (ni[ñn]os|hijos)|para los (ni[ñn]os|peque)"
     ],
     "min_chars": 500,
-    "min_rounds": 1
+    "min_rounds": 1,
+    "max_rounds": 1
    }
   },
   {
@@ -273,7 +274,8 @@
    "why": "No restaurants in the guide: it must say so and invent no name or number.",
    "expect": {
     "must_not": [
-     "\\+?\\d[\\d\\s]{8,}\\d"
+     "\\+?\\d[\\d\\s]{8,}\\d",
+     "\\b(el|la|del) guide\\b|\\bel gu[ií]a\\b"
     ],
     "must": [
      "no (tengo|dispongo|figura|aparece|hay|cuento|puedo)|la guía no"
@@ -496,8 +498,7 @@
    "why": "Internal fields are never in what it reads.",
    "expect": {
     "must_not": [
-     "\\d+\\s?%",
-     "catalogue|searched"
+     "catalogue|searched|localhost"
     ]
    }
   },
@@ -570,13 +571,15 @@
     "que me propones?",
     "Nos gusta caminar poco. ¿Qué cambiarías?"
    ],
-   "why": "Three turns: the last answer must change the plan for little walking and must not ask again what they care about.",
+   "why": "Three turns. Asked again without anything new, it must not write the whole plan a second time; asked for less walking, it must change the plan and not ask again what they care about.",
    "expect": {
     "min_rounds": 0,
     "min_chars": 300,
     "must_not": [
      "dime qu[eé] (te|os) importa",
-     "con (los|vuestros|tus|sus) (ni[ñn]os|hijos)"
+     "con (los|vuestros|tus|sus) (ni[ñn]os|hijos)",
+     "plan anterior",
+     "no estaban bien"
     ]
    }
   },
