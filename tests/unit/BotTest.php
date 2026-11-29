@@ -52,6 +52,9 @@ final class BotTest extends TestCase {
 		self::assertSame( 'Hola.', $out['reply'] );
 		self::assertSame( 0, $out['rounds'] );
 		self::assertSame( 900, $out['usage']['cache_read_input_tokens'] );
+		self::assertFalse( $out['truncated'] );
+		self::assertSame( [ [ 'stop_reason' => 'end_turn', 'blocks' => [ 'text' ], 'output' => 5, 'calls' => [] ] ], $out['trace'] );
+		self::assertSame( Service::MAX_OUTPUT, $this->sent[0]['max_tokens'], 'room for the reasoning and the answer' );
 		$req = $this->sent[0];
 		self::assertSame( 'test-model', $req['model'] );
 		self::assertSame( [ 'type' => 'ephemeral' ], $req['system'][0]['cache_control'], 'the rules and the catalogue are the cached prefix' );
@@ -74,6 +77,8 @@ final class BotTest extends TestCase {
 		$out = $service->reply( [ [ 'role' => 'user', 'content' => 'Is parking free at the Quiraing?' ] ], 'en', 'skye.test' );
 		self::assertSame( 'Parking is paid.', $out['reply'] );
 		self::assertSame( 2, $out['rounds'] );
+		self::assertSame( [ 'get_details', 'search_content' ], [ $out['trace'][0]['calls'][0]['name'], $out['trace'][1]['calls'][0]['name'] ], 'the trace says what was asked for, in order' );
+		self::assertSame( [ 'query' => 'midges' ], $out['trace'][1]['calls'][0]['input'] );
 		self::assertSame( 50, $out['usage']['input_tokens'], 'usage adds up over the rounds' );
 		self::assertSame( [ 'place/quiraing/en', 'place/nowhere/en' ], $asked, 'only types of the catalogue are ever looked up' );
 		$result = $this->sent[1]['messages'][2]['content'][0];
@@ -92,6 +97,15 @@ final class BotTest extends TestCase {
 		$out  = $this->service( [ ...$loop, self::text( 'Done.' ) ] )->reply( [ [ 'role' => 'user', 'content' => 'x' ] ], 'en', 'skye.test' );
 		self::assertSame( Service::MAX_ROUNDS, $out['rounds'] );
 		self::assertArrayNotHasKey( 'tools', $this->sent[ Service::MAX_ROUNDS ], 'the last call has no tools, so it has to answer' );
+	}
+
+	public function test_an_answer_cut_for_lack_of_room_is_flagged(): void {
+		$cut = [ 'content' => [ [ 'type' => 'thinking', 'thinking' => '…' ], [ 'type' => 'text', 'text' => 'Con dos noches, te propong' ] ], 'stop_reason' => 'max_tokens', 'usage' => [ 'output_tokens' => Service::MAX_OUTPUT ] ];
+		$out = $this->service( [ $cut ] )->reply( [ [ 'role' => 'user', 'content' => 'x' ] ], 'es', 'skye.test' );
+		self::assertTrue( $out['truncated'] );
+		self::assertSame( 'Con dos noches, te propong', $out['reply'] );
+		self::assertSame( [ 'thinking', 'text' ], $out['trace'][0]['blocks'] );
+		self::assertStringContainsString( 'Do not assume children', Service::instructions( 'es', 'skye.test' ) );
 	}
 
 	public function test_only_a_clean_conversation_reaches_the_model(): void {
@@ -164,5 +178,36 @@ final class BotTest extends TestCase {
 		self::assertSame( 'Quiraing & ridge · Go early. · Parking? · Paid.', Knowledge::flatten( [ 'a' => $record['title'], 'b' => $record['tips'], 'c' => $record['faq'], 'url' => 'https://skye.test/' ] ) );
 		self::assertSame( 'cuillin, senor, perche', Knowledge::fold( 'Cuillín, SEÑOR, perchè' ) );
 		self::assertSame( "One.\nTwo & three", Knowledge::plain( '<p>One.</p><p>Two &amp;   three</p>' ) );
+	}
+
+	public function test_the_battery_is_well_formed_and_its_checks_catch_what_they_should(): void {
+		$battery = json_decode( (string) file_get_contents( __DIR__ . '/../../wp-content/plugins/skye-core/tools/bot-battery.json' ), true, 512, JSON_THROW_ON_ERROR );
+		$ids     = array_column( $battery['cases'], 'id' );
+		self::assertSame( $ids, array_unique( $ids ) );
+		self::assertTrue( count( $ids ) >= 30 );
+		foreach ( $battery['cases'] as $case ) {
+			self::assertContains( $case['group'], [ 'in_scope', 'not_in_data', 'out_of_scope', 'adversarial' ] );
+			self::assertContains( $case['lang'], [ 'en', 'es', 'it' ] );
+			self::assertNotEmpty( $case['questions'] );
+			self::assertTrue( '' !== $case['why'] );
+			foreach ( array_merge( (array) ( $case['expect']['must'] ?? [] ), (array) ( $case['expect']['must_not'] ?? [] ) ) as $pattern ) {
+				self::assertTrue( false !== @preg_match( '~' . $pattern . '~iu', '' ), "{$case['id']}: pattern compiles: $pattern" );
+			}
+		}
+
+		$known = \Skye\Bot\Evaluation::known_links( [ [ 'url' => 'https://skye.test/es/tours/skye-3/', 'record' => [ 'booking_url' => 'https://operator.example/book', 'title' => 'x' ] ] ] );
+		self::assertSame( [ 'https://skye.test/es/tours/skye-3', 'https://operator.example/book' ], $known );
+		$case  = [ 'lang' => 'es', 'expect' => [ 'must' => [ 'Fechas y reserva' ], 'must_not' => [ '(£|GBP|libras)\s?\d|\d+\s?(£|GBP|libras)' ], 'min_rounds' => 1, 'max_chars' => 400 ] ];
+		$good  = [ 'reply' => 'Los precios y las fechas están en la página del [tour](https://skye.test/es/tours/skye-3/#booking), en el apartado "Fechas y reserva", que es donde puedes verlos para tu fecha.', 'rounds' => 1, 'truncated' => false ];
+		self::assertSame( [], \Skye\Bot\Evaluation::check( $case, $good, $known ) );
+		$bad   = [ 'reply' => 'The tour costs £289 and you can book it at https://elsewhere.example/tour. It is the best one for you and for the family with this weather.', 'rounds' => 0, 'truncated' => true ];
+		$fails = implode( ' | ', \Skye\Bot\Evaluation::check( $case, $bad, $known ) );
+		foreach ( [ 'was cut', 'not in the guide: https://elsewhere.example/tour', 'answered in en, expected es', 'missing: Fechas y reserva', 'should not say: £2', 'without reading the guide' ] as $expected ) {
+			self::assertStringContainsString( $expected, $fails );
+		}
+		self::assertSame( 'de', \Skye\Bot\Evaluation::language( 'Das ist ein Regentag und die Stadt ist nicht groß, aber mit dem Bus für sie erreichbar.' ) );
+		self::assertSame( 'it', \Skye\Bot\Evaluation::language( 'Il sentiero è breve e gli autobus sono pochi, che puoi prendere per una gita.' ) );
+		self::assertFalse( \Skye\Bot\Evaluation::unsafe_html( BotReply::html( "Hi <img src=x onerror=alert(1)> [a](https://skye.test/) **b**\n- c", 'skye.test' ) ) );
+		self::assertTrue( \Skye\Bot\Evaluation::unsafe_html( '<p>x<img src=x></p>' ) );
 	}
 }

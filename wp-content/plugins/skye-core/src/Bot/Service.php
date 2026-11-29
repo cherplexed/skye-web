@@ -20,6 +20,11 @@ final class Service {
 	/** Longest question accepted, and how much of the conversation is sent back each time. */
 	public const MAX_CHARS = 1200;
 	public const MAX_TURNS = 12;
+	/**
+	 * Room for one answer. The model may spend part of it reasoning before it writes, and that part
+	 * counts: with too little room the visible answer is cut after a few words.
+	 */
+	public const MAX_OUTPUT = 6000;
 	/** Items read in one tool call. */
 	public const MAX_ITEMS = 6;
 
@@ -96,6 +101,7 @@ Where your facts come from
 
 How to answer
 - Write in $language, whatever language the data is in, unless the visitor writes in another language: then use theirs.
+- Know nothing about the visitor beyond what they have written in this conversation. Do not assume children, ages, fitness, budget, dates or where they are staying; if the plan depends on one of them, ask.
 - Be brief and concrete, the way someone at a tourist office desk would be. A few short paragraphs or a short list. No preamble and no closing summary.
 - Link every place, route, tour, guide or activity you mention the first time it appears, using its url from the data, as a markdown link: [Old Man of Storr](https://…). Use only urls that appear in the data.
 - Plain text with markdown links, **bold** for the few words that matter, and "- " lists. No headings, no tables, no images.
@@ -119,7 +125,7 @@ TXT;
 	/**
 	 * @param list<array{role:string, content:string}> $history The conversation so far, ending with the visitor's message.
 	 * @param array{type?:string, slug?:string, title?:string}|null $page The page the visitor is on, if it is an item.
-	 * @return array{reply:string, rounds:int, usage:array<string,int>}
+	 * @return array{reply:string, rounds:int, usage:array<string,int>, stop_reason:string, truncated:bool, trace:list<array<string,mixed>>} `trace` says, round by round, what the model returned and which data it asked for.
 	 * @throws BotException
 	 */
 	public function reply( array $history, string $lang, string $site, ?array $page = null ): array {
@@ -135,13 +141,21 @@ TXT;
 		}
 
 		$usage = [ 'input_tokens' => 0, 'output_tokens' => 0, 'cache_read_input_tokens' => 0, 'cache_creation_input_tokens' => 0 ];
+		$trace = [];
 		for ( $round = 0; $round <= self::MAX_ROUNDS; $round++ ) {
 			// On the last round the tools are withheld, so the model has to answer with what it has read.
-			$res = $this->claude->message( $system, $messages, $round < self::MAX_ROUNDS ? self::tools() : [] );
+			$res = $this->claude->message( $system, $messages, $round < self::MAX_ROUNDS ? self::tools() : [], self::MAX_OUTPUT );
 			foreach ( $usage as $k => $v ) {
 				$usage[ $k ] = $v + (int) ( $res['usage'][ $k ] ?? 0 );
 			}
-			$calls = array_values( array_filter( $res['content'], static fn( $b ) => is_array( $b ) && 'tool_use' === ( $b['type'] ?? '' ) ) );
+			$calls   = array_values( array_filter( $res['content'], static fn( $b ) => is_array( $b ) && 'tool_use' === ( $b['type'] ?? '' ) ) );
+			$stop    = (string) ( $res['stop_reason'] ?? '' );
+			$trace[] = [
+				'stop_reason' => $stop,
+				'blocks'      => array_map( static fn( $b ) => is_array( $b ) ? (string) ( $b['type'] ?? '?' ) : '?', $res['content'] ),
+				'output'      => (int) ( $res['usage']['output_tokens'] ?? 0 ),
+				'calls'       => array_map( static fn( array $c ) => [ 'name' => (string) ( $c['name'] ?? '' ), 'input' => $c['input'] ?? [] ], $calls ),
+			];
 			if ( 'tool_use' !== ( $res['stop_reason'] ?? '' ) || ! $calls ) {
 				$text = '';
 				foreach ( $res['content'] as $block ) {
@@ -153,7 +167,7 @@ TXT;
 				if ( '' === $text ) {
 					throw new BotException( 'unavailable', 'Claude returned no text' );
 				}
-				return [ 'reply' => $text, 'rounds' => $round, 'usage' => $usage ];
+				return [ 'reply' => $text, 'rounds' => $round, 'usage' => $usage, 'stop_reason' => $stop, 'truncated' => 'max_tokens' === $stop, 'trace' => $trace ];
 			}
 			$messages[] = [ 'role' => 'assistant', 'content' => $res['content'] ];
 			$results    = [];
