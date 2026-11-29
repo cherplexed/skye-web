@@ -128,6 +128,134 @@
      "answer": "Le cure di emergenza al pronto soccorso non si pagano al momento, ma altre prestazioni possono essere a pagamento a seconda del paese di provenienza. La scelta prudente è un'assicurazione di viaggio che copra le spese mediche."
     }
    ]
+  },
+  "money-cards-and-tipping": {
+   "title": "Soldi, carte e mance",
+   "url_slug": "soldi-carte-e-mance",
+   "summary": "Sterline, carta quasi ovunque, pochi bancomat fuori da Portree e mance gradite ma mai obbligatorie.",
+   "content": "<p>In Scozia si usa la sterlina (£), come nel resto del Regno Unito. Le carte di debito e di credito, anche contactless, sono accettate quasi ovunque, quindi si paga quasi tutto con la carta. VisitScotland consiglia comunque di avere un po' di contanti per piccoli negozi, bancarelle e zone rurali, e avverte che sulle isole e nei luoghi isolati i bancomat sono pochi.</p><p>A Skye, Bank of Scotland ha una filiale con bancomat in Somerled Square, a Portree. Non contare di trovarne nei villaggi più piccoli: preleva a Portree o prima di arrivare sull'isola.</p><p>Alcune banconote ti sembreranno insolite. Tre banche scozzesi emettono banconote proprie, che valgono esattamente quanto quelle della Bank of England. Fuori dal Regno Unito sono più difficili da cambiare: spendile o cambiale prima di tornare a casa.</p><p>La mancia non è un'usanza radicata. Circa il 10% al ristorante è gradito e mai obbligatorio, e in taxi di solito si arrotonda.</p>",
+   "faq": [
+    {
+     "question": "Che valuta si usa a Skye?",
+     "answer": "La sterlina (£), la stessa del resto della Scozia e del Regno Unito. Una sterlina vale 100 pence. Non contare che accettino gli euro."
+    },
+    {
+     "question": "Posso pagare con la carta ovunque?",
+     "answer": "Quasi. Le carte di debito e di credito, anche contactless, sono accettate quasi ovunque in Scozia. Tieni un po' di contanti per piccoli negozi, bancarelle e zone rurali, come consiglia VisitScotland."
+    },
+    {
+     "question": "Dove posso prelevare a Skye?",
+     "answer": "A Portree: Bank of Scotland ha una filiale con bancomat in Somerled Square. Nel resto dell'isola i bancomat sono rari, quindi non rimandare ai villaggi."
+    },
+    {
+     "question": "Le banconote scozzesi sono diverse?",
+     "answer": "Hanno un aspetto diverso perché tre banche scozzesi emettono le proprie, ma sono sterline e valgono quanto quelle della Bank of England. Fuori dal Regno Unito sono più difficili da cambiare: usale prima di partire."
+    },
+    {
+     "question": "Quanto si lascia di mancia?",
+     "answer": "La mancia è un gesto di cortesia, non un obbligo. Di norma circa il 10% al ristorante se il servizio ti è piaciuto, e in taxi si arrotonda."
+    },
+    {
+     "question": "I taxi accettano la carta?",
+     "answer": "La maggior parte sì, ma chiedi all'autista prima di partire: i POS si guastano e alcuni accettano solo contanti."
+    }
+   ]
+  },
+  "phones-internet-and-power": {
+   "title": "Telefono, internet e prese",
+   "url_slug": "telefono-internet-e-prese",
+   "summary": "Dove il telefono prende a Skye e dove no, cosa verificare con il tuo operatore prima di partire e quale spina serve.",
+   "content": "<p>A Skye la copertura mobile è buona nei villaggi e lungo le strade principali, e irregolare o assente in molte valli, sulla costa e in montagna. Per dare un'idea: EE, una delle quattro reti britanniche, ha dichiarato nel dicembre 2024 di raggiungere il 98% della popolazione di Skye, Lochaber e Badenoch, ma solo due terzi del territorio. Scarica mappe, biglietti e conferme di prenotazione prima di lasciare l'alloggio.</p><p>Nel Regno Unito ci sono quattro reti mobili: EE, O2, Vodafone e Three. Tutti gli altri marchi si appoggiano a una di queste. Ofcom, l'autorità di regolazione, offre un verificatore di copertura gratuito che mostra cosa dà ogni rete in qualsiasi codice postale.</p><p>Le regole europee sul roaming hanno smesso di valere nel Regno Unito alla fine del 2020: che un contratto italiano o spagnolo includa il Regno Unito dipende dal tuo operatore. Verifica prima di partire e imposta un limite di spesa se la tua tariffa non lo copre.</p><p>Le prese sono quelle britanniche a tre poli (tipo G), a 230 volt. Chi arriva dal resto d'Europa ha bisogno di un adattatore, non di un trasformatore.</p>",
+   "faq": [
+    {
+     "question": "Il telefono prende a Skye?",
+     "answer": "A Portree, Broadford e negli altri villaggi, e lungo le strade principali, di solito sì. In molte valli, sulla costa più isolata e in montagna il segnale è scarso o assente, con qualsiasi rete."
+    },
+    {
+     "question": "Qual è la rete mobile migliore a Skye?",
+     "answer": "Dipende da dove ti trovi. Le quattro reti sono EE, O2, Vodafone e Three, e tutti gli altri marchi ne usano una. Il verificatore di copertura di Ofcom mostra il segnale di ciascuna in un dato codice postale: è il modo affidabile per confrontarle."
+    },
+    {
+     "question": "Il roaming nel Regno Unito è incluso nella mia tariffa europea?",
+     "answer": "Non automaticamente. Le regole UE sul roaming non valgono più nel Regno Unito, quindi decide ogni operatore. Molti lo includono, altri applicano un costo giornaliero: verifica prima di partire."
+    },
+    {
+     "question": "Che spina serve?",
+     "answer": "Quella britannica di tipo G, a tre poli rettangolari, a 230 volt. Per gli apparecchi europei basta un semplice adattatore."
+    },
+    {
+     "question": "Come mi oriento senza segnale?",
+     "answer": "Scarica le mappe offline dell'isola prima di partire e porta una cartina di carta in ogni escursione lontana dalla strada. Non affidarti al telefono per orientarti in montagna."
+    },
+    {
+     "question": "Posso chiamare i soccorsi senza copertura della mia rete?",
+     "answer": "Componi il 999 o il 112: una chiamata di emergenza può usare qualsiasi rete che ti raggiunga. Dove non arriva nessuna rete, la chiamata non parte: per questo si comunica il percorso a qualcuno prima di un'escursione."
+    }
+   ]
+  },
+  "public-toilets": {
+   "title": "Bagni pubblici",
+   "url_slug": "bagni-pubblici",
+   "summary": "Dove sono i bagni pubblici a Skye, come funziona il Comfort Scheme e perché conviene fermarsi quando ne vedi uno.",
+   "content": "<p>A Skye le distanze tra un bagno e l'altro sono lunghe, e i luoghi più visitati hanno poco o nulla nelle vicinanze: conviene usarlo quando ci passi davanti. L'Highland Council elenca bagni pubblici sull'isola a Broadford, Dunvegan, Elgol, Glendale Hall, Kyleakin, Minginish Village Hall, Portree, al terminal dei traghetti di Sconser, allo Storr e a Uig, più uno a Raasay.</p><p>Alcuni sono gestiti dal comune, altri rientrano nel suo Comfort Scheme, per cui una sala comunitaria o un'attività apre i propri bagni a chiunque, cliente o no. Il sito del comune ha una mappa con tutti i punti e gli orari.</p><p>Gli orari variano e alcuni bagni sono stagionali. Il comune dichiara di voler tenere aperti i propri giorno e notte, ma gli orari possono cambiare e un bagno può chiudere per un periodo per guasti o vandalismo. Non organizzare la giornata intorno a uno che non hai verificato.</p><p>Per il resto, bar, centri visitatori e terminal dei traghetti hanno bagni per i clienti. Lontano da tutto, il codice scozzese di accesso alla natura chiede di allontanarsi bene da acqua, sentieri ed edifici e di portare via la carta.</p>",
+   "faq": [
+    {
+     "question": "Dove sono i bagni pubblici a Skye?",
+     "answer": "L'Highland Council li elenca a Broadford, Dunvegan, Elgol, Glendale Hall, Kyleakin, Minginish Village Hall, Portree, al terminal dei traghetti di Sconser, allo Storr e a Uig, più uno a Raasay. Il sito ha una mappa con gli orari."
+    },
+    {
+     "question": "Ci sono bagni all'Old Man of Storr?",
+     "answer": "Sì. Lo Storr è nell'elenco dei bagni pubblici dell'Highland Council, al parcheggio da cui parte il sentiero."
+    },
+    {
+     "question": "I bagni pubblici di Skye sono aperti tutto l'anno?",
+     "answer": "Non tutti. Alcuni sono stagionali e gli orari cambiano dall'uno all'altro. Controlla la mappa del comune prima di farci affidamento, soprattutto fuori stagione o a fine giornata."
+    },
+    {
+     "question": "Che cos'è il Comfort Scheme?",
+     "answer": "Un programma dell'Highland Council con cui sale comunitarie e attività locali lasciano usare i propri bagni a chiunque, senza obbligo di consumazione. Diversi bagni dell'elenco di Skye ne fanno parte."
+    },
+    {
+     "question": "Dove sono i bagni a Uig?",
+     "answer": "Nel 2025 il comune ha deciso di spostare i bagni pubblici di Uig nel nuovo terminal dei traghetti del porto e di chiudere il vecchio edificio."
+    },
+    {
+     "question": "Si paga?",
+     "answer": "Alcuni bagni comunali prevedono una piccola tariffa, altri sono gratuiti. Conviene avere una carta contactless e qualche moneta."
+    }
+   ]
+  },
+  "ticks": {
+   "title": "Zecche",
+   "url_slug": "zecche",
+   "summary": "Nell'erba e tra le felci di Skye ci sono le zecche. Come evitarle, come toglierle e quando andare dal medico.",
+   "content": "<p>Le zecche sono animali minuscoli, simili a ragni, che vivono nell'erba, tra le felci e nell'erica e si attaccano agli animali e alle persone che le sfiorano. Fanno parte del camminare ovunque nelle Highlands e nelle isole. La maggior parte dei morsi non provoca danni, ma alcune zecche portano il batterio della malattia di Lyme, la più comune tra quelle che trasmettono in Scozia. Gli enti sanitari considerano il rischio basso e ritengono che l'importante sia sapere cosa fare.</p><p>Per evitare i morsi, resta sui sentieri liberi, non entrare nella vegetazione fitta, copri la pelle (aiutano i pantaloni lunghi infilati nei calzini) e usa un repellente per insetti. Al rientro controlla te stesso, i bambini e i cani, anche dietro le ginocchia, in vita, sotto le ascelle e all'attaccatura dei capelli.</p><p>Se ne trovi una, toglila subito: prima viene via, minore è la probabilità di ammalarsi. Usa una pinzetta a punte sottili o un estrattore per zecche, afferrala il più vicino possibile alla pelle e tira verso l'alto lentamente e con decisione, senza schiacciarne il corpo. Poi pulisci il morso.</p><p>La malattia di Lyme si cura con antibiotici e risponde meglio se individuata presto. Nelle settimane dopo un morso, osserva se compare una macchia rossa circolare che si allarga, spesso a forma di bersaglio, oppure sintomi simili all'influenza. In tal caso vai dal medico e digli che sei stato morso da una zecca.</p>",
+   "faq": [
+    {
+     "question": "Ci sono zecche a Skye?",
+     "answer": "Sì, come nel resto delle Highlands e delle isole. Vivono nell'erba, tra le felci e nell'erica: puoi prenderne una in quasi ogni escursione fuori da un percorso asfaltato."
+    },
+    {
+     "question": "Come evito i morsi di zecca?",
+     "answer": "Resta sui sentieri liberi, evita la vegetazione fitta, copri la pelle e usa un repellente. Controlla la pelle al rientro: una zecca trovata presto fa molti meno danni."
+    },
+    {
+     "question": "Come si toglie una zecca?",
+     "answer": "Con una pinzetta a punte sottili o un estrattore per zecche: afferrala il più vicino possibile alla pelle e tira verso l'alto lentamente e con decisione, senza schiacciarla. Poi pulisci il morso."
+    },
+    {
+     "question": "Il morso di una zecca è pericoloso?",
+     "answer": "Di solito no. La maggior parte dei morsi non dà problemi. Una piccola parte delle zecche porta il batterio della malattia di Lyme: per questo si tolgono in fretta e si tiene d'occhio il morso."
+    },
+    {
+     "question": "Quali sono i segni della malattia di Lyme?",
+     "answer": "Una macchia rossa circolare intorno al morso che si allarga, spesso a forma di bersaglio, oppure sintomi simili all'influenza. Vai dal medico se li noti e parla della zecca: si cura con antibiotici, meglio se presto."
+    },
+    {
+     "question": "Dove compro un estrattore per zecche?",
+     "answer": "Lo vendono farmacie e negozi di articoli per la montagna. Meglio comprarlo prima di una vacanza a piedi che dopo il primo morso."
+    }
+   ]
   }
  }
 }

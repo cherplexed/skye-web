@@ -128,6 +128,134 @@
      "answer": "La atención de emergencia en urgencias no se cobra en el momento, pero otros cuidados pueden cobrarse según tu país de origen. Lo prudente es viajar con un seguro que cubra los gastos médicos."
     }
    ]
+  },
+  "money-cards-and-tipping": {
+   "title": "Dinero, tarjetas y propinas",
+   "url_slug": "dinero-tarjetas-y-propinas",
+   "summary": "Libras, tarjeta en casi todas partes, pocos cajeros fuera de Portree y propinas que se agradecen pero nunca son obligatorias.",
+   "content": "<p>En Escocia se usa la libra esterlina (£), como en el resto del Reino Unido. Las tarjetas de débito y crédito, también sin contacto, se aceptan de forma generalizada, así que casi todo se puede pagar con tarjeta. Aun así, VisitScotland aconseja llevar algo de efectivo para tiendas pequeñas, puestos y zonas rurales, y avisa de que en las islas y lugares apartados hay menos cajeros.</p><p>En Skye, Bank of Scotland tiene una oficina con cajero en Somerled Square, en Portree. No cuentes con encontrar uno en los pueblos pequeños: saca lo que necesites en Portree o antes de cruzar a la isla.</p><p>Algunos billetes te resultarán raros. Tres bancos escoceses emiten sus propios billetes, que valen exactamente lo mismo que los del Banco de Inglaterra. Fuera del Reino Unido son más difíciles de cambiar, así que gástalos o cámbialos antes de volver a casa.</p><p>La propina no es una costumbre arraigada. Alrededor de un 10 % en un restaurante se agradece y nunca es obligatoria, y en los taxis lo habitual es redondear.</p>",
+   "faq": [
+    {
+     "question": "¿Qué moneda se usa en Skye?",
+     "answer": "La libra esterlina (£), la misma que en el resto de Escocia y del Reino Unido. Una libra son 100 peniques. No cuentes con que acepten euros."
+    },
+    {
+     "question": "¿Puedo pagar con tarjeta en todas partes?",
+     "answer": "Casi. Las tarjetas de débito y crédito, también sin contacto, se aceptan de forma generalizada en Escocia. Lleva algo de efectivo para tiendas pequeñas, puestos y zonas rurales, como aconseja VisitScotland."
+    },
+    {
+     "question": "¿Dónde puedo sacar dinero en Skye?",
+     "answer": "En Portree: Bank of Scotland tiene una oficina con cajero en Somerled Square. En el resto de la isla los cajeros escasean, así que no lo dejes para los pueblos."
+    },
+    {
+     "question": "¿Los billetes escoceses son distintos?",
+     "answer": "Tienen otro diseño porque tres bancos escoceses emiten los suyos, pero son libras y valen lo mismo que los del Banco de Inglaterra. Fuera del Reino Unido cuesta más cambiarlos: gástalos antes de irte."
+    },
+    {
+     "question": "¿Cuánta propina se deja?",
+     "answer": "La propina es un gesto de cortesía, no una obligación. Lo normal es alrededor de un 10 % en un restaurante si el servicio te ha gustado, y redondear el importe en un taxi."
+    },
+    {
+     "question": "¿Los taxis aceptan tarjeta?",
+     "answer": "La mayoría sí, pero pregunta al conductor antes de subir: los datáfonos fallan y algunos solo aceptan efectivo."
+    }
+   ]
+  },
+  "phones-internet-and-power": {
+   "title": "Móvil, internet y enchufes",
+   "url_slug": "movil-internet-y-enchufes",
+   "summary": "Dónde tendrás cobertura en Skye y dónde no, qué comprobar con tu operador antes de viajar y qué enchufe necesitas.",
+   "content": "<p>La cobertura móvil en Skye es buena en los pueblos y a lo largo de las carreteras principales, e irregular o inexistente en muchos valles, en la costa y en la montaña. Para hacerse una idea: EE, una de las cuatro redes británicas, declaró en diciembre de 2024 que llegaba al 98 % de la población de Skye, Lochaber y Badenoch, pero solo a dos tercios del territorio. Descarga mapas, billetes y confirmaciones de reserva antes de salir del alojamiento.</p><p>En el Reino Unido hay cuatro redes móviles: EE, O2, Vodafone y Three. Todas las demás marcas funcionan sobre una de ellas. Ofcom, el regulador, tiene un comprobador de cobertura gratuito que muestra lo que ofrece cada red en cualquier código postal.</p><p>Las normas de itinerancia de la Unión Europea dejaron de aplicarse en el Reino Unido a finales de 2020, así que el que un contrato español o italiano incluya el Reino Unido depende de tu operador. Compruébalo antes de viajar y fija un límite de gasto si tu tarifa no lo cubre.</p><p>Los enchufes son los británicos de tres clavijas (tipo G), a 230 voltios. Quien viaja desde el resto de Europa necesita un adaptador, no un transformador.</p>",
+   "faq": [
+    {
+     "question": "¿Tendré cobertura en Skye?",
+     "answer": "En Portree, Broadford y los demás pueblos, y en las carreteras principales, normalmente sí. En muchos valles, en la costa apartada y en la montaña hay poca señal o ninguna, sea cual sea tu red."
+    },
+    {
+     "question": "¿Qué red móvil funciona mejor en Skye?",
+     "answer": "Depende de dónde estés. Las cuatro redes son EE, O2, Vodafone y Three, y todas las demás marcas usan una de ellas. El comprobador de cobertura de Ofcom muestra la señal de cada una en un código postal concreto: es la forma fiable de comparar."
+    },
+    {
+     "question": "¿Mi tarifa europea incluye la itinerancia en el Reino Unido?",
+     "answer": "No automáticamente. Las normas de itinerancia de la UE ya no se aplican en el Reino Unido, así que lo decide cada operador. Muchos lo incluyen y otros cobran una tarifa diaria: consúltalo antes de viajar."
+    },
+    {
+     "question": "¿Qué enchufe necesito?",
+     "answer": "El británico de tipo G, con tres clavijas rectangulares, a 230 voltios. Para aparatos europeos basta un adaptador sencillo."
+    },
+    {
+     "question": "¿Cómo me oriento sin cobertura?",
+     "answer": "Descarga mapas sin conexión de la isla antes de salir y lleva un mapa en papel en cualquier caminata que se aleje de la carretera. No dependas del móvil para orientarte en la montaña."
+    },
+    {
+     "question": "¿Puedo llamar a emergencias sin cobertura de mi red?",
+     "answer": "Marca el 999 o el 112: una llamada de emergencia puede usar cualquier red que llegue hasta ti. Donde no llega ninguna, no hay llamada: por eso se avisa a alguien de la ruta antes de una caminata."
+    }
+   ]
+  },
+  "public-toilets": {
+   "title": "Aseos públicos",
+   "url_slug": "aseos-publicos",
+   "summary": "Dónde están los aseos públicos de Skye, cómo funciona el Comfort Scheme y por qué conviene parar cuando ves uno.",
+   "content": "<p>En Skye hay mucha distancia entre un aseo y el siguiente, y los lugares más visitados tienen poco o nada cerca, así que conviene usarlo cuando pasas por uno. El Highland Council enumera aseos públicos en la isla en Broadford, Dunvegan, Elgol, Glendale Hall, Kyleakin, Minginish Village Hall, Portree, la terminal del ferry de Sconser, el Storr y Uig, y uno más en Raasay.</p><p>Unos los gestiona el ayuntamiento y otros pertenecen a su Comfort Scheme, por el que un centro social o un negocio abre sus aseos a cualquiera, sea cliente o no. La web del ayuntamiento tiene un mapa con todos los puntos y sus horarios.</p><p>Los horarios varían y algunos aseos son de temporada. El ayuntamiento dice que intenta mantener los suyos abiertos día y noche, pero que el horario puede cambiar y un aseo puede cerrar un tiempo por averías o vandalismo. No organices el día en torno a uno que no hayas comprobado.</p><p>Fuera de estos, las cafeterías, los centros de visitantes y las terminales de ferry tienen aseos para sus clientes. Lejos de todo, el código escocés de acceso al campo pide alejarse bien del agua, de los senderos y de los edificios, y llevarse el papel.</p>",
+   "faq": [
+    {
+     "question": "¿Dónde hay aseos públicos en Skye?",
+     "answer": "El Highland Council los enumera en Broadford, Dunvegan, Elgol, Glendale Hall, Kyleakin, Minginish Village Hall, Portree, la terminal del ferry de Sconser, el Storr y Uig, además de uno en Raasay. Su web tiene un mapa con los horarios."
+    },
+    {
+     "question": "¿Hay aseos en el Old Man of Storr?",
+     "answer": "Sí. El Storr figura en la lista de aseos públicos del Highland Council, en el aparcamiento donde empieza la caminata."
+    },
+    {
+     "question": "¿Los aseos públicos de Skye abren todo el año?",
+     "answer": "No todos. Algunos son de temporada y el horario cambia de uno a otro. Consulta el mapa del ayuntamiento antes de contar con uno, sobre todo fuera de temporada o a última hora."
+    },
+    {
+     "question": "¿Qué es el Comfort Scheme?",
+     "answer": "Un programa del Highland Council por el que centros sociales y negocios locales dejan usar sus aseos a cualquiera, sin necesidad de consumir. Varios de los aseos de la lista de Skye forman parte de él."
+    },
+    {
+     "question": "¿Dónde están los aseos de Uig?",
+     "answer": "El ayuntamiento decidió en 2025 trasladar los aseos públicos de Uig a la nueva terminal del ferry del puerto y cerrar el edificio antiguo."
+    },
+    {
+     "question": "¿Hay que pagar?",
+     "answer": "Algunos aseos municipales cobran una pequeña tarifa y otros son gratuitos. Conviene llevar una tarjeta sin contacto y algunas monedas."
+    }
+   ]
+  },
+  "ticks": {
+   "title": "Garrapatas",
+   "url_slug": "garrapatas",
+   "summary": "En la hierba y los helechos de Skye hay garrapatas. Cómo evitarlas, cómo quitarlas y cuándo ir al médico.",
+   "content": "<p>Las garrapatas son animales diminutos, parecidos a una araña, que viven en la hierba, los helechos y el brezo y se enganchan a los animales y personas que pasan rozando. Forman parte de caminar por cualquier lugar de las Highlands y las islas. La mayoría de las picaduras no causa ningún daño, pero algunas garrapatas llevan la bacteria de la enfermedad de Lyme, la más frecuente de las que transmiten en Escocia. Los organismos de salud consideran que el riesgo es bajo y que lo importante es saber qué hacer.</p><p>Para evitar picaduras, sigue los senderos despejados, no te metas entre vegetación densa, cúbrete la piel (ayuda llevar pantalón largo metido en los calcetines) y usa repelente de insectos. Al volver, revísate y revisa a los niños y a los perros, también detrás de las rodillas, la cintura, las axilas y el nacimiento del pelo.</p><p>Si encuentras una, quítala enseguida: cuanto antes salga, menor es la probabilidad de enfermar. Usa unas pinzas de punta fina o un extractor de garrapatas, sujétala lo más cerca posible de la piel y tira hacia arriba despacio y con firmeza, sin apretarle el cuerpo. Después limpia la picadura.</p><p>La enfermedad de Lyme se trata con antibióticos y responde mejor cuanto antes se detecta. En las semanas siguientes a una picadura, vigila si aparece una mancha roja circular que se extiende, a menudo en forma de diana, o síntomas parecidos a los de una gripe. Si ocurre, ve al médico y dile que te picó una garrapata.</p>",
+   "faq": [
+    {
+     "question": "¿Hay garrapatas en Skye?",
+     "answer": "Sí, como en el resto de las Highlands y las islas. Viven en la hierba, los helechos y el brezo, así que puedes coger una en casi cualquier caminata fuera de un camino asfaltado."
+    },
+    {
+     "question": "¿Cómo evito las picaduras de garrapata?",
+     "answer": "Sigue los senderos despejados, evita la vegetación densa, cúbrete la piel y usa repelente. Revísate la piel al volver: una garrapata encontrada pronto hace mucho menos daño."
+    },
+    {
+     "question": "¿Cómo se quita una garrapata?",
+     "answer": "Con unas pinzas de punta fina o un extractor de garrapatas: sujétala lo más cerca posible de la piel y tira hacia arriba despacio y con firmeza, sin apretarla. Después limpia la picadura."
+    },
+    {
+     "question": "¿Es peligrosa la picadura de una garrapata?",
+     "answer": "Normalmente no. La mayoría de las picaduras no da problemas. Una pequeña parte de las garrapatas lleva la bacteria de la enfermedad de Lyme: por eso se quitan rápido y se vigila la picadura."
+    },
+    {
+     "question": "¿Cuáles son los síntomas de la enfermedad de Lyme?",
+     "answer": "Una mancha roja circular alrededor de la picadura que crece, a menudo con forma de diana, o síntomas parecidos a los de una gripe. Ve al médico si los notas y menciona la garrapata: se trata con antibióticos, mejor pronto."
+    },
+    {
+     "question": "¿Dónde compro un extractor de garrapatas?",
+     "answer": "Los venden farmacias y tiendas de montaña. Mejor comprarlo antes de un viaje de senderismo que después de la primera picadura."
+    }
+   ]
   }
  }
 }
