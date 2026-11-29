@@ -1,7 +1,7 @@
 /*
 Theme Name: Skye Child
 Template: bricks
-Version: 0.16.0
+Version: 0.17.0
 Description: Child theme of Bricks Builder for skye-web. Holds only base tokens and helpers; all layout is Bricks templates fed by skye-core fields.
 Text Domain: skye-child
 */
@@ -485,3 +485,25 @@ button.skye-co__day.is-on.is-few::after { background: #FFD08A; }
   .skye-co__day span { font-size: 11px; }
   .skye-co__step, .skye-co__summary { padding: 16px; }
 }
+
+/* ---- Booking on a phone: a bar that is always at hand, and the checkout alone on the screen once open ---- */
+.skye-sheet__head, .skye-sheet__open, .skye-bookbar, .skye-booking__help { display: none; }
+@media (max-width: 767px) {
+  .skye-booking--sheet .skye-sheet__open { display: flex; width: 100%; }
+  .skye-booking--sheet:not(.is-open) .skye-co { display: none; }
+  .skye-booking--sheet.is-open { background: var(--skye-bg); box-sizing: border-box; height: 100vh; height: 100dvh; inset: 0; margin: 0; max-width: none; overflow-y: auto; overscroll-behavior: contain; padding: 0 16px calc(32px + env(safe-area-inset-bottom)); position: fixed; width: 100%; z-index: 100000; }
+  .skye-booking--sheet.is-open > .skye-block__title, .skye-booking--sheet.is-open .skye-sheet__open { display: none; }
+  .skye-booking--sheet.is-open .skye-sheet__head { align-items: center; background: var(--skye-bg); border-bottom: 1px solid var(--skye-line); display: flex; gap: 12px; justify-content: space-between; margin: 0 -16px 16px; padding: 6px 6px 6px 16px; position: sticky; top: 0; z-index: 2; }
+  .skye-sheet__head strong { font-size: 15px; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .skye-sheet__close { background: none; border: 0; color: var(--skye-ink); cursor: pointer; flex: none; font-size: 30px; height: 44px; line-height: 1; width: 44px; }
+  .skye-booking--sheet.is-open .skye-booking__help { display: block; margin-top: 24px; }
+  .skye-booking__help h3 { font-size: 17px; margin: 0 0 8px; }
+  .skye-booking__help ul { margin: 4px 0 12px; padding-left: 20px; }
+  html.skye-sheet-open, html.skye-sheet-open body { overflow: hidden; }
+  .skye-bookbar { align-items: center; background: #fff; border-top: 1px solid var(--skye-line); bottom: 0; box-shadow: 0 -4px 16px rgba(21, 34, 31, .08); box-sizing: border-box; display: flex; gap: 12px; justify-content: space-between; left: 0; min-height: 68px; padding: 10px 16px calc(10px + env(safe-area-inset-bottom)); position: fixed; right: 0; transition: transform .2s ease, visibility .2s; z-index: 900; }
+  .skye-bookbar.is-away, html.skye-sheet-open .skye-bookbar { transform: translateY(110%); visibility: hidden; }
+  .skye-bookbar__price { font-size: 14px; font-weight: 600; line-height: 1.3; min-width: 0; }
+  .skye-bookbar .skye-btn { flex: none; margin-left: auto; }
+  html.skye-has-bookbar body { padding-bottom: calc(68px + env(safe-area-inset-bottom)); }
+}
+@media (prefers-reduced-motion: reduce) { .skye-bookbar { transition: none; } }

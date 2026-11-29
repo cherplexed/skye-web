@@ -195,6 +195,11 @@ final class TourBlocks {
 			'err_expired' => Html::t( 'The time to pay ran out and the places were released. Please start again.' ),
 			'err_card' => Html::t( 'The card payment failed.' ),
 			'err_pay' => Html::t( 'The payment failed. Nothing has been charged.' ),
+			'see_dates' => Html::t( 'See dates and prices' ),
+			'from_pp' => Html::t( 'From %s per person' ),
+			'close' => Html::t( 'Close the booking' ),
+			'help_title' => Html::t( 'Questions before you book' ),
+			'included_title' => Html::t( 'What is included' ),
 		];
 	}
 
@@ -218,7 +223,15 @@ final class TourBlocks {
 	 * @param array{api:string, tour:int, lang:string, locale:string, mode:string, embed:string, public:string, max:int} $c
 	 */
 	public static function checkout( array $t, array $c ): string {
-		$config   = $c + [ 'title' => (string) ( $t['title'] ?? '' ), 'strings' => self::checkout_strings(), 'categories' => self::checkout_categories() ];
+		// What a customer checks before paying travels with the checkout: on a phone the booking covers the page.
+		$info = [];
+		foreach ( [ 'includes' => Html::t( 'Included' ), 'excludes' => Html::t( 'Not included' ) ] as $field => $title ) {
+			$items = self::lines( (string) ( $t[ $field ] ?? '' ) );
+			if ( $items ) {
+				$info[] = [ 'title' => $title, 'items' => $items ];
+			}
+		}
+		$config = $c + [ 'title' => (string) ( $t['title'] ?? '' ), 'strings' => self::checkout_strings(), 'categories' => self::checkout_categories(), 'info' => $info, 'faq' => self::faq_items( $t ) ];
 		$fallback = Html::e( Html::t( 'Booking needs JavaScript.' ) );
 		if ( ! empty( $t['offer']['booking_url'] ) ) {
 			$fallback .= sprintf( ' <a href="%s" rel="noopener">%s</a>', Html::e( $t['offer']['booking_url'] ), Html::e( Html::t( 'Book on the operator\'s website' ) ) );
