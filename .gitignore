@@ -1,5 +1,8 @@
 # Entorno
 .env
+deploy/server.env
+deploy/out/
+deploy/wp-cli.phar
 docker/data/
 # Zips de Bricks y WPML descargados de vuestras cuentas (con licencia: no se versionan)
 docker/licensed/*
