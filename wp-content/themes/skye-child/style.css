@@ -1,7 +1,7 @@
 /*
 Theme Name: Skye Child
 Template: bricks
-Version: 0.18.0
+Version: 0.19.0
 Description: Child theme of Bricks Builder for skye-web. Holds only base tokens and helpers; all layout is Bricks templates fed by skye-core fields.
 Text Domain: skye-child
 */
@@ -516,3 +516,40 @@ button.skye-co__day.is-on.is-few::after { background: #FFD08A; }
 .skye-xp .skye-spot__notes p { margin: 0 0 8px; }
 .skye-xp .skye-spot__notes p:last-child { margin-bottom: 0; }
 
+/* ---- Trip assistant: a button on every page and the conversation it opens ---- */
+.skye-bot[hidden] { display: none; }
+.skye-bot__launcher { align-items: center; background: var(--skye-ink); border: 0; border-radius: 999px; bottom: 20px; box-shadow: 0 6px 20px rgba(21, 34, 31, .22); color: #fff; cursor: pointer; display: inline-flex; font: inherit; font-size: 15px; font-weight: 600; gap: 10px; min-height: 52px; padding: 0 20px 0 8px; position: fixed; right: 20px; z-index: 950; }
+.skye-bot__launcher:hover { background: var(--skye-accent-dark); }
+.skye-bot__icon { align-items: center; background: #fff; border-radius: 50%; color: var(--skye-ink); display: inline-flex; font-weight: 700; height: 36px; justify-content: center; width: 36px; }
+.skye-bot.is-open .skye-bot__launcher { display: none; }
+.skye-bot__panel { background: var(--skye-bg); border: 1px solid var(--skye-line); border-radius: 16px; bottom: 20px; box-shadow: 0 12px 40px rgba(21, 34, 31, .25); display: flex; flex-direction: column; height: min(640px, calc(100vh - 40px)); overflow: hidden; position: fixed; right: 20px; width: min(420px, calc(100vw - 40px)); z-index: 100001; }
+.skye-bot__panel[hidden] { display: none; }
+.skye-bot__head { align-items: center; background: #fff; border-bottom: 1px solid var(--skye-line); display: flex; gap: 8px; padding: 8px 8px 8px 16px; }
+.skye-bot__head strong { flex: 1; font-size: 15px; }
+.skye-bot__restart { background: none; border: 0; color: var(--skye-accent); cursor: pointer; font: inherit; font-size: 13px; font-weight: 600; min-height: 44px; padding: 0 8px; text-decoration: underline; }
+.skye-bot__close { background: none; border: 0; color: var(--skye-ink); cursor: pointer; font-size: 28px; height: 44px; line-height: 1; width: 44px; }
+.skye-bot__list { display: flex; flex: 1; flex-direction: column; gap: 10px; overflow-y: auto; overscroll-behavior: contain; padding: 16px; }
+.skye-bot__msg { border-radius: 14px; font-size: 15px; line-height: 1.5; max-width: 88%; overflow-wrap: anywhere; padding: 10px 14px; }
+.skye-bot__msg--assistant { align-self: flex-start; background: #fff; border: 1px solid var(--skye-line); }
+.skye-bot__msg--user { align-self: flex-end; background: var(--skye-accent); color: #fff; white-space: pre-wrap; }
+.skye-bot__msg--wait { color: var(--skye-muted); font-style: italic; }
+.skye-bot__msg--error { align-self: stretch; background: #FDECEA; color: #8C1D18; max-width: none; }
+.skye-bot__msg p { margin: 0 0 8px; }
+.skye-bot__msg p:last-child, .skye-bot__msg ul:last-child { margin-bottom: 0; }
+.skye-bot__msg ul { margin: 0 0 8px; padding-left: 20px; }
+.skye-bot__msg li { margin-bottom: 4px; }
+.skye-bot__msg a { color: var(--skye-accent); font-weight: 600; }
+.skye-bot__chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.skye-bot__chip { background: #fff; border: 1px solid var(--skye-accent); border-radius: 999px; color: var(--skye-accent); cursor: pointer; font: inherit; font-size: 14px; font-weight: 600; min-height: 40px; padding: 0 14px; }
+.skye-bot__form { align-items: flex-end; background: #fff; border-top: 1px solid var(--skye-line); display: flex; gap: 8px; padding: 10px; }
+.skye-bot__input { border: 1.5px solid var(--skye-line); border-radius: 10px; box-sizing: border-box; color: var(--skye-ink); flex: 1; font: inherit; font-size: 16px; min-height: 48px; padding: 10px 12px; resize: none; }
+.skye-bot__send { flex: none; }
+.skye-bot__send:disabled { cursor: progress; opacity: .6; }
+.skye-bot__notice { background: #fff; color: var(--skye-muted); font-size: 12px; line-height: 1.4; margin: 0; padding: 0 12px 10px; }
+@media (max-width: 767px) {
+  .skye-bot__launcher { bottom: 16px; right: 16px; }
+  html.skye-has-bookbar .skye-bot__launcher { bottom: calc(84px + env(safe-area-inset-bottom)); }
+  html.skye-sheet-open .skye-bot__launcher { display: none; }
+  .skye-bot__panel { border: 0; border-radius: 0; bottom: 0; height: 100vh; height: 100dvh; right: 0; width: 100%; }
+  html.skye-bot-open, html.skye-bot-open body { overflow: hidden; }
+}

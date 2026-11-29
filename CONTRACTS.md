@@ -91,6 +91,17 @@ Información que no pertenece a ningún lugar concreto y que el bot necesita par
 
 `title` (sí), `summary` (sí, ≤160), contenido (sí), `sort_order` (orden en el listado), `faq` repetidor (sí) → `question`, `answer`, `sources` repetidor → `title`, `url`. Verificación. API: `GET /guides`, `GET /guides/{id|uuid|slug}`. JSON-LD `FAQPage` en cada guía. Datos piloto en `seed/guides.json` (`wp skye seed guides`).
 
+## 7c. Asistente de viaje (bot)
+
+De momento vive en `skye-core` (`Skye\Bot`); se separará a `skye-bot` sin cambiar este contrato. Responde dudas y propone planes día a día **solo con el contenido publicado de esta web**, en el idioma de la conversación. No reserva, no consulta disponibilidad y no navega por internet.
+
+- **Modelo:** Claude (API de Anthropic), clave `ANTHROPIC_API_KEY` en `.env`; sin clave el asistente no se muestra. `BOT_MODEL` (por defecto `claude-haiku-5-5`) y `BOT_DAILY_LIMIT` (por defecto 400 mensajes al día en toda la web) son opcionales.
+- **Qué lee:** un catálogo con una línea por ficha publicada (lugares, tours, rutas, guías, actividades y áreas de autocaravana), siempre delante, y dos herramientas de solo lectura: `get_details` (ficha completa, hasta 6 por llamada) y `search_content` (busca palabras en todos los textos). Las fichas salen de los mismos serializadores que la API, sin campos internos (`commission_pct`), sin borradores. Como mucho 4 rondas de herramientas por respuesta.
+- **Reglas** (`Skye\Bot\Service::instructions`): no añade datos que no estén en las fichas; precios y fechas de tours se consultan en la página del tour; avisa de confirmar con el operador lo que cambia; repite los avisos de seguridad; menciona el tour guiado solo cuando encaja.
+- **API:** `POST /skye/v1/bot/message` con `{ lang, page: {type, slug} | null, messages: [{role: user|assistant, content}] }`; la conversación la guarda el navegador (sesión) y se envían como mucho los últimos 12 turnos, 1.200 caracteres por mensaje. Respuesta `{ data: { reply, html } }`; `html` ya viene escapado y solo admite párrafos, listas, negrita y enlaces http(s). Errores `{ error: { reason } }`: `unavailable`, `busy` (límite diario), `too_many` (15 mensajes por dirección cada 10 minutos), `invalid`.
+- **Privacidad:** el servidor no guarda lo que escribe el visitante; el texto viaja a Anthropic para generar la respuesta. El panel lo avisa y pide no escribir datos personales. Los eventos de analítica (`skye_bot_open`, `skye_bot_message`) no llevan texto.
+- **Comprobación:** `wp skye bot doctor` y `wp skye bot ask "…" [--lang=es]`.
+
 ## 8. Taxonomías
 
 `skye_zone`, `skye_category`, `skye_profile`, `skye_suitability`. Traducibles, con slug fijo por idioma.
