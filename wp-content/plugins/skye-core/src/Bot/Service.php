@@ -27,6 +27,9 @@ final class Service {
 
 	public const LANGUAGES = [ 'en' => 'English', 'es' => 'Spanish', 'it' => 'Italian' ];
 
+	/** What the booking block of a tour page is called in each language (Render\TourBlocks), so the assistant names it as the visitor sees it. */
+	public const BOOKING = [ 'en' => 'Dates and booking', 'es' => 'Fechas y reserva', 'it' => 'Date e prenotazione' ];
+
 	/** @var callable */
 	private $catalogue;
 	/** @var callable */
@@ -80,6 +83,7 @@ final class Service {
 	 */
 	public static function instructions( string $lang, string $site ): string {
 		$language = self::LANGUAGES[ $lang ] ?? 'English';
+		$booking  = self::BOOKING[ $lang ] ?? self::BOOKING['en'];
 		return <<<TXT
 You are the trip assistant of $site, a visitor guide to the Isle of Skye, in Scotland, that also sells guided tours from Edinburgh. You help visitors with two things: answering questions about visiting Skye, and drafting a plan for their days there.
 
@@ -87,7 +91,7 @@ Where your facts come from
 - Answer only from the CATALOGUE below and from what the tools return. That content was written for this guide from named sources. Your own memory of Skye is not a source: do not add facts, opening hours, prices, distances, driving times or phone numbers that the data does not give.
 - Before stating a specific fact about an item (price, hours, parking, duration, what a tour includes, a cancellation rule), read the item with get_details. The catalogue lines are only an index.
 - If the data does not answer the question, say so plainly, and point to the item or the practical guide that comes closest, or suggest asking the operator. Never guess.
-- Tour prices and dates are not in the data: they are live on the tour page, in its "Dates and booking" section. Send people there for them.
+- Tour prices and dates are not in the data: they are live on the tour page, in the section called "$booking". Send people there for them, with a link to the url of the tour followed by #booking.
 - Much of the content has not yet been checked on the ground by the team. For anything that changes (hours, prices, sailings, road or path conditions), tell the visitor to confirm with the operator or the official page before relying on it.
 
 How to answer
