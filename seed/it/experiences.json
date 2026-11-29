@@ -9,8 +9,8 @@
   },
   "misty-isle-boat-trips": {
    "title": "Barca per il Loch Coruisk con Misty Isle",
-   "summary": "Una barca di famiglia da Elgol ai Cuillin, con tempo a terra per salire al belvedere sul Loch Coruisk. Tra le lingue indicate c'è lo spagnolo.",
-   "content": "<p>L'uscita standard è di mezza giornata ed è la più richiesta: una navigazione tranquilla accanto alle foche fino all'approdo e tempo a terra. Le foche si vedono in ogni uscita e a volte focene, aquile, delfini o balenottere minori. Tutte le barche hanno il bagno a bordo e si servono bevande calde.</p><p>Nella stagione della nidificazione, da fine aprile a fine luglio, ci sono anche uscite verso Rum e Canna per vedere le pulcinelle di mare. I charter privati sono disponibili tutto l'anno.</p>",
+   "summary": "Una barca di famiglia da Elgol ai Cuillin, con tempo a terra per salire al belvedere sul Loch Coruisk.",
+   "content": "<p>L'uscita standard è di mezza giornata ed è la più richiesta: una navigazione tranquilla accanto alle foche fino all'approdo e tempo a terra. C'è un'uscita più breve, di circa un'ora e mezza, che prevede comunque una breve sosta a terra. Le foche si vedono in ogni uscita e a volte focene, aquile, delfini o balenottere minori. Tutte le barche hanno il bagno a bordo e si servono bevande calde.</p><p>Nella stagione della nidificazione, da fine aprile a fine luglio, ci sono anche uscite verso Rum e Canna per vedere le pulcinelle di mare. I charter privati sono disponibili tutto l'anno.</p><p>La scheda dell'uscita standard su VisitScotland indica lo spagnolo tra le lingue, ma la scheda generale dell'operatore riporta solo inglese e gaelico. Se ti serve lo spagnolo, chiedi al momento della prenotazione.</p>",
    "season": "Da marzo a novembre, tutti i giorni tranne la domenica"
   },
   "aquaxplore-small-isles": {
@@ -51,7 +51,7 @@
   "talisker-distillery-tour": {
    "title": "Visita e degustazione alla distilleria Talisker",
    "summary": "La visita guidata alla più antica distilleria in attività di Skye, sulle rive del Loch Harport a Carbost, che si conclude con una degustazione.",
-   "content": "<p>Talisker produce whisky qui dal 1830. La Distillery Tour and Tasting è la visita introduttiva; ci sono degustazioni più lunghe per chi conosce già il whisky. Si raccomanda vivamente di prenotare, soprattutto in estate. I bambini sotto gli 8 anni non possono partecipare alle visite e i gruppi sono di massimo 16 persone.</p><p>La distilleria è a circa 45 minuti d'auto da Portree. Ferma la produzione per manutenzione dall'11 ottobre al 1º novembre 2026, periodo in cui la visita non si svolge, anche se il negozio resta aperto sette giorni su sette.</p>",
+   "content": "<p>Talisker produce whisky qui dal 1830. La Distillery Tour and Tasting è la visita introduttiva e dura un'ora; ci sono degustazioni più lunghe per chi conosce già il whisky. Si raccomanda vivamente di prenotare, soprattutto in estate. I bambini sotto gli 8 anni non possono partecipare alle visite e i gruppi sono di massimo 16 persone.</p><p>La distilleria è a circa 45 minuti d'auto da Portree. Ferma la produzione per manutenzione dall'11 ottobre al 1º novembre 2026, periodo in cui la visita non si svolge, anche se il negozio resta aperto sette giorni su sette.</p>",
    "season": "Tutto l'anno; nessuna visita dall'11 ottobre al 1º novembre 2026"
   },
   "torabhaig-distillery-tour": {
@@ -106,6 +106,31 @@
    "title": "Golf a Sconser",
    "summary": "Un campo da golf sul mare a Sconser, vicino al traghetto per Raasay, con vista su Raasay e, verso l'interno, sui Red Cuillin.",
    "content": "<p>Il club è a breve distanza dal terminal dei traghetti di Sconser, sulla strada principale tra Broadford e Portree. Verifica tariffe e orari per i visitatori con il club.</p>"
+  },
+  "seaflower-skye": {
+   "title": "Crociere con frutti di mare a Rona e Raasay con Seaflower",
+   "summary": "Un catamarano di 12 metri dal molo di Portree alle isole di Rona e Raasay, con un pranzo di frutti di mare locali servito a bordo.",
+   "content": "<p>La barca porta dodici passeggeri e due membri d'equipaggio, e ha una cabina riscaldata oltre al ponte. L'uscita di mezza giornata parte alle 11:00 e rientra verso le 17:00: va a Rona e comprende il pranzo, con scampi, salmone affumicato, pane e insalata. Quella di un giorno intero parte alle 9:00, rientra verso le 17:00 e sbarca sia a Rona sia a Raasay, circa due ore su ciascuna. C'è anche una crociera serale di due ore, alle 17:00.</p><p>Ogni uscita richiede un numero minimo di prenotazioni: cinque per la giornata intera, quattro per la mezza giornata e sei per la sera. Bisogna essere al molo quindici minuti prima della partenza. Una guida verificata a settembre 2026 indica circa 151 £ per adulto e 100 £ per bambino per l'uscita a Rona, con un acconto di 25 £ e il saldo a bordo; il prezzo aggiornato è nel calendario di prenotazione dell'operatore.</p>"
+  },
+  "seaprobe-atlantis": {
+   "title": "Barca con fondo di vetro da Kyle of Lochalsh con Seaprobe Atlantis",
+   "summary": "Una barca semisommergibile con galleria di osservazione subacquea che passa sotto il ponte di Skye da Kyle of Lochalsh, sul lato della terraferma.",
+   "content": "<p>Kyle of Lochalsh è all'estremità del ponte di Skye sul lato della terraferma, quindi si inserisce bene all'arrivo o alla partenza dall'isola. L'uscita di un'ora passa dall'isola delle foche e da una colonia di uccelli, va sotto il ponte in cerca di lontre e si ferma sopra una foresta di alghe, che si vede dalla galleria sotto coperta. Quella di due ore aggiunge il relitto dell'HMS Port Napier, una nave della Seconda guerra mondiale, e un tratto più lungo di Loch Alsh, dove a volte si vedono focene e aquile di mare.</p><p>I bambini sono benvenuti. Una sedia a rotelle può scendere dalla rampa del pontile fino al fianco della barca, e chi riesce a fare qualche passo con aiuto può salire a bordo, ma la galleria subacquea non è accessibile in sedia a rotelle. I cani possono salire a bordo, non in galleria. Un rivenditore di biglietti indica l'uscita di un'ora da 22 £ e quella di due ore da 36 £; conferma prezzo e orari con l'operatore.</p>"
+  },
+  "skye-marine": {
+   "title": "Uscite in barca per vedere la fauna da Edinbane con Skye Marine",
+   "summary": "Piccole barche aperte da una fattoria in attività sul Loch Greshornish, a Edinbane, verso le isole Ascrib e la cascata di Eas Tardil.",
+   "content": "<p>Il pontile è nella fattoria dell'operatore, sulla strada da Portree a Dunvegan. A seconda della stagione le uscite cercano foche, pulcinelle di mare, delfini, focene, balenottere minori, aquile di mare e lontre, nel Loch Greshornish, nel Loch Snizort e nel Loch Diubaig. Ci sono anche uscite di pesca sul Loch Snizort e charter privati, che possono sbarcare su un'isola disabitata se le condizioni lo permettono.</p><p>Le partenze sono durante il giorno e in prima serata, sette giorni su sette, e dipendono dal meteo. Le barche sono aperte e senza bagno: vestiti caldo e impermeabile. Si consiglia vivamente di prenotare in anticipo, per telefono o e-mail. La scheda non indica prezzi né durate: chiedi all'operatore. Le visite alla fattoria, con pecore e bovini delle Highlands, sono gestite da un'attività collegata, Island at the Edge.</p>"
+  },
+  "skye-weavers": {
+   "title": "Skye Weavers: tweed tessuto a pedali",
+   "summary": "Un piccolo laboratorio di tessitura a Glendale dove il telaio è azionato da pedali di bicicletta. Si possono vedere i tessitori al lavoro e fare acquisti.",
+   "content": "<p>Roger e Andrea Holden tessono sciarpe, plaid e tweed in un capanno accanto alla loro casa, al 18 di Fasach, sulla strada alta di Glendale, e li cuciono sul posto. È a pochi chilometri da Neist Point e si abbina bene alla visita.</p><p>I giorni di apertura cambiano a seconda della fonte: una pagina locale di Glendale indica i giorni feriali dalle 10:00 alle 17:00 tutto l'anno, e un visitatore nel 2023 ha riferito da martedì a sabato. È una piccola attività familiare: controlla il sito prima di metterti in viaggio.</p>"
+  },
+  "isle-of-skye-distillers-gin-school": {
+   "title": "Scuola di gin a Portree con Isle of Skye Distillers",
+   "summary": "Un corso di tre ore nel negozio dei produttori del gin Misty Isle, a Portree: ogni coppia usa un piccolo alambicco e porta a casa il proprio gin.",
+   "content": "<p>I fratelli Thomas e Alistair Wilson hanno fondato la distilleria nel 2016 e producono il gin Misty Isle a Portree, in parte con ginepro raccolto sull'isola. La distilleria non è aperta alle visite; si possono visitare la scuola di gin e il negozio. Il corso ha sei piccoli alambicchi, ciascuno per due persone al massimo, quindi accoglie dodici partecipanti: dopo un'introduzione scegli le botaniche, avvii l'alambicco, imbottigli ed etichetti il risultato.</p><p>Quando la scuola ha aperto nel 2018 il corso costava 85 £ per alambicco. È un prezzo vecchio: verifica quello attuale, le date e l'indirizzo con la distilleria prima di organizzare la giornata.</p>"
   }
  }
 }

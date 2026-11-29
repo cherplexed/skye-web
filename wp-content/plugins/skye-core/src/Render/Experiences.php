@@ -23,6 +23,7 @@ final class Experiences {
 		'guided'    => [ 'private_tour' ],
 		'cycling'   => [ 'cycling' ],
 		'wellbeing' => [ 'wellness', 'sport' ],
+		'craft'     => [ 'craft' ],
 		'ticket'    => [ 'ticket' ],
 	];
 
@@ -38,6 +39,7 @@ final class Experiences {
 			'guided'    => Html::t( 'Private tours' ),
 			'cycling'   => Html::t( 'Bike hire' ),
 			'wellbeing' => Html::t( 'Sport and wellbeing' ),
+			'craft'     => Html::t( 'Crafts and workshops' ),
 			'ticket'    => Html::t( 'Tickets' ),
 		];
 	}

@@ -81,7 +81,7 @@ Regla de enrutado: `brand_for_market(market)` devuelve la marca cuyo `markets` c
 
 ## 7. Experiencia — post type `experience`
 
-`title`, `summary`, `description` (sí). `experience_type`: tasting · cruise · wildlife · kayak · fishing · mountain_guide · private_tour · adventure · cycling · wellness · sport · ticket. `departure_place` (relación). `duration_min`. `price_from_gbp`. `languages` (códigos de idioma). `season` (sí). `suitable_for`. `provider`, `booking_url`. `commission_pct` (interno, no público). `sources` repetidor → `title`, `url`. Verificación.
+`title`, `summary`, `description` (sí). `experience_type`: tasting · cruise · wildlife · kayak · fishing · mountain_guide · private_tour · adventure · cycling · wellness · sport · craft · ticket. `departure_place` (relación). `duration_min`. `price_from_gbp`. `languages` (códigos de idioma). `season` (sí). `suitable_for`. `provider`, `booking_url`. `commission_pct` (interno, no público). `sources` repetidor → `title`, `url`. Verificación.
 
 `price_from_gbp` solo se rellena si una fuente de la ficha lo da; es un precio "desde" y el texto dice a qué se refiere (por persona, por guía y día). Las actividades no tienen página propia todavía: se muestran todas en el archivo del tipo (`/experiences/`, `/es/actividades/`, `/it/attivita/`, shortcode `[skye_experiences]`), agrupadas por tipo, cada una con su operador, zona, punto de salida, duración, precio, temporada, idiomas, enlace de reserva y fuentes. Figurar en la lista no es una recomendación. Datos piloto en `seed/experiences.json` (`wp skye seed experiences`).
 

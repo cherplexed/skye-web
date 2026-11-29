@@ -267,6 +267,10 @@
     {
      "question": "Quanto dista Talisker da Portree?",
      "answer": "Circa 45 minuti in auto. Da Inverness calcola circa tre ore."
+    },
+    {
+     "question": "Quanto dura la visita a Talisker?",
+     "answer": "La Distillery Tour and Tasting dura un'ora, secondo la distilleria stessa. Aggiungi tempo per il negozio e il bar, e circa 45 minuti a tratta se arrivi da Portree."
     }
    ],
    "opening_hours": [
@@ -1200,7 +1204,8 @@
    "best_time": "In coincidenza con la partenza di un traghetto se vuoi vedere il porto in attività; altrimenti a qualsiasi ora.",
    "tips": [
     "Se non prendi il traghetto, evita il molo poco prima di una partenza: è pieno di auto in coda.",
-    "Se il parcheggio del Fairy Glen è pieno, parcheggia in paese e sali a piedi."
+    "Se il parcheggio del Fairy Glen è pieno, parcheggia in paese e sali a piedi.",
+    "La Isle of Skye Brewing Company ha il negozio vicino al molo, con le sue birre in bottiglia e i souvenir. Chi l'ha visitata riferisce che non ci sono bar né sala di degustazione, e le fonti consultate non ne pubblicano gli orari."
    ],
    "faq": [
     {

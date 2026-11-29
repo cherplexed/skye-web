@@ -256,6 +256,8 @@ return [
 		'Last places' => 'Ultimi posti',
 		'or pay by card' => 'oppure paga con carta',
 		'The payment failed. Nothing has been charged.' => 'Il pagamento non è andato a buon fine. Non è stato addebitato nulla.',
+		'Craft or workshop' => 'Artigianato o laboratorio',
+		'Crafts and workshops' => 'Artigianato e laboratori',
 		'Ask or plan your trip' => 'Chiedi o pianifica il viaggio',
 		'Skye trip assistant' => 'Assistente di viaggio di Skye',
 		'Close the assistant' => 'Chiudi l\'assistente',

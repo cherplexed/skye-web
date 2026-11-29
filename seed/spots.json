@@ -273,17 +273,25 @@
   {
    "slug": "portree-lisigarry-court",
    "title": "Lisigarry Court car park, Portree",
-   "spot_type": "aire",
+   "spot_type": "parking",
    "zone": "portree",
    "location": {
     "lat": 57.4123,
     "lng": -6.1959
    },
    "services": [],
-   "overnight_allowed": true,
+   "overnight_allowed": false,
    "no_booking": true,
-   "notes": "Four tight bays for campervans in the coach car park in the centre of Portree; large motorhomes will struggle. It is an overnight stop only: nothing may be set up outside the vehicle. Buy a ticket from the long-stay machine; it costs between £3 and £5 depending on the hours. Public toilets nearby. Details from two motorhome guides published in 2026, not yet checked on site.",
+   "notes": "The coach and motorhome car park in the centre of Portree, with a few tight bays for campervans; large motorhomes will struggle. Highland Council lists it as pay and display from 8:00 to 20:00, £3 for up to three hours and £5 for up to six, with a maximum stay of 12 hours. Two motorhome guides published in 2026 describe it as an overnight stop, but the council's page says nothing about sleeping here and none of its twelve designated overnight car parks is on Skye. Do not count on a night here: the sure option is Portree Campsite. Public toilets nearby.",
    "sources": [
+    {
+     "title": "Highland Council: Skye, Lisigarry Court (parking)",
+     "url": "https://www.highland.gov.uk/directory-record/46/skye-lisigarry-court"
+    },
+    {
+     "title": "Highland Council: Campervan and Motorhome Scheme, overnight car parks",
+     "url": "https://www.highland.gov.uk/tourism-visitor-attractions/highland-campervan-motorhome-scheme/4"
+    },
     {
      "title": "Rolling Bothy: Skye motorhome aire and campsite guide",
      "url": "https://rollingbothy.com/blog/resources/isle-of-skye-motorhome-stopover-aire-guide"
@@ -313,8 +321,12 @@
    "overnight_allowed": false,
    "price_gbp": 3,
    "no_booking": true,
-   "notes": "Gated chemical toilet disposal point on the waterfront, by the Bayfield car park in Portree. Pay by card. There is no fresh water and no grey water disposal. Details from two guides published in 2026, not yet checked on site.",
+   "notes": "Gated chemical toilet disposal point on the waterfront, by the Bayfield car park in Portree. Pay by card. There is no fresh water and no grey water disposal. Users of park4night say the way in is through the Bayfield West car park, not the coach park, and that its campervan bays are for the day only. Highland Council lists Bayfield as open to motorhomes, charged at all hours (£3 up to three hours, £4 up to six, £5 up to twelve) with a maximum stay of 12 hours. Details of the disposal point come from third-party guides of 2026, not yet checked on site.",
    "sources": [
+    {
+     "title": "Highland Council: Skye, Portree, Bayfield (parking)",
+     "url": "https://www.highland.gov.uk/directory-record/28/skye-portree-bayfield"
+    },
     {
      "title": "Rolling Bothy: Skye motorhome aire and campsite guide",
      "url": "https://rollingbothy.com/blog/resources/isle-of-skye-motorhome-stopover-aire-guide"
