@@ -522,6 +522,13 @@ final class Commands {
 				}
 				$alt = '' !== $info['alt'] ? $info['alt'] : ( '' !== (string) $embedded ? (string) $embedded : $post->post_title );
 				update_post_meta( $id, '_wp_attachment_image_alt', $alt );
+				foreach ( Lang::codes() as $code ) {
+					if ( isset( $info['alt_i18n'][ $code ] ) ) {
+						update_post_meta( $id, '_wp_attachment_image_alt_' . $code, $info['alt_i18n'][ $code ] );
+					} else {
+						delete_post_meta( $id, '_wp_attachment_image_alt_' . $code );
+					}
+				}
 				update_post_meta( $id, '_skye_credit', $info['credit'] );
 				// The caption shows the credit when there is one; otherwise the embedded description stays.
 				wp_update_post( [ 'ID' => $id, 'post_excerpt' => '' !== $info['credit'] ? 'Photo: ' . $info['credit'] : (string) $embedded ] );
@@ -625,8 +632,13 @@ final class Commands {
 	 * [--category=<id>]
 	 * : Adult pricing category ID. Without it, the highest per-person price of the default rate is used.
 	 *
+	 * [--raw]
+	 * : Also print the first bookable departure's rates and prices exactly as Bókun returned them
+	 *   (to see which currency Bókun really applies: a one-currency booking channel ignores --currency).
+	 *
 	 * ## EXAMPLES
 	 *     wp skye bokun 123456 --currency=EUR
+	 *     wp skye bokun 60870 --currency=EUR --raw
 	 */
 	public function bokun( array $args, array $assoc ): void {
 		$client = Client::from_config();
@@ -642,7 +654,15 @@ final class Commands {
 		} catch ( BokunException $e ) {
 			WP_CLI::error( $e->getMessage() );
 		}
-		WP_CLI::log( sprintf( '%d departures returned for %s → %s', count( $list ), $start, $end ) );
+		WP_CLI::log( sprintf( '%d departures returned for %s → %s (asked for %s)', count( $list ), $start, $end, $currency ) );
+		if ( isset( $assoc['raw'] ) ) {
+			foreach ( $list as $a ) {
+				if ( is_array( $a ) && Pricing::is_bookable( $a ) ) {
+					WP_CLI::log( (string) wp_json_encode( [ 'date' => $a['date'] ?? null, 'defaultRateId' => $a['defaultRateId'] ?? null, 'pricesByRate' => $a['pricesByRate'] ?? null ], JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE ) );
+					break;
+				}
+			}
+		}
 		$sum = Pricing::summarize( $list, $category );
 		if ( ! $sum ) {
 			WP_CLI::warning( 'Nothing bookable in this window.' );

@@ -8,6 +8,7 @@ git -C "$REPO" fetch --depth=1 origin main
 git -C "$REPO" reset --hard origin/main
 sync_code
 "${WP[@]}" skye terms
+if [ -n "${SITE_TITLE:-}" ]; then "${WP[@]}" option update blogname "$SITE_TITLE" >/dev/null; fi
 "${WP[@]}" skye templates import
 if [ "${1:-}" = "--seed" ]; then
   "${WP[@]}" skye seed all

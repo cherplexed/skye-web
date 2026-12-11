@@ -34,6 +34,9 @@ Para crear las carpetas de las fichas piloto: `bash docker/scripts/photo-folders
 Copia `photos.example.csv` como `photos.csv` y pon una línea por foto. Sin esa hoja, el texto
 alternativo es el nombre de la ficha y no hay crédito. Se puede rellenar después y volver a importar.
 
+Columnas: `file`, `alt` (inglés), `credit`, y opcionalmente `alt_es`, `alt_it`… con el texto alternativo
+en cada idioma de la web. Sin la columna de un idioma, ese idioma usa el `alt` en inglés.
+
 ## Subirlas
 
 Desde la raíz del repo:

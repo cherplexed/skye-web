@@ -35,11 +35,14 @@ final class PhotosTest extends TestCase {
 
 	public function test_manifest_accepts_commas_semicolons_quotes_and_a_bom(): void {
 		$m = Photos::parse_manifest( "\xEF\xBB\xBFfile,alt,credit\r\nplaces/a/1.jpg,\"Sunrise, from the path\",Ana\r\n\r\n/places/a/2.jpg,,\n" );
-		self::assertSame( [ 'alt' => 'Sunrise, from the path', 'credit' => 'Ana' ], $m['places/a/1.jpg'] );
-		self::assertSame( [ 'alt' => '', 'credit' => '' ], $m['places/a/2.jpg'] );
+		self::assertSame( [ 'alt' => 'Sunrise, from the path', 'credit' => 'Ana', 'alt_i18n' => [] ], $m['places/a/1.jpg'] );
+		self::assertSame( [ 'alt' => '', 'credit' => '', 'alt_i18n' => [] ], $m['places/a/2.jpg'] );
 
 		$m = Photos::parse_manifest( "File;Credit\nplaces/a/1.jpg;TA Scotland" );
-		self::assertSame( [ 'alt' => '', 'credit' => 'TA Scotland' ], $m['places/a/1.jpg'] );
+		self::assertSame( [ 'alt' => '', 'credit' => 'TA Scotland', 'alt_i18n' => [] ], $m['places/a/1.jpg'] );
+
+		$m = Photos::parse_manifest( "file,alt,alt_es,alt_it,credit\nplaces/a/1.jpg,Sunrise,Amanecer,,TA" );
+		self::assertSame( [ 'alt' => 'Sunrise', 'credit' => 'TA', 'alt_i18n' => [ 'es' => 'Amanecer' ] ], $m['places/a/1.jpg'], 'empty translated column is left out' );
 
 		self::assertSame( [], Photos::parse_manifest( "name,alt\nx,y" ), 'no file column' );
 		self::assertSame( [], Photos::parse_manifest( '' ) );
