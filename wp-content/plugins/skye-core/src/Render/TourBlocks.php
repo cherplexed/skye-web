@@ -232,9 +232,9 @@ final class TourBlocks {
 			}
 		}
 		$config = $c + [ 'title' => (string) ( $t['title'] ?? '' ), 'strings' => self::checkout_strings(), 'categories' => self::checkout_categories(), 'info' => $info, 'faq' => self::faq_items( $t ) ];
-		$fallback = Html::e( Html::t( 'Booking needs JavaScript.' ) );
+		$fallback = Html::e( Html::t( 'Booking here needs JavaScript. Without it, you can' ) );
 		if ( ! empty( $t['offer']['booking_url'] ) ) {
-			$fallback .= sprintf( ' <a href="%s" rel="noopener">%s</a>', Html::e( $t['offer']['booking_url'] ), Html::e( Html::t( 'Book on the operator\'s website' ) ) );
+			$fallback .= sprintf( ' <a href="%s" rel="noopener">%s</a>', Html::e( $t['offer']['booking_url'] ), Html::e( Html::t( 'book the same tour on the operator\'s website' ) ) );
 		}
 		$json = (string) json_encode( $config, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_HEX_TAG | JSON_HEX_AMP );
 		return sprintf(
@@ -263,7 +263,7 @@ final class TourBlocks {
 
 		$fallback = Html::e( Html::t( 'The booking calendar needs JavaScript.' ) );
 		if ( ! empty( $offer['booking_url'] ) ) {
-			$fallback .= sprintf( ' <a href="%s" rel="noopener">%s</a>', Html::e( $offer['booking_url'] ), Html::e( Html::t( 'Book on the operator\'s website' ) ) );
+			$fallback .= sprintf( ' <a href="%s" rel="noopener">%s</a>', Html::e( $offer['booking_url'] ), Html::e( Html::t( 'book the same tour on the operator\'s website' ) ) );
 		}
 		if ( ! empty( $t['_loopback'] ) ) {
 			// A development machine: Bókun refuses the embedded calendar there, so link to it instead of framing an error page.

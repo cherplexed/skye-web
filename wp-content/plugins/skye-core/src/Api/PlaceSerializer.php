@@ -157,6 +157,18 @@ final class PlaceSerializer {
 		if ( ! $src ) {
 			return null;
 		}
-		return [ 'id' => $att, 'url' => $src[0], 'width' => $src[1], 'height' => $src[2], 'alt' => (string) get_post_meta( $att, '_wp_attachment_image_alt', true ) ];
+		return [ 'id' => $att, 'url' => $src[0], 'width' => $src[1], 'height' => $src[2], 'alt' => self::alt( $att ) ];
+	}
+
+	/** Alt text in the current language when photos.csv gave one (alt_<lang>), else the default alt. */
+	public static function alt( int $att ): string {
+		$lang = \Skye\Lang::current();
+		if ( '' !== $lang && $lang !== \Skye\Lang::default() ) {
+			$t = (string) get_post_meta( $att, '_wp_attachment_image_alt_' . $lang, true );
+			if ( '' !== $t ) {
+				return $t;
+			}
+		}
+		return (string) get_post_meta( $att, '_wp_attachment_image_alt', true );
 	}
 }

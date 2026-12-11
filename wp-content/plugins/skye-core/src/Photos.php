@@ -61,10 +61,11 @@ final class Photos {
 	}
 
 	/**
-	 * Parses photos.csv: a header row with `file` plus any of `alt`, `credit`; one row per photo.
-	 * `file` is the path relative to the photo folder. Comma or semicolon separated (spreadsheets differ).
+	 * Parses photos.csv: a header row with `file` plus any of `alt`, `credit` and `alt_<lang>` (alt_es, alt_it…)
+	 * for translated alt texts; one row per photo. `file` is the path relative to the photo folder.
+	 * Comma or semicolon separated (spreadsheets differ).
 	 *
-	 * @return array<string, array{alt:string, credit:string}> keyed by file
+	 * @return array<string, array{alt:string, credit:string, alt_i18n:array<string,string>}> keyed by file
 	 */
 	public static function parse_manifest( string $csv ): array {
 		$csv   = preg_replace( '/^\xEF\xBB\xBF/', '', $csv ) ?? $csv;
@@ -88,9 +89,16 @@ final class Photos {
 			if ( '' === $file ) {
 				continue;
 			}
+			$i18n = [];
+			foreach ( $col as $name => $i ) {
+				if ( 1 === preg_match( '/^alt_([a-z]{2}(?:-[a-z]{2})?)$/', (string) $name, $m ) && '' !== trim( (string) ( $row[ $i ] ?? '' ) ) ) {
+					$i18n[ $m[1] ] = trim( (string) $row[ $i ] );
+				}
+			}
 			$out[ $file ] = [
-				'alt'    => isset( $col['alt'] ) ? trim( (string) ( $row[ $col['alt'] ] ?? '' ) ) : '',
-				'credit' => isset( $col['credit'] ) ? trim( (string) ( $row[ $col['credit'] ] ?? '' ) ) : '',
+				'alt'      => isset( $col['alt'] ) ? trim( (string) ( $row[ $col['alt'] ] ?? '' ) ) : '',
+				'credit'   => isset( $col['credit'] ) ? trim( (string) ( $row[ $col['credit'] ] ?? '' ) ) : '',
+				'alt_i18n' => $i18n,
 			];
 		}
 		return $out;

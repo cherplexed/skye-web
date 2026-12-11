@@ -26,6 +26,7 @@ final class Frontend {
 		add_action( 'wp_footer', [ self::class, 'assistant' ] );
 		add_filter( 'wp_robots', [ self::class, 'robots' ] );
 		add_filter( 'document_title_parts', [ self::class, 'title_parts' ] );
+		add_action( 'wp_head', [ self::class, 'open_graph' ], 1 );
 		add_action( 'after_setup_theme', static fn() => register_nav_menus( [ 'skye_primary' => __( 'Skye primary navigation', 'skye-core' ), 'skye_legal' => __( 'Skye legal links (footer)', 'skye-core' ) ] ) );
 	}
 
@@ -541,7 +542,10 @@ final class Frontend {
 
 	/** Browser title of the directory and the zone pages: what a visitor would call them. */
 	public static function title_parts( array $parts ): array {
-		if ( is_post_type_archive( PostTypes::GUIDE ) ) {
+		if ( is_front_page() || is_home() ) {
+			$parts['title'] = __( 'Everything you need to see the Isle of Skye', 'skye-core' );
+			unset( $parts['tagline'] );
+		} elseif ( is_post_type_archive( PostTypes::GUIDE ) ) {
 			$parts['title'] = __( 'Practical information for the Isle of Skye', 'skye-core' );
 		} elseif ( is_post_type_archive( PostTypes::EXPERIENCE ) ) {
 			$parts['title'] = __( 'Things to do on the Isle of Skye', 'skye-core' );
@@ -557,6 +561,19 @@ final class Frontend {
 			}
 		}
 		return $parts;
+	}
+
+	/**
+	 * Open Graph for the front page, printed first so it wins over the theme's defaults (which otherwise
+	 * describe the sample "Hello world!" post). Other pages get theirs from the theme/SEO plugin.
+	 */
+	public static function open_graph(): void {
+		if ( ! ( is_front_page() || is_home() ) ) {
+			return;
+		}
+		$title = __( 'Everything you need to see the Isle of Skye', 'skye-core' );
+		$desc  = __( 'Places, routes and how to get there. And if you have no car, we take you from Edinburgh in two or three days.', 'skye-core' );
+		printf( "<meta property=\"og:title\" content=\"%s\">\n<meta property=\"og:description\" content=\"%s\">\n<meta name=\"description\" content=\"%s\">\n<meta property=\"og:type\" content=\"website\">\n<meta property=\"og:url\" content=\"%s\">\n", esc_attr( $title ), esc_attr( $desc ), esc_attr( $desc ), esc_url( home_url( '/' ) ) );
 	}
 
 	/** Main navigation: the "Skye primary" menu when one is assigned, else the types that have content, in a fixed order. */

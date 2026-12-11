@@ -522,6 +522,13 @@ final class Commands {
 				}
 				$alt = '' !== $info['alt'] ? $info['alt'] : ( '' !== (string) $embedded ? (string) $embedded : $post->post_title );
 				update_post_meta( $id, '_wp_attachment_image_alt', $alt );
+				foreach ( Lang::codes() as $code ) {
+					if ( isset( $info['alt_i18n'][ $code ] ) ) {
+						update_post_meta( $id, '_wp_attachment_image_alt_' . $code, $info['alt_i18n'][ $code ] );
+					} else {
+						delete_post_meta( $id, '_wp_attachment_image_alt_' . $code );
+					}
+				}
 				update_post_meta( $id, '_skye_credit', $info['credit'] );
 				// The caption shows the credit when there is one; otherwise the embedded description stays.
 				wp_update_post( [ 'ID' => $id, 'post_excerpt' => '' !== $info['credit'] ? 'Photo: ' . $info['credit'] : (string) $embedded ] );

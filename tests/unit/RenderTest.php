@@ -59,7 +59,7 @@ final class RenderTest extends TestCase {
 		self::assertStringContainsString( '<dt>Area</dt><dd>Trotternish</dd>', $es );
 		self::assertStringContainsString( '<dt>Time needed</dt><dd>2h (at least 1h)</dd>', $es );
 		self::assertStringContainsString( '<dt>Distance / ascent</dt><dd>3.8 km · 300 m of ascent</dd>', $es );
-		self::assertStringContainsString( '<dd>Free · parking £6</dd>', $es );
+		self::assertStringContainsString( '<dd>Free · parking from £6</dd>', $es );
 		self::assertStringContainsString( '<dd>Children · Dogs</dd>', $es );
 		self::assertStringContainsString( '<dt>Difficulty</dt><dd>Moderate</dd>', $es );
 		self::assertStringContainsString( '<dt>Opening hours</dt><dd>Open access · All year</dd>', $es, 'a single line of hours is a fact' );
@@ -392,7 +392,7 @@ final class RenderTest extends TestCase {
 		self::assertSame( 1, preg_match( '/data-skye-checkout="([^"]+)"/', $html, $m ) );
 		$config = json_decode( html_entity_decode( $m[1], ENT_QUOTES ), true );
 		self::assertSame( [ 40, 'sandbox', 'Skye & the Highlands, 3 days', 'Pay %s', 'Hostel: bed in a shared room' ], [ $config['tour'], $config['mode'], $config['title'], $config['strings']['pay'], $config['categories']['Hostel'] ] );
-		self::assertStringContainsString( '<noscript><p class="skye-booking__fallback">Booking needs JavaScript. <a href="https://lochnessbus.com/"', $html );
+		self::assertStringContainsString( '<noscript><p class="skye-booking__fallback">Booking here needs JavaScript. Without it, you can <a href="https://lochnessbus.com/"', $html );
 		self::assertStringContainsString( 'href="#booking">See dates and book</a>', TourBlocks::offer( $t, 'de' ) );
 		self::assertStringContainsString( 'You book and pay on this site.', TourBlocks::offer( $t, 'de' ) );
 		self::assertStringContainsString( 'href="https://skye.test/tours/skye-3-days/#booking"', TourBlocks::card( $t, 'de' ) );
@@ -564,7 +564,7 @@ final class RenderTest extends TestCase {
 			array_column( $items, 'question' )
 		);
 		self::assertSame( 'Allow about 2h. With less time, 1h is the minimum to make the stop worthwhile.', $items[0]['answer'] );
-		self::assertSame( 'The visit itself is free. Parking costs £6.', $items[1]['answer'] );
+		self::assertSame( 'The visit itself is free. Parking costs from £6.', $items[1]['answer'] );
 		self::assertSame( 'The walk is 2.4 mi there and back. It climbs 984 ft. We rate it as: moderate.', $items[2]['answer'] );
 		self::assertStringContainsString( '3.8 km', PlaceBlocks::faq_items( $p, 'es' )[2]['answer'], 'same facts, the visitor\'s units' );
 		self::assertSame( 'Yes. It is a stop on our guided tours from Edinburgh: 3-day tour.', $items[3]['answer'] );

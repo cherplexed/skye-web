@@ -137,7 +137,7 @@ final class PlaceBlocks {
 		$price = isset( $p['price_gbp'] ) && (float) $p['price_gbp'] > 0 ? '£' . rtrim( rtrim( number_format( (float) $p['price_gbp'], 2, '.', '' ), '0' ), '.' ) : '';
 		$rows[ Html::t( 'Price' ) ] = match ( (string) ( $p['price_type'] ?? 'free' ) ) {
 			'ticket'       => '' !== $price ? sprintf( Html::t( 'Ticket from %s' ), $price ) : Html::t( 'Ticket required' ),
-			'paid_parking' => '' !== $price ? sprintf( Html::t( 'Free · parking %s' ), $price ) : Html::t( 'Free · paid parking' ),
+			'paid_parking' => '' !== $price ? sprintf( Html::t( 'Free · parking from %s' ), $price ) : Html::t( 'Free · paid parking' ),
 			default        => Html::t( 'Free' ),
 		};
 
@@ -257,7 +257,7 @@ final class PlaceBlocks {
 	public static function nearby( array $p, string $market ): string {
 		$html = '';
 		foreach ( $p['nearby_places'] ?? [] as $n ) {
-			$photo = ! empty( $n['image'] ) ? self::img( $n['image'] ) : '';
+			$photo = ! empty( $n['image'] ) ? self::img( [ 'alt' => '' ] + array_diff_key( (array) $n['image'], [ 'html' => 1 ] ) ) : '';
 			$body  = sprintf( '<div class="skye-mini__body"><strong>%s</strong><span class="skye-mini__meta">%s</span></div>', Html::e( $n['title'] ), Html::e( self::away( $n, $market ) ) );
 			$inner = '<div class="skye-mini__photo">' . $photo . '</div>' . $body;
 			$html .= ! empty( $n['url'] )
@@ -323,7 +323,7 @@ final class PlaceBlocks {
 			'question' => sprintf( Html::t( 'Do you have to pay to visit %s?' ), $title ),
 			'answer'   => match ( (string) ( $p['price_type'] ?? 'free' ) ) {
 				'ticket'       => '' !== $price ? sprintf( Html::t( 'Yes. An adult ticket costs %s.' ), $price ) : Html::t( 'Yes, you need a ticket. Check the current price on the official site.' ),
-				'paid_parking' => '' !== $price ? sprintf( Html::t( 'The visit itself is free. Parking costs %s.' ), $price ) : Html::t( 'The visit itself is free, but you pay to park.' ),
+				'paid_parking' => '' !== $price ? sprintf( Html::t( 'The visit itself is free. Parking costs from %s.' ), $price ) : Html::t( 'The visit itself is free, but you pay to park.' ),
 				default        => Html::t( 'No, it is free to visit.' ),
 			},
 		];
